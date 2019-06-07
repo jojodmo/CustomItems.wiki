@@ -2,9 +2,8 @@
 
 **IMPORTANT** *Everything here should be formatted like the handlers reference is formatted under "Spoiler: Quick-start guide to adding custom items", like this:*
 
-**sendMessage(s)**
-sends the player message(s)
-
+**sendMessage(s)**\n
+sends the player message(s)\n
 **requires either message or messages**
 
 message — string — the message to send the player
