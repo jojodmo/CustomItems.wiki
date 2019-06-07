@@ -4,9 +4,13 @@
 
 **sendMessage(s)**
 sends the player message(s)
+
 **requires either message or messages**
+
 message — string — the message to send the player
+
 messages — string list — the list of message to send the player
+
 prefix — optional boolean — whether or not prefix the message(s) with the string given in the config.yml — default : true
 
 **Valid Handlers**
