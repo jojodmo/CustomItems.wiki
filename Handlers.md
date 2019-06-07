@@ -1,3 +1,5 @@
+*This page could use a huge boost in formatting appeal — including making sure readers know which parameters are required. All of this info is available on the SpigotMC website at [spigotmc.org/resources/CustomItems.63848/](https://www.spigotmc.org/resources/.63848/) — it just needs to be formatted for here*
+
 **Valid Handlers**
 
 - **rightClickAir** When a player right-clicks air with this item
