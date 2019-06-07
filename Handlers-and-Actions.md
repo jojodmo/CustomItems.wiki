@@ -3,15 +3,13 @@
 **IMPORTANT** *Everything here should be formatted like the handlers reference is formatted under "Spoiler: Quick-start guide to adding custom items", like this:*
 
 **sendMessage(s)**<br>
-sends the player message(s)\n
-**requires either message or messages**
-
-message — string — the message to send the player
-
-messages — string list — the list of message to send the player
-
+sends the player message(s)<br>
+**requires either message or messages**<br>
+message — string — the message to send the player<br>
+messages — string list — the list of message to send the player<br>
 prefix — optional boolean — whether or not prefix the message(s) with the string given in the config.yml — default : true
 
+<center>
 **Valid Handlers**
 
 - **rightClickAir** When a player right-clicks air with this item
@@ -144,4 +142,4 @@ In messages and commands, the following things are placeholders that are automat
 *** if overridePermisisons is true, the player will run the command even if they don't have permission
 **** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
 
-**Short Handlers Example Usage**
+</center>
