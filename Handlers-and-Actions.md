@@ -1,4 +1,13 @@
-*This page could use a huge boost in formatting appeal — including making sure readers know which parameters are required. All of this info is available on the SpigotMC website at [spigotmc.org/resources/CustomItems.63848/](https://www.spigotmc.org/resources/.63848/) — it just needs to be formatted for here*
+*This page could use a huge boost in formatting appeal — including making sure readers know which parameters are required. All of this info is available on the SpigotMC website at [spigotmc.org/resources/CustomItems.63848/](https://www.spigotmc.org/resources/.63848/) under "Spoiler: item yml file Quick Reference". — it just needs to be formatted for here*
+
+**IMPORTANT** *Everything here should be formatted like the handlers reference is formatted under "Spoiler: Quick-start guide to adding custom items", like this:*
+
+**sendMessage(s)**
+sends the player message(s)
+**requires either message or messages**
+message — string — the message to send the player
+messages — string list — the list of message to send the player
+prefix — optional boolean — whether or not prefix the message(s) with the string given in the config.yml — default : true
 
 **Valid Handlers**
 
