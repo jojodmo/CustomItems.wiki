@@ -2,7 +2,7 @@
 
 # Custom Item Textures
 
-## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files here
+## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
 
 Custom Textures enable you to define a custom texture from a resource pack to be used for an item. To add a custom texture:
 
