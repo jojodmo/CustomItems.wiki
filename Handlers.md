@@ -1,0 +1,133 @@
+**Valid Handlers**
+
+- **rightClickAir** When a player right-clicks air with this item
+- **rightClickBlock** When a player right-clicks a block with this item
+- **leftClickAir** When a player hits air with this item
+- **leftClickBlock** When a player hits a block with this item
+- **drop** When a player drops this item
+- **itemPickup**When a player picks up this item
+- **itemBreak**When this item breaks after after used
+- **itemDamage** When this item is damaged by being used
+
+
+- **hitMob** When a player hits a mob with this item
+- **hitPlayer** When a player hits a player with this item
+- **mine** When a player mines a block with this item
+- **projectileShoot** When a player shoots this projectile
+- **projectileHitMob** When this projectile hits a mob
+- **projectileHitPlayer** When this projectile hits a player
+- **projectileHitBlock** When this projectile hits a block
+- **consume** When a player eats this item
+- **bowShoot** When this bow is shot
+
+
+- **blockBreak** When a player breaks this block
+- **blockPlace** When a player places this block
+- **blockHit** When a player hits this block
+- **blockInteract** When a player interacts with this block (right-clicks it)
+- **blockStep**When a player steps onto this block (called only when they switch to a new block)
+
+**Valid if Statements**
+
+
+- **ifBlockType(s)** — string or string list — if the block type is (one of)
+- **ifHasPermission** — string — if the player has the permission. Automatically prefixed with "customitems.action." For example, "useMyItem" will require the permission "customitems.action.useMyItem"
+- **ifNotHasPermission** — string — if the player doesn't have the permission. Automatically prefixed like *ifHasPermission*
+
+
+- **ifHasPermissionRaw** — string — if the player has the permission, not prefixed
+
+
+- **ifNotHasPermissionRaw** — string — if the player doesn't have the permission, not prefixed
+
+
+- **ifItem(s)InHand** — string or string list — if the item in the player's hand is (one of)
+- **ifItem(s)InOffHand** — string or string list — if the item in the player's off hand is (one of)
+- **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
+- **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
+- **ifTargetType(s)** — string or string list — if the target's entity type is (one of)
+- **ifNotTargetType(s)** — string or string list — if the target's entity type is not (one of)
+- **ifSneaking** — string or string list — if the player is sneaking
+- **ifGamemode(s)** — string or string list — if the player's Game Mode is (one of)
+- **ifWorld(s)**— string or string list — if the player's current world is (one of)
+- **ifInRegion(s)** — string or string list — if the player is currently in (one of) the World Guard Regions
+- **ifNotInRegion(s)**— string or string list — if the player is not currently in (one of) the World Guard Regions
+
+
+- **ifStatementCombine** — string — SPECIAL PARAMETER — How the if statements should be combined. "AND" to make sure all conditions are satisfied, or "OR" to run as long as one or more of the conditions is satisfied, no matter whether or not the other conditions are satisfied. You can also use "XOR" to run the action only if exactly one statement is true — if multiple are true, or none are true, the action will not run with "XOR". Default is "AND"
+- **invertIfResult** — boolean (default false) — SPECIAL PARAMETER — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
+
+**Valid Actions and their Parameters**
+**__underlined__ parameters are __required__**
+
+
+- **sendMessage(s)** *Send message(s) to the player*. __message(s)__ — string(s), prefix — boolean (default true)
+- **playerRunCommand(s)** *Force the player to run command(s)*. __command(s)__ — string(s), overridePermisisons — boolean*** (default true)
+- **consoleRunCommand(s)***Force the console to run command(s).* __command(s)__ — string(s)
+- **destroyItemUsed***Destroy the item in the player's hand.* amount — integer (default 1, use -1 to remove all items of the same type)
+- **damageItemUsed** *Damage the item in the player's hand.* amount — integer (default 1)
+
+- **setBlockType***Set the clicked block to type. *__type__ — string
+- **setDrops***Set the items to drop. *__item(s)__ — string(s)
+- **givePlayerItem** *Give the player the specified item. *__type__ — string, amount — integer (default 1)
+- **playerRemoveItem** *Remove the specified item from the player's inventory. *__type__ — string, amount — integer (default all items)
+- **giveTargetItem** *Give the target the specified item. *__type__ — string, amount — integer (default 1)
+- **targetRemoveItem** *Remove the specified item from the target's inventory. *__type__ — string, amount — integer (default all items)
+- **cancel** *Cancel what just happened. *(no parameters)
+- **uncancel** *Uncancel what just happened. *(no parameter)
+- **addFood** *Adds food to the player*. __amount__ — integer
+
+
+- **setFood** *Sets the food of the player.* __amount__ — integer
+- **addSaturation** *Adds saturation to the player*. __amount__ — integer
+- **setSaturation** *Sets the saturation of the player*. __amount__ — integer
+- **addHealth** *Adds health to the player in half-hearts. *__amount__ — integer
+- **setHealth** *Sets the health of the player in half-hearts.* __amount__ — integer
+- **damagePlayer** *Damages the player in half-hearts. *__amount__ — integer
+- **addFireTicks** *Adds to the number of ticks the player is on fire.* __ticks__ — integer
+- **setFireTicks** *Sets the number of ticks the player is on fire.* __ticks__ — integer
+- **extinguishPlayer** *Extinguishes the player* (no parameters)
+- **teleportPlayer** *Teleport the player. *__world__ — string, __locationX__ — decimal, __locationY__ — decimal, __locationZ__ — decimal, function — string ("set" or "add" to the player's location. Default is "set"), bringToSurface — boolean (default false)
+- **playerAddEffect(s)** *Add potion effects to the player. *__effect(s)__ — potion(s) see referencing potions above
+- **playerRemoveEffect(s)** *Remove the potion effects from the player. *__effect(s)__ — string(s)
+- **playerClearEffects** *Remove all potion effects from the player.* (no parameters)
+- **targetAddHealth** *Adds health to the target in half-hearts. *__amount__ — integer
+- **targetSetHealth** *Sets the health of the target in half-hearts. *__amount__ — integer
+- **damageTarget** *Damages the target in half-hearts.* __amount__ — integer
+- **killTarget** *Kills the target.* (no parameters)
+- **despawnTarget** *Despawns the target.* (no parameters)
+- **targetAddFireTicks** *Adds to the number of ticks the target is on fire.* __ticks__ — integer
+- **targetSetFireTicks** *Sets the number of ticks the target is on fire.* __ticks__ — integer
+- **extinguishTarget** *Extinguishes the target* (no parameters)
+- **teleportTarget** *Teleport the target.* __world__ — string, __locationX__ — decimal, __locationY__ — decimal, __locationZ__ — decimal, function — string ("set" or "add" to the target's location. Default is "set"), bringToSurface — boolean (default false)
+- **targetAddEffect(s)** *Add potion effects to the target.* __effect(s)__ — potion(s) see referencing potions above
+- **targetRemoveEffect(s)** *Remove the potion effects from the target.* __effect(s)__ — string(s)
+- **targetClearEffects** *Remove all potion effects from the target*. (no parameters)
+- **none***runs no action.* (no parameter)
+- **runActions***Special action that runs more actions. *__actions__ — action list
+- **runSkript(s)***Special action that runs Skript code with the specified ID*. __actionID(s)__ — the id(s) of the actions to run in the Skript files
+
+****Special Action Parameters****
+**Valid for every action**
+
+- ****probability******** — decimal between 0.0 and 1.0 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time.
+- **tickDelay —**number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running
+- **runInterval****** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
+
+**Message and Command Placeholders**
+In messages and commands, the following things are placeholders that are automatically replaced:
+
+**{player}** is replaced with the player's name
+
+**{location.world}, {location.x}, {location.y}, {location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
+
+**{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
+
+**{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
+
+**Notes**
+** skullOwner only works if the item is a player head
+*** if overridePermisisons is true, the player will run the command even if they don't have permission
+**** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
+
+**Short Handlers Example Usage**
