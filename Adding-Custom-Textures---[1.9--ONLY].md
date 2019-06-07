@@ -1,0 +1,37 @@
+*This page is still under construction. All of this info is available on the SpigotMC website at under "Spoiler: Adding Custom Textures to Items" and "Spoiler: Adding Custom Textures to Blocks"[spigotmc.org/resources/CustomItems.63848/](https://www.spigotmc.org/resources/.63848/) — it just needs to be formatted for here*
+
+# Custom Item Textures
+
+## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files here
+
+Custom Textures enable you to define a custom texture from a resource pack to be used for an item. To add a custom texture:
+
+1. Set the textureID of the item in its item.yml to a number from **1** to **1560**. This will be its texture ID. 
+2. Make sure there's a folder under assets/minecraft/models/item. If there is not, create that folder.
+3. Download the correct ZIP file for your server's Minecraft version. **If you're using Minecraft 1.14 or above**, download [this file](amazonaws.com/projects.store/spigot/CustomItemsModelFiles.zip).
+
+If you're using Minecraft 1.13 or below, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.13_OR_BELOW_ONLY.zip).
+
+You should ultimately end up with something akin to this: ![](https://proxy.spigotmc.org/108ebbea5fc5bb7bb3a0d65bc928513db89047b3?url=https%3A%2F%2Fi.imgur.com%2F4Tg3XKJ.png)
+
+4. Go to the `assets/minecraft/textures/item` folder of the resource pack. If this folder doesn't already exist, create it (**it's very important that its exactly `assets/minecraft/textures/item`**)
+
+5. In the `assets/minecraft/textures/item` folder, create a new folder called "custom". This is where you'll be adding all of your custom items.
+
+Now, every time you want to give an item a custom texture, set the texture ID in its .yml file to a unique ID, and then in the `assets/minecraft/textures/item/custom` folder, create a new png file called "texture<id>.png", corresponding to the ID.
+
+For example, if you created a custom item and set its texture ID to 42, its custom texture would be at `assets/minecraft/textures/item/custom/texture42.png`.
+
+After doing this, your file structure should look similar to this:
+![](https://proxy.spigotmc.org/778e23c7f250d94bacfef0d834fd10d6a86630c5?url=https%3A%2F%2Fi.imgur.com%2F4q2A7wk.png)
+
+This texture would show up for a custom item with an item file like this:
+
+```YAML
+name: "My Custom Textured Item"
+
+item:
+ # This corresponds to texture42.png in the resource pack
+  textureID: 42
+  displayName: "My Custom Item"
+```
