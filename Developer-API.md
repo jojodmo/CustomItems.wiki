@@ -1,5 +1,7 @@
 # Better documentation coming soon
 
+### If you don't have Custom Items, you can still include the Custom Items API in your plugin! Just use this placeholder jar: https://github.com/jojodmo/CustomItems/blob/master/CustomItemsAPI_PLACEHOLDER.jar. Note that this is non-functional, but when a server with Custom Items installed uses your plugin, the API will work as intended!
+
 The API can be accessed using the class
 `com.jojodmo.customitems.api.CustomItemsAPI`
 
