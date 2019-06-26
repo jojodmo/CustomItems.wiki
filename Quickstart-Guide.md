@@ -22,20 +22,10 @@ The first step of creating a custom item is creating its YML file. Simply put it
 #in myCustomItem.yml:
 name: "My Custom Item"
 
-canBeUsedGenerically: [true/false]
-canBePlaced: [true/false]
 item: [item]
 ```
 
-**canBeUsedGenerically**
-_boolean — OPTIONAL — default: false_
-Whether or not this custom item can be used in place of its native Minecraft counterpart. For example, if the item you create below is cobblestone, and this were set to true, this custom item could be used in crafting recipes in place of cobblestone.
-**It is recommended that you keep this false.**
-
-**canBePlaced**
-boolean — OPTIONAL — default: same as canBeUsedGenerically if set, otherwise true
-
-If this custom item is a block, whether or not it can be placed. For example, if the item you create below is cobblestone, and this were set to false, players would not be able to build using your custom item.
+For a full list of the valid entries, visit 
 
 ### Item
 The next item to add is... `item`. This will the the item that your custom item appears and functions as.
