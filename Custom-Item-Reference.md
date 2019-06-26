@@ -10,7 +10,7 @@ myList:
   - "item 2"
 ```
 
-**Reference Lists**
+**Reference Lists**<br>
 [Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
 [Minecraft Entity Type List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)<br>
 [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)<br>
