@@ -31,7 +31,7 @@ enchantments:
   # Unbreaking 3
   "minecraft:DURABILITY": 3
   # Thorns 2
-  "minecraft:THORNS": 2[/CODE][/SPOILER]
+  "minecraft:THORNS": 2
 ```
 
 **Referencing Potions**
