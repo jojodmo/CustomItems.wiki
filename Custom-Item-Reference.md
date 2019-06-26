@@ -45,7 +45,7 @@ time: (number - seconds | default: 20)
 strength: (number | default: 1)
 particles: (true/false | default: true)
 ambient: (true/false | default: true)
-showIcon (true/false | default: true)
+showIcon: (true/false | default: true)
 ```
 
 
