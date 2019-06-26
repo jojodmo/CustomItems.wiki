@@ -75,16 +75,6 @@ glows: (true/false | default: false)
 handlers: (handlers - see below)
 ```
 
-**canBeUsedGenerically**
-_boolean — OPTIONAL — default: false_
-Whether or not this custom item can be used in place of its native Minecraft counterpart. For example, if the item you create below is cobblestone, and this were set to true, this custom item could be used in crafting recipes in place of cobblestone.
-**It is recommended that you keep this false.**
-
-**canBePlaced**
-boolean — OPTIONAL — default: same as canBeUsedGenerically if set, otherwise true
-
-If this custom item is a block, whether or not it can be placed. For example, if the item you create below is cobblestone, and this were set to false, players would not be able to build using your custom item.
-
 # [item]
 
 ```yml
