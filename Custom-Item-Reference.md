@@ -55,9 +55,9 @@ showIcon (true/false | default: true)
 #in myCustomItem.yml:
 name: [string]
 
-item: [item]
+item: [item - see below]
 
-block: (block)
+block: (block - see below)
 
 info: (optional)
   description: (string)
@@ -72,7 +72,7 @@ consumable: (true/false | default: canBeUsedGenerically)
 shootable: (true/false | default: canBeUsedGenerically)
 glows: (true/false | default: false)
 
-handlers: (handlers)
+handlers: (handlers - see below)
 ```
 
 **canBeUsedGenerically**
