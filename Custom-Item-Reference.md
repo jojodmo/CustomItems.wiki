@@ -11,11 +11,11 @@ myList:
 ```
 
 **Reference Lists**
-[Minecraft Item List]('https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html')
-[Minecraft Entity Type List]('https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html')
-[Minecraft Potion Type List]('https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html')
-[Minecraft Enchantment List]('https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html')
-[Minecraft Biome List]('https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html')[/CENTER]
+[Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
+[Minecraft Entity Type List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)<br>
+[Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)<br>
+[Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)<br>
+[Minecraft Biome List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
 
 **Referencing Items**
 For custom items, use the custom item's unique id (yml file name). For Minecraft items, use the Minecraft item name (preferably prefixed with "minecraft:")
