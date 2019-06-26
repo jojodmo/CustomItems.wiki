@@ -1,6 +1,6 @@
 # General Info
 
-Everything in [brackets] is **required**. Everything in (parentheses) is *optional*.
+Everything in **[brackets] is required**. Everything in *(parentheses) is optional*.
 
 Just incase you don't know, A string is something in quotes "like this", and a list can be made using `-`'s, so a list of strings is
 
