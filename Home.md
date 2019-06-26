@@ -17,3 +17,6 @@ If appropriate, please make sure to note any major changes, additions, and revis
 If you have any questions, let me know on Discord at @jojodmo#5696.
 
 For now, check out the plugin's wiki on the spigot page at [spigotmc.org/resources/CustomItems.63848/](https://www.spigotmc.org/resources/.63848/).
+
+### Wiki Major Contributors
+Thank you [MSWS](https://www.spigotmc.org/members/267270/) for being the first one to add a lot of the information to this wiki!
