@@ -25,7 +25,7 @@ name: "My Custom Item"
 item: [item]
 ```
 
-For a full list of the valid entries, visit 
+### For a full list of the valid entries, visit https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference
 
 ### Item
 The next item to add is... `item`. This will the the item that your custom item appears and functions as.
