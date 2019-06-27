@@ -4,6 +4,8 @@
 https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI_PLACEHOLDER.jar
 Note that this is non-functional, but when a server with Custom Items installed uses your plugin, the API will work as intended!
 
+# API Documentation
+
 The API can be accessed using the class
 `com.jojodmo.customitems.api.CustomItemsAPI`
 
