@@ -9,7 +9,7 @@ Note that this is non-functional, but when a server with Custom Items installed 
 One way you can check if the server has Custom Items installed by using
 
 ```java
-boolean customItemsInstalled = Bukkit.getPluginManager().getPlugin("CustomItems") != null;
+boolean hasCUI = Bukkit.getPluginManager().getPlugin("CustomItems") != null;
 ```
 
 The API can be accessed using the class
