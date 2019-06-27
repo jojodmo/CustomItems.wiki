@@ -6,6 +6,12 @@ Note that this is non-functional, but when a server with Custom Items installed 
 
 # API Documentation
 
+One way you can check if the server has Custom Items installed by using
+
+```java
+boolean customItemsInstalled = Bukkit.getPluginManager().getPlugin("CustomItems") != null;
+```
+
 The API can be accessed using the class
 `com.jojodmo.customitems.api.CustomItemsAPI`
 
