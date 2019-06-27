@@ -1,5 +1,5 @@
 # Commands
-### All commands have the main command "/customitems"
+### All commands are prefixed by the main command "/customitems"
 Arguments in [] are mandatory
 Arguments in <> are optional
 
@@ -11,5 +11,6 @@ Arguments in <> are optional
 |give|Gives a player a number of a custom item | [Player] [Item] <Amount> | Default amount is 1
 |get|Gives yourself a number of a custom item | [Item] <Amount> | Default amount is 1
 |create|Opens a GUI to create a custom item|[ItemID]
+|edit|Opens a GUI to edit a custom item|[ItemID]
 |reload|Reloads the item files, should only be used for testing
-|blockstorage|Manage blockstorage settings|[migrate]|MySQL is available
+|blockstorage|Manage blockstorage settings|migrate [database]|database can be either MySQL or YAML
