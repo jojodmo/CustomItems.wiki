@@ -12,7 +12,7 @@ prefix — optional boolean — whether or not prefix the message(s) with the st
 # Start of unformatted info
 
 <center>
-**Valid Handlers**
+# Handlers
 
 - **rightClickAir** When a player right-clicks air with this item
 - **rightClickBlock** When a player right-clicks a block with this item
@@ -41,7 +41,7 @@ prefix — optional boolean — whether or not prefix the message(s) with the st
 - **blockInteract** When a player interacts with this block (right-clicks it)
 - **blockStep**When a player steps onto this block (called only when they switch to a new block)
 
-**Valid if Statements**
+# Conditions
 
 
 - **ifBlockType(s)** — string or string list — if the block type is (one of)
@@ -86,7 +86,7 @@ ifItemEnchants:
 - **ifStatementCombine** — string — SPECIAL PARAMETER — How the if statements should be combined. "AND" to make sure all conditions are satisfied, or "OR" to run as long as one or more of the conditions is satisfied, no matter whether or not the other conditions are satisfied. You can also use "XOR" to run the action only if exactly one statement is true — if multiple are true, or none are true, the action will not run with "XOR". Default is "AND"
 - **invertIfResult** — boolean (default false) — SPECIAL PARAMETER — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
 
-**Valid Actions and their Parameters**
+# Actions and Parameters
 **__underlined__ parameters are __required__**
 
 
