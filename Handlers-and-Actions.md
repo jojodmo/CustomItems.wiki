@@ -57,6 +57,21 @@ prefix — optional boolean — whether or not prefix the message(s) with the st
 
 - **ifItem(s)InHand** — string or string list — if the item in the player's hand is (one of)
 - **ifItem(s)InOffHand** — string or string list — if the item in the player's off hand is (one of)
+
+- **ifItemEnchants** — enchantments map — if the item in the player's hand has the given enchantments. Formatted like this:
+
+```yml
+ifItemEnchants:
+ # Only run if the item has the fortune enchantment at a level ABOVE 1
+  "minecraft:FORTUNE": "> 1"
+
+  # AND Only run if the item has a silk touch enchantment at a level LESS THAN OR EQUAL TO 2
+  "minecraft:SILK_TOUCH": "<= 2"
+
+  # AND Only run if the item has a sharpness enchantment at level 0 (doesn't have the enchantment)
+  "minecraft:SHARPNESS": "= 0"
+```
+
 - **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
 - **ifTargetType(s)** — string or string list — if the target's entity type is (one of)
