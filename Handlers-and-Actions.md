@@ -97,6 +97,19 @@ ifItemEnchants:
 - **damageItemUsed** *Damage the item in the player's hand.* amount — integer (default 1)
 
 - **setBlockType***Set the clicked block to type. *__type__ — string
+
+You can also specify a radius in `setBlockType`, to set all blocks in that radius to __type__. Just set `xRadius`, `yRadius`, and/or `zRadius`:
+
+```yml
+ifBlockType: "minecraft:DIRT"
+action: setBlockType
+type: "minecraft:GRASS"
+
+xRadius: 5
+yRadius: 1
+zRadius: 5
+```
+
 - **setDrops***Set the items to drop. *__item(s)__ — string(s)
 - **givePlayerItem** *Give the player the specified item. *__type__ — string, amount — integer (default 1)
 - **playerRemoveItem** *Remove the specified item from the player's inventory. *__type__ — string, amount — integer (default all items)
