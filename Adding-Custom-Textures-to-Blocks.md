@@ -14,9 +14,13 @@ block:
     color: "00aaff"
 ```
 
-To get started creating your own block textures, you may want to use an online tool, like this one: https://codecrafted.net/blockdesigner. If you have another tool you like to use, great! Go ahead and use that! If you know how to create resource packs, even better! Just read the spoiler below.
+To get started creating your own block textures, you may want to use an online tool, like this one: https://codecrafted.net/blockdesigner. If you have another tool you like to use, great! Go ahead and use that! If you know how to create resource packs, even better! Just read the section below **For Advanced Users Only**
 
-The website already has everything set up that needs to be set up! Just note that the resource pack generated only works on MC 1.12 — you'll have to modify it to work on MC 1.13+ or older versions (you need to edit the leather_boots.json file), and you'll need to use the correct "textureID" for the texture you'd like. You'll also likely need to take advantage of "layers" which are explained below
+The website already has everything set up that needs to be set up! Just note that the resource pack generated only works on MC 1.12 — you'll have to modify it to work on MC 1.13+ or older versions (you need to edit the leather_boots.json file), and you'll need to use the correct "textureID" for the texture you'd like. You'll also likely need to take advantage of "layers" which are explained below.
+
+Here's some example files that includes a resource pack and a few Custom Item examples (purpleGemOre.yml is a custom-textured block). This file works for 1.14 and above only:
+
+https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
 
 
 ## For Advanced Users Only
