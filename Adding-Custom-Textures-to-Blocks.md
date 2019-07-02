@@ -70,7 +70,7 @@ Here's some example files that includes a resource pack and a few Custom Item ex
 https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
 
 
-## For Advanced Users Only
+## Super-advanced: For Advanced Users Only
 
 If you're an advanced user and have a lot of knowledge on making resource packs, then this section is for you!
 
