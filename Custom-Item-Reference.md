@@ -70,7 +70,6 @@ canBeUsedGenerically: (true/false | default: false)
 canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block, or true if canBeUsedGenerically isn't set and the item is a block)
 consumable: (true/false | default: canBeUsedGenerically)
 shootable: (true/false | default: canBeUsedGenerically)
-glows: (true/false | default: false)
 
 handlers: (handlers - see below)
 ```
@@ -92,6 +91,8 @@ item:
   durability: (number | default: -1, meaning unbreakable)
   itemDamage: (number | default: 0)
   damageable: (true/false | default: true if durability is set)
+
+  glows: (true/false | default: false)
 
   hideDurability: (true/false | default: false)
   hideEnchantments: (true/false | default: false)
