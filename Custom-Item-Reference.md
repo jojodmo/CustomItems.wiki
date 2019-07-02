@@ -2,6 +2,8 @@
 
 Everything in **[brackets] is required**. Everything in *(parentheses) is optional*.
 
+For more in-depth info about some of the options, see https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item
+
 Just incase you don't know, A string is something in quotes "like this", and a list can be made using `-`'s, so a list of strings is
 
 ```yml
