@@ -6,6 +6,10 @@ More information about `texture` is on the [Adding Custom Textures to Blocks pag
 
 `drops` is a list of the items the block drops when broken. If this isn't set, then the block will drop itself when broken. To make it not drop any items, set `drops` to `null`. If you would like more control over what's dropped, set `drops` to `null` and use the `setDrops` action inside the `blockBreak` handler.
 
+### For a full list of valid entries, see https://github.com/jojodmo/CustomItems/wiki/Custom-Block-Reference
+
+# Examples
+
 This Block drops 3 diamond, 4 gold ingots, and 1 custom item with the ID "myCustomItemID"
 ```YAML
 name: "My Item Name"
