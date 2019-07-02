@@ -74,7 +74,7 @@ https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
 
 If you're an advanced user and have a lot of knowledge on making resource packs, then this section is for you!
 
-Under the texture key, you can have all of the following:
+If you're using the "expanded" texture format above, you can have all of the following under the texture key
 
 **oldTextureFormat** — optional boolean (default false) — whether or not the old texture format should be used: This has no effect in versions under MC 1.14, but if used on Minecraft 1.14, this will make textureID act on the item's damage rather than it's NBT tag CustomModelData
 
