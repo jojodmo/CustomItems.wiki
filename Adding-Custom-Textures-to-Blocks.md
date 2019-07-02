@@ -1,8 +1,52 @@
+There are two ways to create custom textures for blocks — one that is simple and easy to use, and another that is a little more involved, but allows you to pack all of your textures into a very small file.
+
+The easy-to-use method supports up to 160 textures, and the advanced method supports unlimited textures.
+
+# Easy-to-use method (recommended)
+
+Here's some example files that includes a resource pack and a few Custom Item examples (blueGemOre.yml is a custom-textured block). This file works for 1.14 and above only:
+
+https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
+
+You can set the texture ID of a block by setting "textureID" under the block's "texture" key:
+
+```YAML
+name: "CUI Diamond Block"
+item:
+  material: "minecraft:DIAMOND_BLOCK"
+  displayName: "&bCUI Diamond Block"
+
+canBeUsedGenerically: false
+canBePlaced: true
+
+block:
+  texture:
+    # Corresponds to /assets/minecraft/textures/block/custom/block042.png
+    textureID: 42 
+```
+
+And that's all! whatever you set textureID to is the file that the block corresponds to in /assets/minecraft/textures/block/custom.
+
+Each png file is prefixed by "block" and then the textureID, with leading zeros so that the id is exactly three numbers long:
+
+Texture ID 1 corresponds to /assets/minecraft/textures/block/custom/block001.png<br>
+Texture ID 9 corresponds to /assets/minecraft/textures/block/custom/block009.png<br>
+Texture ID 10 corresponds to /assets/minecraft/textures/block/custom/block010.png<br>
+Texture ID 99 corresponds to /assets/minecraft/textures/block/custom/block099.png<br>
+Texture ID 100 corresponds to /assets/minecraft/textures/block/custom/block100.png<br>
+Texture ID 160 corresponds to /assets/minecraft/textures/block/custom/block160.png
+
+This method supports up to 160 textures. If you need more custom block textures, look into the advanced method below, which supports unlimited textures.
+
+And that's it!
+
+# Advanced method (recommended for advanced users only)
 You can set the custom texture of a block by setting "texture" under the "block" key of the item yml file:
 
 ```YAML
-name: "Compressed Cobblestone"
+name: "CUI Golden Block"
 item:
+  material: "minecraft:DIAMOND_BLOCK"
   displayName: "&bCUI Golden Block"
 
 canBeUsedGenerically: false
@@ -10,9 +54,12 @@ canBePlaced: true
 
 block:
   texture:
+    format: "expanded"
     textureID: 42
     color: "00aaff"
 ```
+
+For this format, you need to set "format" to "expanded" under "texture"
 
 To get started creating your own block textures, you may want to use an online tool, like this one: https://codecrafted.net/blockdesigner. If you have another tool you like to use, great! Go ahead and use that! If you know how to create resource packs, even better! Just read the section below **For Advanced Users Only**
 
@@ -42,6 +89,7 @@ In addition to all this, you can also specify up to three layers for the block t
 ```YAML
 block:
   texture:
+    format: expanded
     layer0:
       textureID: 13
       material: "minecraft:LEATHER_BOOTS"
