@@ -66,6 +66,8 @@ info: (optional)
   obtaining: (string)
   relatedItems: (string list)
 
+recipes: (recipe list - see below)
+
 canBeUsedGenerically: (true/false | default: false)
 canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block, or true if canBeUsedGenerically isn't set and the item is a block)
 consumable: (true/false | default: canBeUsedGenerically)
@@ -99,6 +101,10 @@ item:
   hideFlags: (true/false | default: false)
 
 ```
+
+# (recipe list)
+
+Coming soon...
 
 # (block)
 
