@@ -4,6 +4,9 @@ Everything in **[brackets] is required**. Everything in *(parentheses) is option
 
 For more info on referencing items, biomes, and other things, see https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference 
 
+For more in-depth info about some of the options, see
+https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block
+
 # Top level entries
 
 ```yml
