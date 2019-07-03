@@ -156,8 +156,9 @@ zRadius: 5
 - **tickDelay —**number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running
 - **runInterval****** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
 
-**Message and Command Placeholders**
+# Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced:
+This also works for the actions "teleportPlayer" and "teleportTarget"
 
 **{player}** is replaced with the player's name
 
@@ -167,7 +168,9 @@ In messages and commands, the following things are placeholders that are automat
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
-**Notes**
+In 
+
+### Notes
 ** skullOwner only works if the item is a player head
 *** if overridePermisisons is true, the player will run the command even if they don't have permission
 **** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
