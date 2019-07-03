@@ -110,6 +110,8 @@ item:
 
 Coming soon...
 
+For now, see https://github.com/jojodmo/CustomItems/wiki/Example-Configurations
+
 # (armor)
 
 ```yml
