@@ -157,8 +157,8 @@ zRadius: 5
 - **runInterval****** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
 
 # Message and Command Placeholders
-In messages and commands, the following things are placeholders that are automatically replaced:
-This also works for the actions "teleportPlayer" and "teleportTarget"
+In messages and commands, the following things are placeholders that are automatically replaced.
+This also works in the actions "teleportPlayer" and "teleportTarget".
 
 **{player}** is replaced with the player's name
 
