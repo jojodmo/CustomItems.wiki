@@ -59,6 +59,8 @@ name: [string]
 
 item: [item - see below]
 
+armor: (armor - see below)
+
 block: (block - see below)
 
 info: (optional)
@@ -107,6 +109,16 @@ item:
 # (recipe list)
 
 Coming soon...
+
+# (armor)
+
+```yml
+#in myCustomItem.yml
+armor:
+  strength: (number from 0 to 100 - recommended max is 20 | default: 0)
+```
+
+*strength* is the protective strength of the armor, where 0 is nothing and 100 makes the player invincible. This adds for each piece of armor the player is wearing, so if the player wears a full set of armor with strength "25", they will be invincible.
 
 # (block)
 
