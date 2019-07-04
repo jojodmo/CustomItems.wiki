@@ -117,10 +117,13 @@ For now, see https://github.com/jojodmo/CustomItems/wiki/Example-Configurations
 ```yml
 #in myCustomItem.yml
 armor:
-  strength: (number from 0 to 100 - recommended max is 20 | default: 0)
+  strength: (number from 0 to 100 - recommended max is 25 | default: 0)
+  blastResistance: (number from 0 to 100 - recommended max is (25 - strength) | default: 0)
 ```
 
 *strength* is the protective strength of the armor, where 0 is nothing and 100 makes the player invincible. This adds for each piece of armor the player is wearing, so if the player wears a full set of armor with strength "25", they will be invincible.
+
+*blastResistance* stacks with strength when the user is damaged by an explosion. So strength 25 and blastResistance 75 makes the user invincible to explosions
 
 # (block)
 
