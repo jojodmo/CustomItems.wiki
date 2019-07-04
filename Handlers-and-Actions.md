@@ -158,7 +158,6 @@ zRadius: 5
 
 # Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced.
-This also works in the actions "teleportPlayer" and "teleportTarget".
 
 **{player}** is replaced with the player's name
 
@@ -168,7 +167,15 @@ This also works in the actions "teleportPlayer" and "teleportTarget".
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
-In 
+This also works in the actions "teleportPlayer" and "teleportTarget":
+
+```yml
+action: teleportPlayer
+world: "{target.location.world}"
+locationX: "{target.location.x}"
+locationY: "{target.location.y}"
+locationZ: "{target.location.z}"
+``` 
 
 ### Notes
 ** skullOwner only works if the item is a player head
