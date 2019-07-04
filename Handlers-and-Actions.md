@@ -171,6 +171,9 @@ This also works in the actions "teleportPlayer" and "teleportTarget":
 
 ```yml
 action: teleportPlayer
+
+# It's important to put the quotation marks
+# around the placeholders
 world: "{target.location.world}"
 locationX: "{target.location.x}"
 locationY: "{target.location.y}"
