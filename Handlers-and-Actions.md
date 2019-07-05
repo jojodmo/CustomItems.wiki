@@ -9,6 +9,8 @@ message — string — the message to send the player<br>
 messages — string list — the list of message to send the player<br>
 prefix — optional boolean — whether or not prefix the message(s) with the string given in the config.yml — default : true
 
+Or, if you have a better way of formatting, that works too!
+
 # Start of unformatted info
 
 <center>
@@ -155,6 +157,7 @@ zRadius: 5
 - ****probability******** — decimal between 0.0 and 1.0 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time.
 - **tickDelay —**number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running
 - **runInterval****** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
+- **cooldown** — number (default 0) - the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
 # Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced.
@@ -166,6 +169,8 @@ In messages and commands, the following things are placeholders that are automat
 **{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
+
+**{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
 This also works in the actions "teleportPlayer" and "teleportTarget":
 
