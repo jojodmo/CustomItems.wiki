@@ -22,7 +22,7 @@ block:
   doPhysics: (true/false | default: block's default)
 
   exp: (number | defualt: 0)
-  calculateFortuneDrops: (true/false | default: true)
+  calculateFortuneDrops: (true/false | default: false)
   drops: (item map)
     itemReferenceString: [number]
     itemReferenceString2: [number]
