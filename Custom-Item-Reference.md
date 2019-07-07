@@ -82,6 +82,8 @@ enchantable: (true/false | default: true, or canBeUsedGenerically if set)
 handlers: (handlers - see below)
 ```
 
+See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
+
 # [item]
 
 ```yml
@@ -110,6 +112,8 @@ item:
   hideFlags: (true/false | default: false)
 
 ```
+
+see: [(attributes)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#attributes)
 
 # (recipe list)
 
