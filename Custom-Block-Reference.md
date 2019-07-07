@@ -20,7 +20,8 @@ block:
   texture: (block texture - see below)
 
   doPhysics: (true/false | default: block's default)
-  
+
+  exp: (number | defualt: 0)  
   drops: (item map)
     itemReferenceString: [number]
     itemReferenceString2: [number]
