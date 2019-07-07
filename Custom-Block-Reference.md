@@ -22,7 +22,8 @@ block:
   doPhysics: (true/false | default: block's default)
 
   exp: (number | defualt: 0)
-  calculateFortuneDrops: (true/false | default: false)
+  doFortuneDrops: (true/false — only takes effect when "drops" is used below | default: false)
+  doSilkTouchDrops: (true/false | default: false)
   drops: (item map)
     itemReferenceString: [number]
     itemReferenceString2: [number]
