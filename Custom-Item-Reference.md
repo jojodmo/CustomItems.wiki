@@ -145,11 +145,9 @@ attributes:
 
 You can find more info about what each option does at these pages:
 
-Operator Options: https://minecraft.gamepedia.com/Attribute#Operations
-Attribute Modifiers: http://minecraft.gamepedia.com/Attribute#Modifiers
+Operator Options: https://minecraft.gamepedia.com/Attribute#Operations<br>
+Attribute Modifiers: http://minecraft.gamepedia.com/Attribute#Modifiers<br>
 Item Attributes: http://minecraft.gamepedia.com/Player.dat_format#Attribute_Modifiers
-
-For now, see https://www.spigotmc.org/resources/63848/update?update=286400
 
 # (block)
 
