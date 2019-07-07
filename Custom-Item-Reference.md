@@ -125,7 +125,7 @@ recipes:
         amount: (number | default: 1)
         key: [character - ONLY FOR SHAPED RECIPES - the character in the shape for this item]
       -
-        item: [string - item reference 2 - see above
+        item: [string - item reference 2 - see above]
         # ...
       -
         #... etc
@@ -149,7 +149,7 @@ recipes:
   # Start of a new SHAPELESS recipe
   -
     shaped: false
-    items:
+    items: [required]
       -
         item: [string - item reference - see above]
         amount: (number | default: 1)
@@ -175,6 +175,10 @@ items:
     item: "minecraft:STICK"
     key: 'b'
 ```
+
+If you set `permission` to "magicStick", for example, the player will be required to have the permission `customitems.recipe.magicStick` to craft that recipe. 
+
+If you'd like to make it so that the permissions are NOT prefixed, set `prefixPermissions` to `false`. If `prefixPermissions` is `false` AND `permission` is set to "myPermission.magicStick", the player will be required to have the permission "myPermission.magicStick". If `prefixPermissions` is not set or `true`, they will need the permission "customitems.recipe.myPermission.magicStick"
 
 For more info, see https://github.com/jojodmo/CustomItems/wiki/Example-Configurations
 
