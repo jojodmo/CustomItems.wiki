@@ -74,8 +74,10 @@ recipes: (recipe list - see below)
 
 canBeUsedGenerically: (true/false | default: false)
 canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block, or true if canBeUsedGenerically isn't set and the item is a block)
+
 consumable: (true/false | default: canBeUsedGenerically)
 shootable: (true/false | default: canBeUsedGenerically)
+enchantable: (true/false | default: true, or canBeUsedGenerically if set)
 
 handlers: (handlers - see below)
 ```
@@ -111,9 +113,70 @@ item:
 
 # (recipe list)
 
-Coming soon...
+```yml
+#in myCustomItem.yml
+recipes:
+  # Start of a new recipe
+  -
+    shaped: [true / false]
+    items: [required - see the two recipes below this one for more info]
+      -
+        item: [string - item reference - see above]
+        amount: (number | default: 1)
+        key: [character - ONLY FOR SHAPED RECIPES - the character in the shape for this item]
+      -
+        item: [string - item reference 2 - see above
+        # ...
+      -
+        #... etc
+    
+    resultAmount: (number | default: 1)
+    permission: (string - permission required to use this recipe - becomes "customitems.recipe.PERMISSION_HERE")
+    noPermissionMessage: (string | default: "You don't have permission!")
 
-For now, see https://github.com/jojodmo/CustomItems/wiki/Example-Configurations
+  # Start of a new SHAPED recipe
+  -
+    shaped: true
+    shape: [string list representing shape — see below]
+    items: [required]
+      -
+        item: [string — item reference — see above]
+        key: [character — the character in the shape for this item]
+        amount: (number | default: 1)
+      -
+        # ... etc
+
+  # Start of a new SHAPELESS recipe
+  -
+    shaped: false
+    items:
+      -
+        item: [string - item reference - see above]
+        amount: (number | default: 1)
+      -
+        # ... etc
+    
+```
+
+`shape` is the shape of the recipe, and is for SHAPED recipes only. Any character in the shape that doesn't exist in the `items` key.
+
+This will create the diamond pickaxe recipe, and `x` is a blank slot because it does not exist in the items map:
+
+```yml
+shape:
+  - "aaa"
+  - "xbx"
+  - "xbx"
+items:
+  -
+    item: "minecraft:DIAMOND"
+    key: 'a'
+  -
+    item: "minecraft:STICK"
+    key: 'b'
+```
+
+For more info, see https://github.com/jojodmo/CustomItems/wiki/Example-Configurations
 
 # (armor)
 
