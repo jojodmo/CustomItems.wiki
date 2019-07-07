@@ -137,6 +137,10 @@ attributes:
     amount: [decimal]
     operator: (string - options "0", "1", and "2". See below for more info | default: "0", or "add")
     slots: (string list — options: "mainHand", "offHand", "feet", "legs", "chest", and "head" | default: "mainHand" and "offHand")
+  (attribute 2 name):
+    # ...
+  (attribute 3 name):
+    # ... etc
 ```
 
 You can find more info about what each option does at these pages:
