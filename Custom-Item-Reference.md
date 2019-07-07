@@ -104,6 +104,7 @@ item:
 
   hideDurability: (true/false | default: false)
   hideEnchantments: (true/false | default: false)
+  hideAttributes: (true/false | default: true if attributes set, otherwise false)
   hideFlags: (true/false | default: false)
 
 ```
@@ -129,7 +130,22 @@ armor:
 
 # (attributes)
 
-Coming soon...
+```yml
+attributes:
+ #Valid options for attribute name are "maxHealth", "speed", "attackDamage", "armor", "armorToughness", "attackSpeed", "luck"
+  [attribute name - string]:
+    amount: [decimal]
+
+    operator: (string - options "0", "1", and "2". See below for more info | default: "0", or "add")
+
+    slots: (string list — options: "mainHand", "offHand", "feet", "legs", "chest", and "head" | default: "mainHand" and "offHand")
+```
+
+You can find more info about what each option does at these pages:
+
+Operator Options: https://minecraft.gamepedia.com/Attribute#Operations
+Attribute Modifiers: http://minecraft.gamepedia.com/Attribute#Modifiers
+Item Attributes: http://minecraft.gamepedia.com/Player.dat_format#Attribute_Modifiers
 
 For now, see https://www.spigotmc.org/resources/63848/update?update=286400
 
