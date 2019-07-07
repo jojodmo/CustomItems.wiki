@@ -88,6 +88,8 @@ item:
   material: [string]
   textureID: (number | default: nothing)
 
+  attributes: (attributes — see below)
+
   displayName: (string)
   lore: (list of strings)
   enchantments: (list of strings)
@@ -124,6 +126,12 @@ armor:
 *strength* is the protective strength of the armor, where 0 is nothing and 100 makes the player invincible. This adds for each piece of armor the player is wearing, so if the player wears a full set of armor with strength "25", they will be invincible.
 
 *blastResistance* stacks with strength when the user is damaged by an explosion. So strength 25 and blastResistance 75 makes the user invincible to explosions
+
+# (attributes)
+
+Coming soon...
+
+For now, see https://www.spigotmc.org/resources/63848/update?update=286400
 
 # (block)
 
