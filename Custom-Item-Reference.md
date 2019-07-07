@@ -130,6 +130,8 @@ armor:
 
 # (attributes)
 
+There are two ways to set attributes. The simple way is to set an attribute for a selection of slots:
+
 ```yml
 attributes:
   #Valid options for attribute name are "maxHealth", "speed", "attackDamage", "armor", "armorToughness", "attackSpeed", "luck"
@@ -142,6 +144,24 @@ attributes:
   (attribute 3 name):
     # ... etc
 ```
+
+A more advanced way that is more powerful is to set an attribute for each slot:
+
+```yml
+attributes:
+  [attribute name - string]:
+    [slot name — string]:
+      amount: [decimal]
+      operator: (string - options "0", "1", and "2". See below for more info | default: "0", or "add")
+    (slot 2 name - string):
+      # ...
+    (slot 3 name — string):
+      # ...
+  (attribute 2 name):
+    [slot name — string]:
+      # ... etc
+```
+
 
 You can find more info about what each option does at these pages:
 
