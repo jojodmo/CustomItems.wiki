@@ -15,6 +15,8 @@ The API can be accessed using the class
 
 Each method has JavaDocs attached, so you can read the documentation by looking at those. Here are two important methods:
 
+# Parsing `String`s to `ItemStack`s
+
 ```java
 ItemStack getCustomItem(String id)
 ```
@@ -36,13 +38,15 @@ public ItemStack matchItemStack(String input){
 }
 ```
 
-Another method is
+# Finding an `ItemStack`'s Custom Item ID
 
 ```java
 String getCustomItemID(ItemStack stack)
 ```
 
 This will return the Custom Item ID of the `ItemStack` stack, or `null` if the stack is not a Custom Item.
+
+# API Documentation
 
 There's lots of more methods available in the API! You can view the source code of the API here to see a full list of available methods, and documentation on each: 
 
