@@ -13,16 +13,37 @@ boolean hasCUI = Bukkit.getPluginManager().getPlugin("CustomItems") != null;
 The API can be accessed using the class
 `com.jojodmo.customitems.api.CustomItemsAPI`
 
-Each method has JavaDocs attached, so you can read the documentation by looking at those. The most important methods are:
+Each method has JavaDocs attached, so you can read the documentation by looking at those. Here are two important methods:
 
 ```java
 ItemStack getCustomItem(String id)
 ```
 
-and
+Returns the ItemStack that is represented by the Custom Item with the ID `id`, or `null` if it doesn't exist. This also handles the plugin's prefix for item IDs, so you could easily add this to your plugin, and allow players to use item IDs like "cui:myCustomItem".
+
+You can easily add two lines of code to your method of parsing `ItemStack`s from `String`s to allow players to use Custom Item IDs like "cui:myCustomItem" in your plugin!
+
+```java
+String input = "cui:myCustomItem";
+ItemStack matched = matchItemStack(input);
+
+public ItemStack matchItemStack(String input){
+  ItemStack is = CustomItemsAPI.getCustomItem(input); // line one to add
+  if(is != null){return is;} // line two to add
+
+  //your other ItemStack matching code, like
+  return new ItemStack(Material.matchMaterial(input));
+}
+```
+
+Another method is
 
 ```java
 String getCustomItemID(ItemStack stack)
 ```
 
-You can also view the source code of the API here: https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI.java
+This will return the Custom Item ID of the `ItemStack` stack, or `null` if the stack is not a Custom Item.
+
+There's lots of more methods available in the API! You can view the source code of the API here to see a full list of available methods, and documentation on each: 
+
+https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI.java
