@@ -1,0 +1,151 @@
+# config.yml
+
+```yml
+# The prefix for messages sent to players on your server
+#
+# default: "[CustomItems]"
+prefix: "[CustomItems]"
+
+
+# Minecraft items that are excluded from the permissions
+# customitem.info.native and customitem.inspect.native
+# this should likely be set to nothing, but is currently
+# set to diamond and emerald as an example.
+nativeItemPermissionExclusions:
+  - DIAMOND
+  - EMERALD
+
+
+# How custom blocks can be stored. Valid options are "yaml" and "mysql"
+#
+# "yaml" will store all custom blocks in the file blocks.yml
+#
+# "mysql" will store all custom blocks in a MySQL database. You
+# must provide the credentials for this database below under blockStorageMySQL
+#
+# If you were previously using YAML storage and would like to switch to MySQL,
+# change this to MySQL and enter the information under blockStorageMySQL below.
+# Then, restart your server, and run the command "customitems blockstorage migrate MySQL" FROM THE CONSOLE.
+# Once you verify that you would like to migrate from YAML to MySQL, everything will be migrated.
+# Likewise, to migrate from MySQL to YAML, run "customitems blockstorage migrate YAML" from the console.
+# Be careful! Migrating will slow down your server a lot, and could crash it if you don't have enough RAM allocated.
+#
+# default: yaml
+blockStorageFormat: yaml
+
+
+
+# Information about the MySQL Server for storing blocks
+# This is only used if blockStorageFormat above is set to "mysql"
+blockStorageMySQL:
+  #IP, port, and credentials to connect to the MySQL server
+  ip: localhost
+  port: 3306
+  username: username
+  password: password
+
+  # The database and table to store the custom items
+  database: database
+  table: CustomItemsBlocks
+
+  # The number of times to reconnect to the database after
+  # the connection fails or times out.
+  #
+  # If you experience errors with your MySQL server timing
+  # out, you should increase this number.
+  #
+  # Default: 4
+  maxReconnects: 4
+
+
+# Set to true if you want your server to crash if your items.yml file is invalid
+# This is NOT RECOMMENDED, and should only be used when a custom item being
+# treated as a normal Minecraft item, or one of the custom items not working
+# would have dire consequences.
+#
+# default: false
+forceCrashOnInvalidItem: false
+
+
+# Set to true if you want your server to crash if it can not connect to your MySQL server.
+# This is NOT RECOMMENDED, and should only be used when a custom block being
+# treated as a normal Minecraft block, or one of the custom blocks not working
+# would have dire consequences. If you're using yaml storage, your server will
+# never be forced to crash.
+#
+# default: false
+forceCrashOnInvalidMySQL: false
+
+# The language the plugin should use (some things may still be in english)
+# Valid languages as of now are "en" (english), "it" (italian), and "cn" (chinese)
+#
+# default: en
+language: en
+
+# Only has an effect for Minecraft versions 1.14 and up
+#
+# Before Minecraft 1.14, custom textures were added to items by giving
+# the items a custom damage value. However, in Minecraft 1.14, a new, better
+# way to do this was introduced. Set this to true if you want to use the old,
+# pre- Minecraft 1.14 resource pack format.
+# It is recommended that you keep this as "false";
+#
+# default: false
+useOldResourcePackFormat: false
+```
+
+# inventories.yml
+
+```yml
+# The items that will be used in item GUIs,
+# such as when running /cui inspect or /cui info
+#
+# You could set these to custom items to get some cool effects
+# (see "referencing items" in either items/compressedCobblestone.yml or on the wiki at
+# https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference if you're unsure how to do this)
+#
+# For example, you could make a new custom item that looks like a back button, and use
+# that for previousMenu
+
+menuItems:
+  previousMenu: "minecraft:OBSIDIAN"
+  information: "minecraft:PAPER"
+  making: "minecraft:ENDER_EYE"
+  crafting: "minecraft:CRAFTING_TABLE"
+  obtaining: "minecraft:COMPASS"
+  usage: "minecraft:DIAMOND_PICKAXE"
+  downArrow: "minecraft:GLASS_PANE"
+  upArrow: "minecraft:GLASS_PANE"
+  noPermission: "minecraft:RED_STAINED_GLASS_PANE"
+  craftingResultArrow: "minecraft:LIME_STAINED_GLASS_PANE"
+  relatedItemsLeftArrow: "minecraft:BLUE_STAINED_GLASS_PANE"
+  relatedItemsDownArrow: "minecraft:WHITE_STAINED_GLASS_PANE"
+  relatedItemsRightArrow: "minecraft:BLUE_STAINED_GLASS_PANE"
+
+# Whether or not categories should be enabled. Set to "true" to enable categories
+categoriesEnabled: false
+
+# Item Categories along with the items that represent them
+# You can add items to categories by setting "category" in
+# the item's YML file.
+#
+# Any item that doesn't have a category will be put in the
+# "miscellaneous" category by default.
+#
+# The format is
+#
+#   category:
+#     itemName: ...
+#     item: ...
+#
+# Where the item is the item that represents this category.
+# This can be a Minecraft item or a Custom Item. See referencing
+# items above.
+#
+# itemName is the name that appears in the Custom Item list inventory
+# You can use &color codes in this name
+categories:
+  miscellaneous:
+    itemName: "&dMiscellaneous"
+    item: "minecraft:DIAMOND_PICKAXE"
+```
