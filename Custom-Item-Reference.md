@@ -56,6 +56,7 @@ showIcon: (true/false | default: true)
 ```yml
 #in myCustomItem.yml:
 name: [string]
+category: (string | default: "miscellaneous")
 
 version: (number | default: 1)
 forceUpdate: (true/false | default: false)
