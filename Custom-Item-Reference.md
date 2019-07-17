@@ -207,10 +207,13 @@ armor:
 
 # (attributes)
 
+The attributes key should go under the "items" key
+
 There are two ways to set attributes. The simple way is to set an attribute for a selection of slots:
 
 ```yml
-attributes:
+item:
+ attributes:
   #Valid options for attribute name are "maxHealth", "speed", "attackDamage", "armor", "armorToughness", "attackSpeed", "luck"
   [attribute name - string]:
     amount: [decimal]
@@ -225,7 +228,8 @@ attributes:
 A more advanced way that is more powerful is to set an attribute for each slot:
 
 ```yml
-attributes:
+item:
+ attributes:
   [attribute name - string]:
     [slot name — string]:
       amount: [decimal]
