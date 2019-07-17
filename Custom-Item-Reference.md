@@ -207,7 +207,7 @@ armor:
 
 # (attributes)
 
-The attributes key should go under the "items" key
+The attributes key should go under the "item" key
 
 There are two ways to set attributes. The simple way is to set an attribute for a selection of slots:
 
