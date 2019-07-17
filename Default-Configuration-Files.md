@@ -92,6 +92,30 @@ language: en
 #
 # default: false
 useOldResourcePackFormat: false
+
+# Whether or not to force the user to download your server's resource pack
+#
+# Set this to true to automatically kick players from your server if they
+# decline or your resource pack or the download fails.
+# Keep in mind that this may have an adverse effect on your playerbase.
+#
+# Players with the permission customitems.resourcePack.ignore will not
+# be kicked
+#
+# default: false
+forceResourcePack: false
+
+# The message to send when a player declines your server's
+# Resource pack. You can use &color codes
+#
+# default: "You must accept the resource pack request"
+resourcePackDeclinedKickMessage: "You must accept the resource pack request"
+
+# The message to send when a player accepts your server's
+# resource pack, but the download fails. You can use &color codes
+#
+# default: "The resource pack did not successfully download. Please check your internet connection and try again in a few seconds. If you believe this is an error, please contact the server administrators."
+resourcePackDownloadFailedKickMessage: "The resource pack did not successfully download. Please check your internet connection and try again in a few seconds. If you believe this is an error, please contact the server administrators."
 ```
 
 # inventories.yml
