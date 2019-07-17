@@ -10,7 +10,9 @@ Custom Textures enable you to define a custom texture from a resource pack to be
 2. Make sure there's a folder under assets/minecraft/models/item. If there is not, create that folder.
 3. Download the correct ZIP file for your server's Minecraft version. **If you're using Minecraft 1.14 or above**, download [this file](amazonaws.com/projects.store/spigot/CustomItemsModelFiles.zip).
 
-If you're using Minecraft 1.13 or below, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.13_OR_BELOW_ONLY.zip).
+If you're using Minecraft 1.12 or below, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.12_OR_BELOW_ONLY.zip).
+
+If you're using Minecraft 1.13, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.13_OR_BELOW_ONLY.zip)
 
 You should ultimately end up with something akin to this: ![](https://proxy.spigotmc.org/108ebbea5fc5bb7bb3a0d65bc928513db89047b3?url=https%3A%2F%2Fi.imgur.com%2F4Tg3XKJ.png)
 
