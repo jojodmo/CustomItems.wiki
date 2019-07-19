@@ -116,6 +116,27 @@ resourcePackDeclinedKickMessage: "You must accept the resource pack request"
 #
 # default: "The resource pack did not successfully download. Please check your internet connection and try again in a few seconds. If you believe this is an error, please contact the server administrators."
 resourcePackDownloadFailedKickMessage: "The resource pack did not successfully download. Please check your internet connection and try again in a few seconds. If you believe this is an error, please contact the server administrators."
+
+# Whether or not to enable fallback block textures
+#
+# Set this to true to and players who do not have your resource pack downloaded
+# Will see the fallback Minecraft texture for custom textured blocks
+#
+# You can set a block's fallback texture under "fallback" in the "texture" section of the "blocks" section in your item yml file
+#
+# default: false
+doFallbackTextures: false
+
+# The default fallback texture for blocks
+#
+# If "doFallbackTextures" is "true", and a custom-textured block doesn't have a fallback texture,
+# players will see the block like this Minecraft block instead.
+#
+# You can ONLY set this to a Minecraft block (like "minecraft:GOLD_BLOCK" or "minecraft:COBBLESTONE") - can not be
+# an non-placeable item.
+#
+# default: NULL
+defaultFallbackTexture: NULL
 ```
 
 # inventories.yml
