@@ -49,6 +49,7 @@ block:
     # Players without your resource pack downloaded will see your custom
     # Block as a diamond block!
     fallback: "minecraft:DIAMOND_BLOCK"
+```
 
 And that's it!
 
