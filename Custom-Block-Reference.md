@@ -17,7 +17,7 @@ https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block
 #
 
 block:
-  texture: (block texture - see below)
+  texture: (texture - see below)
 
   doPhysics: (true/false | default: block's default)
 
@@ -46,4 +46,4 @@ block:
 
 # (texture)
 
-See [Adding Custom Textures to Blocks](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks
+See [Adding Custom Textures to Blocks](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)
