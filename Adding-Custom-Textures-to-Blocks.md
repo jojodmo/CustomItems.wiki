@@ -38,6 +38,18 @@ Texture ID 160 corresponds to /assets/minecraft/textures/block/custom/block160.p
 
 This method supports up to 160 textures. If you need more custom block textures, look into the advanced method below, which supports unlimited textures.
 
+### Fallback Textures
+
+If you have fallback textures enabled ("doFallbackTextures" is "true" in your config.yml), you can set the fallback texture of your block to a native Minecraft block like "minecraft:DIAMOND_BLOCK" or "minecraft:GLOWSTONE". Any player who doesn't have your resource pack downloaded will instead see your block's fallback texture! Just set "fallback" to the Minecraft block under "texture" under "block":
+
+```yml
+block:
+  texture:
+    textureID: 42 
+    # Players without your resource pack downloaded will see your custom
+    # Block as a diamond block!
+    fallback: "minecraft:DIAMOND_BLOCK"
+
 And that's it!
 
 # Advanced method (recommended for advanced users only)
