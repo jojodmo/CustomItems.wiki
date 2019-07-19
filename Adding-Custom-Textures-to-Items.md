@@ -37,3 +37,23 @@ item:
   textureID: 42
   displayName: "My Custom Item"
 ```
+
+# If you set the material for your item
+
+If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. In Minecraft 1.14 and above, you can use **any material**, and in Minecraft 1.13 and below, you must use some type of damageable item (like a diamond hoe, diamond sword, bow, etc.). Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
+
+In Minecraft 1.14 and above, the item's custom_model_data will be whatever you set the textureID to.
+
+In Minecraft 1.13 and below, the tool's damage will be whatever you set the textureID to.
+
+```yml
+item:
+  material: "minecraft:DIAMOND_SWORD"
+  textureID: 2
+```
+
+For the item above, in Minecraft 1.14 or above, the item's custom_model_data will be two
+
+In Minecraft 1.13 or below, the tool's damage will be *1560/1562*
+
+It's a little to complicated to explain here, but you should be able to find a good video on YouTube on how to do it.
