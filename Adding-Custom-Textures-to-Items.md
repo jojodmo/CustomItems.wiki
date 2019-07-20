@@ -14,6 +14,8 @@ If you're using Minecraft 1.12 or below, download [this file](https://s3.amazona
 
 If you're using Minecraft 1.13, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.13_OR_BELOW_ONLY.zip)
 
+**Keep in mind that if you'd like to change the material of an item (change it from a diamond hoe to a sword or something), or use fallback textures (make players without your resource pack see your custom item as a golden ingot, for example), you'll need to create your own resource pack — these are only starter packs. See  [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below**
+
 You should ultimately end up with something akin to this: ![](https://proxy.spigotmc.org/108ebbea5fc5bb7bb3a0d65bc928513db89047b3?url=https%3A%2F%2Fi.imgur.com%2F4Tg3XKJ.png)
 
 4. Go to the `assets/minecraft/textures/item` folder of the resource pack. If this folder doesn't already exist, create it (**it's very important that its exactly `assets/minecraft/textures/item`**)
