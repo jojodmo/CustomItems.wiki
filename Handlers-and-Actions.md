@@ -98,6 +98,8 @@ ifItemEnchants:
 - **destroyItemUsed***Destroy the item in the player's hand.* amount — integer (default 1, use -1 to remove all items of the same type)
 - **damageItemUsed** *Damage the item in the player's hand.* amount — integer (default 1)
 
+- **placeBlock***Place a block on the clicked block. *__type__ — string
+
 - **setBlockType***Set the clicked block to type. *__type__ — string
 
 You can also specify a radius in `setBlockType`, to set all blocks in that radius to __type__. Just set `xRadius`, `yRadius`, and/or `zRadius`:
