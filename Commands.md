@@ -12,5 +12,5 @@ Arguments in <> are optional
 |get|Gives yourself a number of a custom item | [Item] <Amount> | Default amount is 1
 |create|Opens a GUI to create a custom item|[ItemID]
 |edit|Opens a GUI to edit a custom item|[ItemID]
-|reload|Reloads the item files, should only be used for testing
+|reload|Reloads the item files. This command isn't supported and should only be used for testing; you should always restart your server to ensure your changes take effect. 
 |blockstorage|Manage blockstorage settings|migrate [database]|database can be either MySQL or YAML
