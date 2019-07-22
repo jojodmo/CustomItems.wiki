@@ -47,3 +47,9 @@ block:
 # (texture)
 
 See [Adding Custom Textures to Blocks](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)
+
+```yml
+block:
+  texture:
+    textureID: (number)
+```
