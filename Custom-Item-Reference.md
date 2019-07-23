@@ -326,7 +326,6 @@ armor:
   blastResistance: 2
 
 block:
-block:
   texture:
     textureID: 3
 
