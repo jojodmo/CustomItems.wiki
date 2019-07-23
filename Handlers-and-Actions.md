@@ -80,7 +80,9 @@ ifItemEnchants:
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
 - **ifTargetType(s)** — string or string list — if the target's entity type is (one of)
 - **ifNotTargetType(s)** — string or string list — if the target's entity type is not (one of)
-- **ifSneaking** — string or string list — if the player is sneaking
+- **ifSneaking** — true/false — if the player is sneaking
+- **ifGliding** — true/false — if the player is gliding (with an elytra, for example)
+- **ifFlying** — true/false — if the player is flying (flying in creative or with a /fly command, for example)
 - **ifGamemode(s)** — string or string list — if the player's Game Mode is (one of)
 - **ifWorld(s)**— string or string list — if the player's current world is (one of)
 - **ifInRegion(s)** — string or string list — if the player is currently in (one of) the World Guard Regions
