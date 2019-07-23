@@ -3,7 +3,7 @@
 For a list of what's required and what's not, check out the Custom Item Reference here:
 https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference
 
-** Potion Example**
+** Potion Example **
 
 ```yml
 type: "NIGHT_VISION"
