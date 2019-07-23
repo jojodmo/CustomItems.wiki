@@ -14,7 +14,7 @@ ambient: true
 showIcon: true
 ```
 
-# Top level entries
+# Custom Item Reference Example
 
 KEEP IN MIND — this item is just to show you how to configure certain options if you're confused. This item won't actually load, as a lot of the things in it don't make sense!
 
