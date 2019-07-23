@@ -1,6 +1,6 @@
 # General Info
 
-KEEP IN MIND — This item is just to show you how to configure certain options if you're confused. This item won't actually load, as a lot of the things in it don't make sense!
+**KEEP IN MIND — This item is just to show you how to configure certain options if you're confused. This item won't actually load, as a lot of the things in it don't make sense!**
 
 For a list of what's required and what's not, check out the Custom Item Reference here:
 https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference
