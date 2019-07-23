@@ -76,11 +76,18 @@ ifItemEnchants:
   "minecraft:SHARPNESS": "= 0"
 ```
 
+- **ifTargetDistance** — string — if the player is this distance away from the target. You can use the same operators like in **ifItemEnchants**, like
+
+```yml
+ifTargetDistance: "< 5" # less than five blocks away
+```
+
 - **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
 - **ifTargetType(s)** — string or string list — if the target's entity type is (one of)
 - **ifNotTargetType(s)** — string or string list — if the target's entity type is not (one of)
 - **ifSneaking** — true/false — if the player is sneaking
+- **ifSwimming** — true/false — if the player is swimming
 - **ifGliding** — true/false — if the player is gliding (with an elytra, for example)
 - **ifFlying** — true/false — if the player is flying (flying in creative or with a /fly command, for example)
 - **ifGamemode(s)** — string or string list — if the player's Game Mode is (one of)
