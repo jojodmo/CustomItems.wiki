@@ -4,6 +4,8 @@ Everything in **[brackets] is required**. Everything in *(parentheses) is option
 
 For more in-depth info about some of the options, see https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item
 
+If you're confused on how some of the options work, check out the example configuration at the bottom of this page, here, keeping in mind that this item won't actually load! It's just meant to show you how certain aspects work: https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example
+
 Just incase you don't know, A string is something in quotes "like this", and a list can be made using `-`'s, so a list of strings is
 
 ```yml
@@ -260,14 +262,14 @@ See https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions
 
 
 ***
-
 ***
-
+***
+***
 ***
 
 # Custom Item Reference Example
 
-**KEEP IN MIND — This item won't actually load, because a lot of things in it don't make sense! This item is just to show you how to configure certain options if you're confused. **
+**KEEP IN MIND — This item won't actually load, because a lot of things in it don't make sense! This item is just to show you how to configure certain options if you're confused.**
 
 ```yml
 # in testCustomItem.yml
