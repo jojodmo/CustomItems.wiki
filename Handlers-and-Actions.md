@@ -104,7 +104,7 @@ ifTargetDistance: "< 5" # less than five blocks away
 
 
 - **sendMessage(s)** *Send message(s) to the player*. __message(s)__ — string(s), prefix — boolean (default true)
-- **playerRunCommand(s)** *Force the player to run command(s)*. __command(s)__ — string(s), overridePermisisons — boolean*** (default true)
+- **playerRunCommand(s)** *Force the player to run command(s)*. __command(s)__ — string(s)
 - **consoleRunCommand(s)***Force the console to run command(s).* __command(s)__ — string(s)
 - **destroyItemUsed***Destroy the item in the player's hand.* amount — integer (default 1, use -1 to remove all items of the same type)
 - **damageItemUsed** *Damage the item in the player's hand.* amount — integer (default 1)
@@ -200,7 +200,6 @@ locationZ: "{target.location.z}"
 
 ### Notes
 ** skullOwner only works if the item is a player head
-*** if overridePermisisons is true, the player will run the command even if they don't have permission
 **** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
 
 </center>
