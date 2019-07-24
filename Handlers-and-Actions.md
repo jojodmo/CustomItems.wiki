@@ -198,7 +198,7 @@ locationY: "{target.location.y}"
 locationZ: "{target.location.z}"
 ``` 
 
-You can also do math in all of the number placeholders like `{player.location.x}` and `{target.location.x}`! Just use one of `+-*/`!
+You can also do math in all of the number placeholders like `{player.location.x}` and `{target.location.x}`! Just use one of `+-*/`, like this:
 
 ```yml
 action: sendMessages
