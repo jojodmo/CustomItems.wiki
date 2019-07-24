@@ -198,6 +198,18 @@ locationY: "{target.location.y}"
 locationZ: "{target.location.z}"
 ``` 
 
+You can also do math in all of the number placeholders like `{player.location.x}` and `{target.location.x}`! Just use one of `+-*/`!
+
+```yml
+action: sendMessages
+messages:
+  - "Hey there, {player}!"
+  - "Your y position is {player.location.y}!"
+  - "If we add five to that, we get {player.location.y + 5}!"
+  - "If we multiply it by two, we get {player.location.y * 2}"
+  - "If we divide by three, we get {player.location.y / 3}!"
+```
+
 ### Notes
 ** skullOwner only works if the item is a player head
 **** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
