@@ -4,7 +4,7 @@
 _CustomItems is a highly customizable, easy to use plugin that allows you to add custom items and blocks with new textures to your Minecraft server, and add custom recipes and triggers for both your custom items and Minecraft items. CustomItems even hooks into Skript, so you can write your own Skripts to run when players do something with your item!_
 
 ## Example Files
-For MC 1.14 and above: https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
+For Minecraft 1.14 and above **ONLY**  https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
 ## Wiki Construction
 This Wiki is currently under construction!
 
