@@ -157,7 +157,8 @@ defaultFallbackTexture: NULL
 #
 # See the wiki for more info on configuring this
 
-myArmorCategory:
+categories:
+ myArmorCategory:
   # handlers for this armor category
   handlers:
 
