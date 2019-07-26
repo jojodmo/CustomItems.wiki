@@ -152,29 +152,34 @@ defaultFallbackTexture: NULL
 
 # and then add the category in here, like this
 #
-# myArmorCategory:
-#   #... options...
+# categories:
+#   myArmorCategory:
+#     #... options...
+#   myOtherArmorCategory:
+#     # ...
 #
 # See the wiki for more info on configuring this
 
-categories:
- myArmorCategory:
-  # handlers for this armor category
-  handlers:
-
-    # if the player is wearing a full set of armor in this category, do this:
-    fullSet:
-
-      # give the player the following potion effects while they are wearing the full set
-      # of armor
-      effects:
-        -
-          potion: "GLOWING"
-        -
-          potion: "INCREASE_DAMAGE"
-          strength: 2
-          particles: false
-          showIcon: true
+categories: 
+  myArmorCategory:
+    # handlers for this armor category
+    handlers:
+  
+      # if the player is wearing a full set of armor in this category, do this:
+      fullSet:
+  
+        # give the player the following potion effects while they are wearing the full set
+        # of armor
+        effects:
+          -
+            potion: "GLOWING"
+          -
+            potion: "INCREASE_DAMAGE"
+            strength: 2
+            particles: false
+            showIcon: true
+  myOtherArmorCategory:
+    # ...
 ```
 
 
