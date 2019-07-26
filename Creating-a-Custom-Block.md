@@ -39,6 +39,13 @@ block:
       generationChance: 1.0
       amountPerChunk: 5
       minY: 20
+   -
+      method: replace
+      blockType:
+        - "minecraft:GLOWSTONE"
+      worlds:
+       - world_nether
+      generationChance: 0.05
 ```
 
 ### Generation Options
