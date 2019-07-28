@@ -199,6 +199,7 @@ For more info, see https://github.com/jojodmo/CustomItems/wiki/Example-Configura
 ```yml
 #in myCustomItem.yml
 armor:
+  category: (string)
   strength: (number from 0 to 100 - recommended max is 25 | default: material default)
   blastResistance: (number from 0 to 100 - recommended max is (25 - strength) | default: 0)
 ```
