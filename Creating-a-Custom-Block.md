@@ -59,9 +59,9 @@ block:
 
 **generationChance** — decimal between 0.0 and 1.0 — The chance of the generation method to run (for example, 0.7 give this generation method a 70% chance of running each time)
 
-**minY** — integer — The minimum y-position to start generating blocks at
+**minY** — integer — The minimum y-position to start generating blocks at. Blocks will only generate ABOVE this y position
 
-**maxY** — integer — The maximum y-position to start generating blocks at
+**maxY** — integer — The maximum y-position to start generating blocks at. Blocks will only generate BELOW this y position
 
 **continueChance** — decimal between 0.0 and 1.0 only for the "ore" generation method — the chance of the ore generation continuing to generate more blocks in the vein
 
