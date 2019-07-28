@@ -62,6 +62,8 @@ Or, if you have a better way of formatting, that works too!
 - **ifItem(s)InHand** — string or string list — if the item in the player's hand is (one of)
 - **ifItem(s)InOffHand** — string or string list — if the item in the player's off hand is (one of)
 
+- **ifWearingFullSet** - string or string list - if the player is wearing a full set of this armor category
+
 - **ifItemEnchants** — enchantments map — if the item in the player's hand has the given enchantments. Formatted like this:
 
 ```yml
