@@ -64,6 +64,11 @@ Or, if you have a better way of formatting, that works too!
 
 - **ifWearingFullSet** - string or string list - if the player is wearing a full set of this armor category
 
+- **ifPlayerHeadIs** — string or string list — if the player is wearing this on their head — set this to "nothing" to require the player wears nothing in this slot
+- **ifPlayerChestIs** — string or string list — if the player is wearing this on their chest — set this to "nothing" to require the player wears nothing in this slot
+- **ifPlayerLegsAre** — string or string list — if the player is wearing this on their legs — set this to "nothing" to require the player wears nothing in this slot
+- **ifPlayerFeetAre** — string or string list — if the player is wearing this on their feet — set this to "nothing" to require the player wears nothing in this slot
+
 - **ifItemEnchants** — enchantments map — if the item in the player's hand has the given enchantments. Formatted like this:
 
 ```yml
