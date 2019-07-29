@@ -115,6 +115,7 @@ ifTargetDistance: "< 5" # less than five blocks away
 - **consoleRunCommand(s)***Force the console to run command(s).* __command(s)__ — string(s)
 - **destroyItemUsed***Destroy the item in the player's hand.* amount — integer (default 1, use -1 to remove all items of the same type)
 - **damageItemUsed** *Damage the item in the player's hand.* amount — integer (default 1)
+- **repairItemUsed** Repair the item in the player's hand. amount - integer (default 1)
 
 - **placeBlock***Place a block on the clicked block. *__type__ — string
 
