@@ -115,11 +115,14 @@ item:
   glows: (true/false | default: false)
 
   hideDurability: (true/false | default: false)
+  hideDurabilityBar: (true/false | default: false)
   hideEnchantments: (true/false | default: false)
   hideAttributes: (true/false | default: true if attributes set, otherwise false)
   hideFlags: (true/false | default: false)
 
 ```
+
+Note that hideDurability will act just like hideAttributes if the item doesn't have a custom texture
 
 see: [(attributes)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#attributes)
 
