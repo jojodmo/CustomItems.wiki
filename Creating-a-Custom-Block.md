@@ -65,4 +65,6 @@ block:
 
 **continueChance** — decimal between 0.0 and 1.0 only for the "ore" generation method — the chance of the ore generation continuing to generate more blocks in the vein
 
-**blockTypes** - list of materials for "replace" generation method only - the blocks that should be replaced with this
+**blockTypes** - list of materials. For the "replace" method, these block types will be replaced when the generator runs — REQUIRED for the "replace" method. 
+
+For the "ore" method, these are the block types that the generation can happen in — by default this is only "STONE" in the "ore" method.
