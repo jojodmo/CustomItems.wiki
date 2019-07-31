@@ -1,5 +1,3 @@
-*This page is still under construction. All of this info is available on the SpigotMC website at under "Spoiler: Adding Custom Textures to Items" and "Spoiler: Adding Custom Textures to Blocks"[spigotmc.org/resources/CustomItems.63848/](https://www.spigotmc.org/resources/.63848/) — it just needs to be formatted for here*
-
 # Custom Item Textures
 
 ## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
