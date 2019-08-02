@@ -98,6 +98,7 @@ If `forceUpdate` is `true`, all Custom Items of previous versions will automatic
 #in myCustomItem.yml
 item:
   material: [string]
+  dataValue: (number | for MC 1.13 and below | default: 0)
   textureID: (number | default: nothing)
 
   attributes: (attributes — see below)
