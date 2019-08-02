@@ -289,6 +289,7 @@ forceUpdate: false
 
 item:
   material: "material:DIAMOND_PICKAXE"
+  dataValue: 77
   textureID: 2
 
   attributes:
