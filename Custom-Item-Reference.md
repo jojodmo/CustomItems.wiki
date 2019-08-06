@@ -121,11 +121,25 @@ item:
   hideAttributes: (true/false | default: true if attributes set, otherwise false)
   hideFlags: (true/false | default: false)
 
+  nbt: (map of string:value | see below)
+
 ```
 
 Note that hideDurability will act just like hideAttributes if the item doesn't have a custom texture
 
 see: [(attributes)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#attributes)
+
+`nbt` can be a map of string:value, like this:
+```yml
+item:
+  nbt:
+    nbtKey: nbtValue
+    nbtMap:
+      nbtMapKey: nbtMapValue
+    nbtList:
+      - nbtListValue1
+      - nbtListValue2
+```
 
 # (recipe list)
 
