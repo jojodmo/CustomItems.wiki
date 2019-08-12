@@ -180,6 +180,10 @@ zRadius: 5
 - **runInterval****** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
 - **cooldown** — number (default 0) - the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
+- **elseActions** — formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+- **notRunIntervalActions** — formatted like "actions", run if the run interval isn't met
+- **notProbabilityActions** — formatted like "actions", run if the probability isn't met
+
 # Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced.
 
