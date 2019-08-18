@@ -192,13 +192,13 @@ In messages and commands, the following things are placeholders that are automat
 
 **{block.location.world}, {block.location.x}, {block.location.y}, {block.location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
 
+**{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
+
 **{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
-
-**{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
 
 This also works in the actions "teleportPlayer" and "teleportTarget":
 
@@ -213,7 +213,7 @@ locationY: "{target.location.y}"
 locationZ: "{target.location.z}"
 ``` 
 
-You can also do math in all of the number placeholders like `{player.location.x}` and `{target.location.x}`! Just use one of `+-*/`, like this:
+You can also do math in all of the number placeholders like `{player.location.x}` and `{target.location.x}`! Just use one of `+ - * /`, like this:
 
 ```yml
 action: sendMessages
