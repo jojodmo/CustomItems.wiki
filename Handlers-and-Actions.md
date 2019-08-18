@@ -170,6 +170,7 @@ zRadius: 5
 - **targetClearEffects** *Remove all potion effects from the target*. (no parameters)
 - **none***runs no action.* (no parameter)
 - **runActions***Special action that runs more actions. *__actions__ — action list
+- **runDrupi** Special action that calls a Drupi event with the specified ID.*__actionID(s)__ — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
 - **runSkript(s)***Special action that runs Skript code with the specified ID*. __actionID(s)__ — the id(s) of the actions to run in the Skript files
 
 ****Special Action Parameters****
@@ -189,13 +190,15 @@ In messages and commands, the following things are placeholders that are automat
 
 **{player}** is replaced with the player's name
 
-**{location.world}, {location.x}, {location.y}, {location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
+**{block.location.world}, {block.location.x}, {block.location.y}, {block.location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
 
 **{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
+
+**{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
 
 This also works in the actions "teleportPlayer" and "teleportTarget":
 
