@@ -225,6 +225,10 @@ messages:
   - "If we divide by three, we get {player.location.y / 3}!"
 ```
 
+Additionally, you can round numbers using the `round <decimal points>` operator:
+
+If the player's x location were 712.572, then `{player.location.x round 0}` would be 713, `{player.location.x round 1}` would be 712.6, and `{player.location.x round 2}` would be 712.57
+
 ### Notes
 ** skullOwner only works if the item is a player head
 **** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
