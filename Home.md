@@ -6,7 +6,7 @@ _CustomItems is a highly customizable, easy to use plugin that allows you to add
 ## Example Files
 These examples files are for Minecraft 1.14 and above **ONLY**  https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
 
-# Quick Reference
+## Quick Reference
 
 **Creating a Custom Item** [Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)<br>
 **Custom Item Reference** [Custom Item Reference](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference)<br>
