@@ -2,7 +2,7 @@
 
 ## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
 
-If you're setting the material for your item (setting material: "minecraft:APPLE", or something like that, in your item yml file, **[Make sure to read here](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item)**
+If you're setting the material for your item (setting material: "minecraft:APPLE", or something like that in your item yml file) **[Make sure to read here](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item)**
 
 Custom Textures enable you to define a custom texture from a resource pack to be used for an item. To add a custom texture:
 
