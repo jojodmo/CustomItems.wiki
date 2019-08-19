@@ -16,6 +16,8 @@ For a list of all possible options when creating custom items (but without much 
 
 To add a custom texture to your items, look at the [Adding Custom Textures to Items page](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)
 
+You can get more information about fallback textures [Here for blocks](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks#fallback-textures), and [Here for items](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#fallback-textures)
+
 Additionally, you can get some more information about triggers and actions on the [Handlers and Actions page](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)
 
 Lastly, for more information about creating custom blocks, you can head over to the [Creating a Custom Block page](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)
