@@ -24,6 +24,18 @@ Lastly, for more information about creating custom blocks, you can head over to 
 
 If you're a developer looking to add Custom Items to your plugin, awesome! You can find some more information about that on the [Developer API page](https://github.com/jojodmo/CustomItems/wiki/Developer-API)
 
+# Quick Reference
+
+**Creating a Custom Item** [Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)<br>
+**Custom Item Reference** [Custom Item Reference](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference)<br>
+**Creating a Custom Block** [Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)<br>
+**Custom Block Reference** [Custom Block Reference](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)<br>
+**Adding Custom Textures to Items** [Adding Custom Textures to Items](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)<br>
+**Fallback Textures** [Block Fallback Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks#fallback-textures) • [Item Fallback Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#fallback-textures)<br>
+**Triggers and Actions** [Handlers and Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)<br>
+**Developer API** [Developer API](https://github.com/jojodmo/CustomItems/wiki/Developer-API)<br>
+
+
 # Wiki Construction
 
 If you would like to contribute to the wiki, that would be amazing! I'll give you recognition on this wiki, and if the contributions are significant, also on the plugin's page on SpigotMC. If you go crazy and make some huge contributions, I'll recognize you in the plugin itself, as well!
