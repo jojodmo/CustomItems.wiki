@@ -38,6 +38,22 @@ item:
   displayName: "My Custom Item"
 ```
 
+# Fallback Textures
+
+To set the fallback texture for a custom item, all you have to do is set the item's material to whatever you want the fallback texture to be:
+
+```yml
+item:
+  textureID: 42
+  material: "minecraft:STONE_AXE"
+```
+
+If a player on your server had your resource pack, they would see this as a custom-textured item. If they didn't have the resource pack, they would see this as a normal Minecraft stone axe.
+
+**IMPORTANT** In Minecraft 1.14 and above, you can set the fallback texture of a custom item to any Minecraft item. However, in Minecraft 1.13 and below, fallback textures are only supported on damageable items, like tools, weapons, and armor.
+
+For more info about how to set up your resource pack for fallback textures, read [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below
+
 # If you set the material for your item
 
 If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. In Minecraft 1.14 and above, you can use **any material**, and in Minecraft 1.13 and below, you must use some type of damageable item (like a diamond hoe, diamond sword, bow, etc.). Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
