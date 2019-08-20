@@ -243,7 +243,8 @@ item:
       # etc...
     (slot 2 name):
       [attribute 1 name]: [number]
-    # etc ...```
+    # etc ...
+```
 
 By default, the number you provide will be added to that attribute. If you want to use a different operator, check out the other formats below.
 
