@@ -42,6 +42,8 @@ item:
 
 # Fallback Textures
 
+**Important** if you do this, you'll need to modify your resource pack to work with the fallback texture. Otherwise, you won't see any texture on the item. For more info about doing this, check out [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below
+
 To set the fallback texture for a custom item, all you have to do is set the item's material to whatever you want the fallback texture to be:
 
 ```yml
