@@ -230,7 +230,24 @@ armor:
 
 The attributes key should go under the "item" key
 
-There are two ways to set attributes. The simple way is to set an attribute for a selection of slots:
+There are three ways to set attributes. If after you read one of them you would like to see an example, check out the [Custom Item Reference Example](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example) below
+
+The simplest way is to set a selection of attributes for a specified slot, or multiple slots (the "selection of attributes" method):
+
+```yml
+item:
+  attributes:
+    [slot 1 name]: (string — options: "mainHand", "offHand", "feet", "legs", "chest", and "head" | default: "mainHand" and "offHand")
+      [attribute 1 name]: [number]
+      (attribute 2 name): [number]
+      # etc...
+    (slot 2 name):
+      [attribute 1 name]: [number]
+    # etc ...```
+
+By default, the number you provide will be added to that attribute. If you want to use a different operator, check out the other formats below.
+
+Another way of doing it is to set an attribute for a selection of slots (the "selection of slots" method):
 
 ```yml
 item:
@@ -246,7 +263,7 @@ item:
     # ... etc
 ```
 
-A more advanced way that is more powerful is to set an attribute for each slot:
+A more advanced way that is more powerful is to set an attribute for each slot (the "advanced" method):
 
 ```yml
 item:
@@ -270,6 +287,8 @@ You can find more info about what each option does at these pages:
 Operator Options: https://minecraft.gamepedia.com/Attribute#Operations<br>
 Attribute Modifiers: http://minecraft.gamepedia.com/Attribute#Modifiers<br>
 Item Attributes: http://minecraft.gamepedia.com/Player.dat_format#Attribute_Modifiers
+
+If you would like to see each of these formats in action, check out the [Custom Item Reference Example](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example) below.
 
 # (block)
 
@@ -307,15 +326,30 @@ item:
   textureID: 2
 
   attributes:
+    # Using the "selection of attributes" format from (attributes) above
     mainHand:
-      attackDamage:
-        amount: 20
+      attackDamage: 5
+      armor: 2
+      armorToughness: 2
+      speed: 0.2
     offHand:
-      attackSpeed:
+      attackDamage: 2
+      speed: 0.1
+
+    # Using the "selection of slots" format from (attributes) above
+    attackDamage:
+     slots:
+       - mainHand
+       - offHand
+     amount: 20
+
+    # Using the "advanced" format from (attributes) above
+    attackSpeed:
+      mainHand:
         amount: 10
         operator: "1"
-      maxHealth:
-        amount: 10
+      offHand:
+        amount: 2
         operator: "2"
 
   displayName: "&eMy Custom Item"
