@@ -238,11 +238,14 @@ The simplest way is to set a selection of attributes for a specified slot, or mu
 item:
   attributes:
     [slot 1 name]: (string — options: "mainHand", "offHand", "feet", "legs", "chest", and "head" | default: "mainHand" and "offHand")
-      [attribute 1 name]: [number]
-      (attribute 2 name): [number]
+      # Valid options for attribute name are "maxHealth", "speed", "attackDamage", "armor", "armorToughness", "attackSpeed", "luck"
+      [attribute 1 name]: [decimal]
+      (attribute 2 name): [decimal]
+      # For example,
+      # attackDamage: 5.1
       # etc...
     (slot 2 name):
-      [attribute 1 name]: [number]
+      [attribute 1 name]: [decimal]
     # etc ...
 ```
 
