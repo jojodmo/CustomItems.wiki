@@ -13,4 +13,4 @@ Arguments in <> are optional
 |create|Opens a GUI to create a custom item|[ItemID]
 |edit|Opens a GUI to edit a custom item|[ItemID]
 |reload|Reloads the item files. This command isn't supported and should only be used for testing; you should always restart your server to ensure your changes take effect. 
-|blockstorage|Manage blockstorage settings|migrate [database]|database can be either MySQL or YAML
+|blockstorage|Manage blockstorage settings|migrate [from-database] [to-database]|from-database and to-database can be SQLite, MySQL, or YAML
