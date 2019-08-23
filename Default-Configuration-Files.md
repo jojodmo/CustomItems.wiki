@@ -16,24 +16,46 @@ nativeItemPermissionExclusions:
   - EMERALD
 
 
-# How custom blocks can be stored. Valid options are "yaml" and "mysql"
+# How custom blocks can be stored. Valid options are "sqlite", "mysql", and "yaml"
 #
-# "yaml" will store all custom blocks in the file blocks.yml
+# --
+# "yaml" will store all custom blocks in the file blocks.yml. THIS IS NOT RECOMMENDED.
+# YAML IS MUCH SLOWER THAN SQLITE, AND SQLITE TAKES NO ADDITIONAL SETUP.
+# SLOWEST OPTION
+# --
 #
+# --
+# "sqlite" will store all custom blocks in an SQLite database.
+# THIS IS MUCH
+# MEDIUM-SPEED OPTION
+# --
+#
+# --
 # "mysql" will store all custom blocks in a MySQL database. You
 # must provide the credentials for this database below under blockStorageMySQL
+# FASTEST OPTION, IF YOUR DATABASE IS SET UP WELL
+# IF YOUR DATABASE DOESN'T HAVE ENOUGH MEMORY (RAM), THIS COULD SLOW DOWN YOUR SERVER
+# --
 #
 # If you were previously using YAML storage and would like to switch to MySQL,
 # change this to MySQL and enter the information under blockStorageMySQL below.
-# Then, restart your server, and run the command "customitems blockstorage migrate MySQL" FROM THE CONSOLE.
+# Then, restart your server, and run the command "customitems blockstorage migrate YAML MySQL" FROM THE CONSOLE.
 # Once you verify that you would like to migrate from YAML to MySQL, everything will be migrated.
-# Likewise, to migrate from MySQL to YAML, run "customitems blockstorage migrate YAML" from the console.
+# Likewise, to migrate from MySQL to YAML, run "customitems blockstorage migrate MySQL YAML" from the console.
 # Be careful! Migrating will slow down your server a lot, and could crash it if you don't have enough RAM allocated.
 #
-# default: yaml
-blockStorageFormat: yaml
+# Likewise, to migrate from YAML to SQLite, you can run "customitems blockstorage migrate YAML SQLite"
+# And from SQLite to MySQL you can use "customitems blockstorage migrate SQLite MySQL"
+#
+# default: sqlite
+blockStorageFormat: sqlite
 
-
+# Information about the SQLite database for storing blocks
+# This is only used when blockStorageFormat above is set to "sqlite"
+# You don't need too change any of these values, if you don't want to
+blockStorageSQLite:
+  database: CustomItems
+  table: CustomItemBlocks
 
 # Information about the MySQL Server for storing blocks
 # This is only used if blockStorageFormat above is set to "mysql"
@@ -77,7 +99,7 @@ forceCrashOnInvalidItem: false
 forceCrashOnInvalidMySQL: false
 
 # The language the plugin should use (some things may still be in english)
-# Valid languages as of now are "en" (english), "it" (italian), and "cn" (chinese)
+# Valid languages as of now are "en" (english), "it" (italian), "cn" (chinese), and "de" (german)
 #
 # default: en
 language: en
@@ -92,6 +114,7 @@ language: en
 #
 # default: false
 useOldResourcePackFormat: false
+
 
 # Whether or not to force the user to download your server's resource pack
 #
