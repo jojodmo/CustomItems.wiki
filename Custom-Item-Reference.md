@@ -220,6 +220,17 @@ armor:
   category: (string)
   strength: (number from 0 to 100 - recommended max is 25 | default: material default)
   blastResistance: (number from 0 to 100 - recommended max is (25 - strength) | default: 0)
+
+  effects: (potion list - optional)
+    - # The first effect
+      potion: [potion type]
+      strength: (number | default: 1)
+      particles: (true/false | default: false)
+      ambient: (true/false | default: false)
+      showIcon: (true/false | default: false)
+    - # The second effect, optional
+      potion: [potion type] # The second potion type
+      # ...
 ```
 
 *strength* is the protective strength of the armor, where 0 is nothing and 100 makes the player invincible. This adds for each piece of armor the player is wearing, so if the player wears a full set of armor with strength "25", they will be invincible.
