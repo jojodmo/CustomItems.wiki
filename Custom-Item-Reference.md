@@ -394,6 +394,15 @@ armor:
   strength: 10
   blastResistance: 2
 
+  effects:
+    -
+      potion: "GLOWING"
+    -
+      potion: "INCREASE_DAMAGE"
+      strength: 2
+      particles: false
+      showIcon: true
+
 block:
   texture:
     textureID: 3
