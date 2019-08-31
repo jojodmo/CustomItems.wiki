@@ -99,7 +99,7 @@ forceCrashOnInvalidItem: false
 forceCrashOnInvalidMySQL: false
 
 # The language the plugin should use (some things may still be in english)
-# Valid languages as of now are "en" (english), "it" (italian), "cn" (chinese), and "de" (german)
+# Valid languages as of now are "en" (english), "it" (italian), "cn" (chinese), "de" (german), and "cz" (czech)
 #
 # default: en
 language: en
@@ -246,9 +246,10 @@ categoriesEnabled: false
 #
 # The format is
 #
-#   category:
-#     itemName: ...
-#     item: ...
+#   [category]:
+#     itemName: [...]
+#     item: [...]
+#     itemOrder: (...)
 #
 # Where the item is the item that represents this category.
 # This can be a Minecraft item or a Custom Item. See referencing
@@ -256,8 +257,18 @@ categoriesEnabled: false
 #
 # itemName is the name that appears in the Custom Item list inventory
 # You can use &color codes in this name
+#
+# If you want to order the items in the category's item list view, you can
+# set itemOrder. Items will be added in the order that they appear in itemOrder.
+# Keep in mind that you STILL NEED TO REGISTER THE ITEM INTO THE CATEGORY IN THE
+# ITEM'S YML FILE. Any items that aren't in the list but are in the category will
+# be added to the inventory after the ordered items.
 categories:
   miscellaneous:
     itemName: "&dMiscellaneous"
     item: "minecraft:DIAMOND_PICKAXE"
+    itemOrder:
+      - "myFirstCustomItem"
+      - "mySecondCustomItem"
+      - "myThirdCustomItem"
 ```
