@@ -1,3 +1,9 @@
+[config.yml](https://github.com/jojodmo/CustomItems/wiki/Default-Configuration-Files#configyml)
+
+[armor.yml](https://github.com/jojodmo/CustomItems/wiki/Default-Configuration-Files#armoryml)
+
+[inventories.yml](https://github.com/jojodmo/CustomItems/wiki/Default-Configuration-Files#inventoriesyml)
+
 # config.yml
 
 ```yml
