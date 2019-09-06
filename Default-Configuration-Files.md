@@ -279,4 +279,12 @@ categories:
       - "myFirstCustomItem"
       - "mySecondCustomItem"
       - "myThirdCustomItem"
+
+
+# The order you want your categories to show up in the category inventory.
+# Anything that isn't included here will be put at the end of the inventory,
+# in an undefined order.
+categoryOrder:
+   - "myFirstCategory"
+   - "miscellaneous"
 ```
