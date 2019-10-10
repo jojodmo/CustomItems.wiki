@@ -8,7 +8,7 @@ Custom Textures enable you to define a custom texture from a resource pack to be
 
 1. Set the textureID of the item in its item.yml to a number from **1** to **1560**. This will be its texture ID. 
 2. Make sure there's a folder under assets/minecraft/models/item. If there is not, create that folder.
-3. Download the correct ZIP file for your server's Minecraft version. **If you're using Minecraft 1.14 or above**, download [this file](amazonaws.com/projects.store/spigot/CustomItemsModelFiles.zip).
+3. Download the correct ZIP file for your server's Minecraft version. **If you're using Minecraft 1.14 or above**, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles.zip).
 
 If you're using Minecraft 1.12 or below, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.12_OR_BELOW_ONLY.zip).
 
