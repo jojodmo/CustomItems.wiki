@@ -12,5 +12,6 @@ Arguments in <> are optional
 |get|Gives yourself a number of a custom item | [Item] <Amount> | Default amount is 1
 |create|Opens a GUI to create a custom item|[ItemID]
 |edit|Opens a GUI to edit a custom item|[ItemID]
+|setblock|Sets the block at the specified location to the item ID provided|[ItemID] [world] [x-coord] [y-coord] [z-coord] 
 |reload|Reloads the item files. This command isn't supported and should only be used for testing; you should always restart your server to ensure your changes take effect. 
 |blockstorage|Manage blockstorage settings|migrate [from] [to]|from and to can be SQLite, MySQL, or YAML
