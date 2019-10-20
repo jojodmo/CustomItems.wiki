@@ -38,6 +38,7 @@ block:
       worlds: (string list | default: all worlds)
       biomes: (string list | default: all biomes)
       continueChance: [decimal from 0.0 to 1.0 | REQUIRED ONLY FOR method: "ore"]
+      continueChanceGrowth: (constant, linear, or exponential | default: constant)
       generationChance: [decimal from 0.0 to 1.0]
       amountPerChunk: [number]
       minY: (number | default: 0)
