@@ -5,7 +5,7 @@ _CustomItems is a highly customizable, easy to use plugin that allows you to add
 
 ## Discord
 
-[Click here to join the Custom Items Discord server](http://bit.ly/cui-discord)
+[**Click here to join the Custom Items Discord server**](http://bit.ly/cui-discord)
 
 ## Example Files
 These examples files are for Minecraft 1.14 and above **ONLY**  https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
