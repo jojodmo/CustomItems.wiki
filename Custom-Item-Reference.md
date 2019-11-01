@@ -491,34 +491,36 @@ enchantable: true
 
 handlers: (see "Handlers and Actions" page)
   rightClickBlock:
-    -
-      action: sendMessage
-      message: "You right clicked some type of block. You are in {player.location.world}, and you clicked a block at the location {location.x}, {location.y}, {location.z}"
+    actions:
+      -
+        action: sendMessage
+        message: "You right clicked some type of block. You are in {player.location.world}, and you clicked a block at the location {location.x}, {location.y}, {location.z}"
   leftClickBlock:
-    -
-      ifTypes:
-        - "minecraft:DIAMOND_BLOCK"
-        - "minecraft:GOLD_BLOCK"
-      ifHasPermission: "hitBroadcast"
-      ifStatementCombine: "OR"
-      action: consoleRunCommand
-      command: "say {player} Just hit a block! Either they have the permission customitems.action.hitBroadcast OR they hit a diamond/gold block"
-    -
-      ifSneaking: true
-      cooldown: 200
-      ifGamemode: "CREATIVE"
-      action: runActions
-      actions:
-        -
-          tickDelay: 10
-          action: runSkript
-          actionIDs:
-            - "skriptIdA"
-            - "skriptIdB"
-        -
-          probability: 0.2
-          runInterval: 2
-          action: givePlayerItem
-          type: "minecraft:DIAMOND"
-          amount: 4
+    actions:
+      -
+        ifTypes:
+          - "minecraft:DIAMOND_BLOCK"
+          - "minecraft:GOLD_BLOCK"
+        ifHasPermission: "hitBroadcast"
+        ifStatementCombine: "OR"
+        action: consoleRunCommand
+        command: "say {player} Just hit a block! Either they have the permission customitems.action.hitBroadcast OR they hit a diamond/gold block"
+      -
+        ifSneaking: true
+        cooldown: 200
+        ifGamemode: "CREATIVE"
+        action: runActions
+        actions:
+          -
+            tickDelay: 10
+            action: runSkript
+            actionIDs:
+              - "skriptIdA"
+              - "skriptIdB"
+          -
+            probability: 0.2
+            runInterval: 2
+            action: givePlayerItem
+            type: "minecraft:DIAMOND"
+            amount: 4
 ```
