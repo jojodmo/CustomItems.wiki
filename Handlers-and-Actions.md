@@ -91,6 +91,12 @@ ifTargetDistance: "< 5" # less than five blocks away
 
 - **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
+
+- **ifTargetHeadIs** — string or string list — if the target entity is wearing this on their head — set this to "nothing" to require the target entity wears nothing in this slot
+- **ifTargetChestIs** — string or string list — if the target entity is wearing this on their chest — set this to "nothing" to require the target entity wears nothing in this slot
+- **ifTargetLegsAre** — string or string list — if the target entity is wearing this on their legs — set this to "nothing" to require the target entity wears nothing in this slot
+- **ifTargetFeetAre** — string or string list — if the target entity is wearing this on their feet — set this to "nothing" to require the target entity wears nothing in this slot
+
 - **ifTargetType(s)** — string or string list — if the target's entity type is (one of)
 - **ifNotTargetType(s)** — string or string list — if the target's entity type is not (one of)
 - **ifSneaking** — true/false — if the player is sneaking
@@ -168,6 +174,7 @@ zRadius: 5
 - **targetAddEffect(s)** *Add potion effects to the target.* __effect(s)__ — potion(s) see referencing potions above
 - **targetRemoveEffect(s)** *Remove the potion effects from the target.* __effect(s)__ — string(s)
 - **targetClearEffects** *Remove all potion effects from the target*. (no parameters)
+- **println** *Print something to the console, useful for debugging.* __message(s)__ - string(s)
 - **none***runs no action.* (no parameter)
 - **runActions***Special action that runs more actions. *__actions__ — action list
 - **runDrupi** Special action that calls a Drupi event with the specified ID.*__actionID(s)__ — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
