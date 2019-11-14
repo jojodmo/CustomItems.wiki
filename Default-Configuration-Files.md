@@ -288,12 +288,13 @@ categoryOrder:
    - "myFirstCategory"
    - "miscellaneous"
 
-# Whether or not item permissions should be enabled.
+# Whether or not item list permissions should be enabled.
 #
 # if this is set to "true", players will need certain permissions to see certain categories or items
 # customitems.list.category.myCategory | gives the player permission to view the "myCategory" category when running /cui list
 # customitems.list.category.* | gives the player permission to view all of the categories when running /cui list
-# customitems.list.category.myCategory.items | gives the player permission to view ALL of the items in the myCategory
+# customitems.list.item.category.myCategory | gives the player permission to view ALL of the items in the myCategory category.
+# REMEMBER: YOU MUST STILL GIVE THE PLAYER THE PERMISSIONS customitems.list.category.myCategory TO ALLOW THEM TO SEE THE CATEGORY
 # customitems.list.item.myCustomItem | gives the player permission to see the myCustomItem item when running /cui list
 # customitems.list.item.* | gives the player permission to see all of the items, or, if you're using categories, gives
 # the player permission to view all of the items in the categories they're allowed to see.
