@@ -1,4 +1,5 @@
-### [Home](https://github.com/jojodmo/CustomItems/wiki)
+### [Home](https://github.com/jojodmo/CustomItems/wiki)<br>
+### Download on [SpigotMC](https://www.spigotmc.org/resources/63848/) • [MCMarket](https://www.mc-market.org/resources/10728/)
 
 ### Getting Started<br>
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
