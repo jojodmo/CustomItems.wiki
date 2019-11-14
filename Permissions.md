@@ -1,5 +1,25 @@
 # Permissions
 
+### customitems.inspect.[item]<br>
+Allows the usage of /customitems inspect when holding the item [item]
+
+### customitems.inspect.native<br>
+Allows the usage of /customitems inspect when holding any native Minecraft item
+
+### customitems.inspect.*<br>
+Allows the usage of /customitems inspect when holding any item
+
+### customitems.info.[item]<br>
+Allows the usage of /customitems info [item], as well as /customitems inspect when holding this item
+
+### customitems.info.native<br>
+Allows the usage of /customitems info [native item], as well as /customitems inspect when holding any native Minecraft item
+
+### customitems.info.*<br>
+Allows the usage of /customitems info [item], as well as /customitems inspect when holding any item
+
+## /customitems list
+
 ### customitems.list<br>
 Allows the usage of /customitems list
 
@@ -24,24 +44,6 @@ Allows the player to see all items in the category [category]<br>
 
 ### customitems.list.*<br>
 Allows the player to see all items and categories in /customitems list
-
-### customitems.inspect.[item]<br>
-Allows the usage of /customitems inspect when holding the item [item]
-
-### customitems.inspect.native<br>
-Allows the usage of /customitems inspect when holding any native Minecraft item
-
-### customitems.inspect.*<br>
-Allows the usage of /customitems inspect when holding any item
-
-### customitems.info.[item]<br>
-Allows the usage of /customitems info [item], as well as /customitems inspect when holding this item
-
-### customitems.info.native<br>
-Allows the usage of /customitems info [native item], as well as /customitems inspect when holding any native Minecraft item
-
-### customitems.info.*<br>
-Allows the usage of /customitems info [item], as well as /customitems inspect when holding any item
 
 
 ## Admin commands
