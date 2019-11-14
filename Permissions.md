@@ -1,11 +1,59 @@
 # Permissions
-| Permission  | Description | Additional Information |
-| ------------- | ------------- | ------------- | 
-| customitems.list  | Allows usage of /customitems list
-| customitems.give | Allows usage of /customitems [give/get]
-| customitems.inspect.[item] | Allows  usage of /customitems inspect [item] | customitems.inspect.* for all items
-| customitems.inspect.native | Allows inspection of native (non custom) items
-| customitems.info.[item] | Allows usage of /customitems info [item] | Overrides inspect permission, customitems.info.* for all items
-| customitems.create | Allows usage of /customitems create and /customitems edit
-| customitems.setblock | Allows usage of /customitems setblock
-| customitems.reload | Allows usage of /customitems reload
+
+### customitems.list<br>
+Allows the usage of /customitems list
+
+### customitems.list.category.[category]<br>
+Allows the player to see the category [category] in /customitems list<br>
+*Does Not* grant permission to view the items in the category
+
+### customitems.list.category.*<br>
+Allows the player to see all categories in /customitems list<br>
+*Does Not* grant permission to view the items in the categories
+
+### customitems.list.item.[item]<br>
+Allows the player to see the item with the id [item] in /customitems list<br>
+*Does Not* grant permission to see the category that it's in
+
+### customitems.list.item.*<br>
+Allows the player to see all items, or, if you're using categories, allows them to see all of the items in the categories they have permission to see
+
+### customitems.list.item.category.[category]<br>
+Allows the player to see all items in the category [category]<br>
+*Does Not* grant permission to see the category itself. You should almost always *also* give the permission *customitems.list.category.[category]* with this permission
+
+### customitems.list.*<br>
+Allows the player to see all items and categories in /customitems list
+
+### customitems.inspect.[item]<br>
+Allows the usage of /customitems inspect when holding the item [item]
+
+### customitems.inspect.native<br>
+Allows the usage of /customitems inspect when holding any native Minecraft item
+
+### customitems.inspect.*<br>
+Allows the usage of /customitems inspect when holding any item
+
+### customitems.info.[item]<br>
+Allows the usage of /customitems info [item], as well as /customitems inspect when holding this item
+
+### customitems.info.native<br>
+Allows the usage of /customitems info [native item], as well as /customitems inspect when holding any native Minecraft item
+
+### customitems.info.*<br>
+Allows the usage of /customitems info [item], as well as /customitems inspect when holding any item
+
+
+## Admin commands
+
+### customitems.give<br>
+Allows the usage of /customitems <give/get>
+
+### customitems.create<br>
+Allows usage of /customitems create and /customitems edit
+
+### customitems.setblock
+Allows the usage of /customitems setblock
+
+### customitems.reload
+Allows the usage of /customitems reload
