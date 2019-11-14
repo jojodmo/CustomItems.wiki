@@ -5,8 +5,8 @@
 **[Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating_a_Custom_Block)**<br>
 
 ### Custom Textures<br>
-**[Adding Custom Textures to Items](https://github.com/jojodmo/CustomItems/wiki/Adding_Custom_Texture_to_Items)**<br>
-**[Adding Custom Textures to Blocks](https://github.com/jojodmo/CustomItems/wiki/Adding_Custom_Texture_to_Blocks)**<br>*
+**[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding_Custom_Texture_to_Items)**<br>
+**[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding_Custom_Texture_to_Blocks)**<br>
 
 ### Other Custom Item/Block Options<br>
 **[Skript Integration](https://github.com/jojodmo/CustomItems/wiki/Skript_Integration)**<br>
@@ -22,4 +22,4 @@
 **[Default Config Files](https://github.com/jojodmo/CustomItems/wiki/Default_Config_Files)**<br>
 
 ### Other<br>
-**[Developer API](https://github.com/jojodmo/CustomItems/wiki/Developer AI)**<br>
+**[Developer API](https://github.com/jojodmo/CustomItems/wiki/Developer_API)**<br>
