@@ -89,6 +89,12 @@ ifItemEnchants:
 ifTargetDistance: "< 5" # less than five blocks away
 ```
 
+- **ifPlayerHealth** — string — if the player has this amount of health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in **ifItemEnchants**, like
+
+```yml
+ifPlayerHealth: ">= 8" # at least 8 half-hearts (4 hearts)
+```
+
 - **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
 
