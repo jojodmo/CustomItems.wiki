@@ -95,6 +95,12 @@ ifTargetDistance: "< 5" # less than five blocks away
 ifPlayerHealth: ">= 8" # at least 8 half-hearts (4 hearts)
 ```
 
+- **ifPlayerFoodLevel** — string — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in ** ifPlayerHealth**, like
+
+```yml
+ifPlayerFoodLevel: "< 20" # less than 20 half-hunger (anything less than the normal full hunger bar)
+```
+
 - **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
 
