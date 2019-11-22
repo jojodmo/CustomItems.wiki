@@ -21,7 +21,7 @@
 ### Plugin Setup<br>
 **[Commands](https://github.com/jojodmo/CustomItems/wiki/Commands)**<br>
 **[Permissions](https://github.com/jojodmo/CustomItems/wiki/Permissions)**<br>
-**[Default Config Files](https://github.com/jojodmo/CustomItems/wiki/Default-Config-Files)**<br>
+**[Default Config Files](https://github.com/jojodmo/CustomItems/wiki/Default-Configuration-Files)**<br>
 
 ### Other<br>
 **[Developer API](https://github.com/jojodmo/CustomItems/wiki/Developer-API)**<br>
