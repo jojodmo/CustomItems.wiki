@@ -1,5 +1,7 @@
 # Permissions
 
+## Commands
+
 ### customitems.inspect.[item]<br>
 Allows the usage of /customitems inspect when holding the item [item]
 
@@ -44,6 +46,20 @@ Allows the player to see all items in the category [category]<br>
 
 ### customitems.list.*<br>
 Allows the player to see all items and categories in /customitems list
+
+
+## General
+
+### customitems.recipe.[recipe]<br>
+Allows player to craft recipes one of "permission(s)" set to [recipe]
+
+```yml
+shaped: false
+ingredients: #...
+permission: "myRecipe" # The player needs the permission customitems.recipe.myRecipe to craft this item
+prefixPermission: (true/false | default: true) # set this to false to make the permission not be prefixed by "customitems.recipe."
+noPermissionMessage: (optional)
+```
 
 
 ## Admin commands
