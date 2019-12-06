@@ -60,11 +60,24 @@ For more info about how to set up your resource pack for fallback textures, read
 
 # If you set the material for your item
 
-If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. In Minecraft 1.14 and above, you can use **any material**, and in Minecraft 1.13 and below, you must use some type of damageable item (like a diamond hoe, diamond sword, bow, etc.). Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
+If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. 
 
-In Minecraft 1.14 and above, the item's custom_model_data will be whatever you set the textureID to.
+###IMPORTANT
+**This tutorial is just if you don't have any experience with resource packs at all**, just to help you get custom textures working — it is very basic, and there's a ton of awesome things you can do with resource packs (remember that resource packs are a Minecraft thing — not a CustomItems thing, so you can find tons of great tutorials online). 
 
-In Minecraft 1.13 and below, the tool's damage will be whatever you set the textureID to.
+Try Googling "Creating a resource pack with custom_model_data"
+
+## [MC 1.14 and above ONLY]
+In Minecraft 1.14 and above, you can use **any material**. Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
+
+For those knowledgeable about resource packs, the item's custom_model_data will be whatever you set the textureID to. If you aren't super knowledgeable about custom_model_data, keep reading!
+
+
+
+## [MC 1.13 and below]
+In Minecraft 1.13 and below, you must use some type of damageable item (like a diamond hoe, diamond sword, bow, etc.). Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
+
+For those knowledgeable about resource packs, the tool's damage will be whatever you set the textureID to. If you aren't super knowledgeable about resource packs, keep reading!
 
 ```yml
 item:
