@@ -62,17 +62,76 @@ For more info about how to set up your resource pack for fallback textures, read
 
 If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. 
 
-### IMPORTANT
-**This tutorial is just if you don't have any experience with resource packs at all**, just to help you get custom textures working — it is very basic, and there's a ton of awesome things you can do with resource packs (remember that resource packs are a Minecraft thing — not a CustomItems thing, so you can find tons of great tutorials online). 
+## IMPORTANT — [Read the Minecraft Wiki on creating resource packs](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack) and [The Minecraft Wiki on models](https://minecraft.gamepedia.com/Model) first
 
-Try Googling "Creating a resource pack with custom_model_data"
+### IMPORTANT — This tutorial is just if you don't have any experience with resource packs at all**, just to help you get custom textures working — it is very basic, and there's a ton of awesome things you can do with resource packs (remember that resource packs are a Minecraft thing — not a CustomItems thing, so you can find tons of great tutorials online). 
+
+Try Googling "Creating a resource pack with custom_model_data", or looking for some video tutorials on YouTube for creating resource packs
 
 ## [MC 1.14 and above ONLY]
 In Minecraft 1.14 and above, you can use **any material**. Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
 
 For those knowledgeable about resource packs, the item's custom_model_data will be whatever you set the textureID to. If you aren't super knowledgeable about custom_model_data, keep reading!
 
+In this tutorial, we're going to be using a Custom Item with its base material set to "minecraft:DIAMOND_SWORD" and its textureID set to 27:
 
+```yml
+# in myCustomItem.yml
+item:
+  material: "minecraft:DIAMOND_SWORD"
+  textureID: 27
+```
+
+First, open up your resource pack folder. Everything we do will be in there. Then find the /assets/minecraft/models/item folder in your resource pack.
+
+Then, copy the "diamond_hoe.json" file, and paste it into the same folder with a new name. This new name will be whatever the item material is block is, all lowercase with underscores for spaces. So, for example, if the base material (what you have "material" set to under "item" in your item.yml) is an oak sapling, re-name it to "oak_sapling.json".
+
+Next, in this file, you can change "parent": "item/handheld" to be something else like "parent": "item/block", depending on what you want. Read [The Minecraft wiki on models](https://minecraft.gamepedia.com/Model) for  more info.
+
+Now, take a look at this code:
+
+```
+{ "predicate": { "custom_model_data": 27 }, "model": "item/custom/dihoe/model27" },
+```
+
+This tells you where Minecraft will find the texture file for the given item ID. The one above is for items with "textureID" set to 27 in their item yml file, because "custom_model_data" is 27.
+
+So, for example, you could change this to something like
+
+{ "predicate": { "custom_model_data": 27 }, "model": "item/custom/diswrd/model27" },
+
+This will make it so that instead of looking at the "item/custom/dihoe/model27" file to find the model for the item, Minecraft will look at the "item/custom/diswrd/model27" file.
+
+You should change all of the "model"s to the correct path for every texture ID you wanna use. Make sure you ONLY change the "dihoe" part to "diswrd" or another folder name like that. If you change anything before "custom", bad things will happen.
+
+**IMPORTANT**: Minecraft has a limit on the length of the things between the slashes, so make sure you don't make the folder names too long. Otherwise, your resource pack won't work
+
+Then, click on the "custom" folder /assets/minecraft/models/item/custom, and copy the "dihoe" folder and paste it, and re-name it to your new name that you created above (so, using the example above, we would re-name it to "diswrd").
+
+Next, find the .json file corresponding to the texture ID you're using. For us, this would be the texture ID 27, so we would look for "model27.json".
+
+Open that up. Make "parent": "item/handheld" if the item is just a normal hand-held item, and "parent": "item/block" if the item is a block (THIS WON'T CHANGE BLOCK TEXTURES — ONLY WHAT THE ITEM LOOKS LIKE IN YOUR HAND).
+
+Then, under "textures", the entry under "layer0" will be the location of the png file. For example, if it was "item/custom/texture27", this would be the file
+
+/assets/minecraft/textures/item/custom/texture27.png
+
+You could change this to some other path. For example, changing it to "item/custom/diswrd/texture27" would make the png file be at 
+
+/assets/minecraft/textures/item/custom/diswrd/texture27.png
+
+Then, just go into that folder and edit the png file to be the texture you want!
+
+Then, in your item yml file, just set the "textureID" of the item to be what you edited in the resource pack. So, for us, we would be using "textureID: 27"
+
+```yml
+# in myCustomItem.yml
+item:
+  material: "minecraft:DIAMOND_SWORD"
+  textureID: 27
+```
+
+Now, if you want to use a different textureID (say, 42", just repeat the above steps, replacing everywhere you see a "27" with "42", or whatever textureID you want! (textureID has to be a whole number above 0)
 
 ## [MC 1.13 and below]
 In Minecraft 1.13 and below, you must use some type of damageable item (like a diamond hoe, diamond sword, bow, etc.). Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
