@@ -62,7 +62,7 @@ For more info about how to set up your resource pack for fallback textures, read
 
 If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. 
 
-###IMPORTANT
+### IMPORTANT
 **This tutorial is just if you don't have any experience with resource packs at all**, just to help you get custom textures working — it is very basic, and there's a ton of awesome things you can do with resource packs (remember that resource packs are a Minecraft thing — not a CustomItems thing, so you can find tons of great tutorials online). 
 
 Try Googling "Creating a resource pack with custom_model_data"
