@@ -30,6 +30,7 @@ Or, if you have a better way of formatting, that works too!
 
 - **hitMob** When a player hits a mob with this item
 - **hitPlayer** When a player hits a player with this item
+- **rightClickPlayer** When a player right clicks another player with this item
 - **mine** When a player mines a block with this item
 - **projectileShoot** When a player shoots this projectile
 - **projectileHitMob** When this projectile hits a mob
@@ -100,6 +101,10 @@ ifPlayerHealth: ">= 8" # at least 8 half-hearts (4 hearts)
 ```yml
 ifPlayerFoodLevel: "< 20" # less than 20 half-hunger (anything less than the normal full hunger bar)
 ```
+
+- **ifTargetHealth** — string — if the target has this health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in ** ifPlayerHealth**
+
+- **ifTargetFoodLevel** — string — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in **ifPlayerFoodLevel**
 
 - **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
 - **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
@@ -209,7 +214,7 @@ In messages and commands, the following things are placeholders that are automat
 
 **{player}** is replaced with the player's name
 
-**{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{{player.health / 2} round 0} hearts" would turn into "10 hearts"
+**{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{player.health / 2} hearts" would turn into "10 hearts"
 
 **{block.location.world}, {block.location.x}, {block.location.y}, {block.location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
 
