@@ -209,6 +209,8 @@ In messages and commands, the following things are placeholders that are automat
 
 **{player}** is replaced with the player's name
 
+**{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{{player.health / 2} round 0} hearts" would turn into "10 hearts"
+
 **{block.location.world}, {block.location.x}, {block.location.y}, {block.location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
 
 **{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
