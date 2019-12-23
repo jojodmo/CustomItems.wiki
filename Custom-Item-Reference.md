@@ -488,6 +488,11 @@ recipes:
       -
         item: "minecraft:EMERALD"
         amount: 4
+  -
+    type: "furnace"
+    exp: 10
+    time: 100 # 100 ticks = 5 seconds
+    ingredient: "minecraft:EMERALD_BLOCK"
 
 canBeUsedGenerically: false
 canBePlaced: false 
