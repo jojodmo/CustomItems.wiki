@@ -146,9 +146,9 @@ item:
 ```yml
 #in myCustomItem.yml
 recipes:
-  # Start of a new recipe
+  # Start of a new CRAFTING recipe
   -
-    shaped: [true / false]
+    shaped: [true / false | required only for crafting recipes]
     items: [required - see the two recipes below this one for more info]
       -
         item: [string - item reference - see above]
@@ -185,6 +185,13 @@ recipes:
         amount: (number | default: 1)
       -
         # ... etc
+
+  # Start of a new FURNACE recipe
+  -
+    type: "furnace" # this is REQUIRED
+    exp: (number | default: 0)
+    time: [number - number of ticks to smelt this item (1 second = 20 ticks)]
+    ingredient: [string - item reference - see above]
     
 ```
 
