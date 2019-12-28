@@ -88,7 +88,7 @@ item:
 
 First, open up your resource pack folder. Everything we do will be in there. Then find the /assets/minecraft/models/item folder in your resource pack.
 
-Then, copy the "diamond_hoe.json" file, and paste it into the same folder with a new name. This new name will be whatever the item material is block is, all lowercase with underscores for spaces. So, for example, if the base material (what you have "material" set to under "item" in your item.yml) is an oak sapling, re-name it to "oak_sapling.json".
+Then, copy the "diamond_hoe.json" file, and paste it into the same folder with a new name. This new name will be whatever the item material is block is, all lowercase with underscores for spaces. So, for example, if the base material (what you have "material" set to under "item" in your item.yml) is an oak sapling, re-name it to "oak_sapling.json". In our example, because we're using "minecraft:DIAMOND_SWORD" as out base material, rename it to "diamond_sword.json"
 
 Next, in this file, you can change "parent": "item/handheld" to be something else like "parent": "item/block", depending on what you want. Read [The Minecraft wiki on models](https://minecraft.gamepedia.com/Model) for  more info.
 
