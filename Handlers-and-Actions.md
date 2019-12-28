@@ -15,60 +15,79 @@ Or, if you have a better way of formatting, that works too!
 
 # Handlers
 
-**rightClick**<br>When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
 
-**rightClickAir**<br>When a player right-clicks air with this item
+###rightClickBlock
+<br>When a player right-clicks a block with this item
 
+###leftClicks
+<br>When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
 
-**rightClickBlock**<br>When a player right-clicks a block with this item
+###leftClickAir
+<br>When a player hits air with this item
 
-**leftClicks**<br>When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
+###leftClickBlock
+<br>When a player hits a block with this item
 
-**leftClickAir**<br>When a player hits air with this item
+###drop
+<br>When a player drops this item
 
-**leftClickBlock**<br>When a player hits a block with this item
+###itemPickup
+<br>When a player picks up this item
 
-**drop**<br>When a player drops this item
+###itemBreak
+<br>When this item breaks after after used
 
-**itemPickup**<br>When a player picks up this item
-
-**itemBreak**<br>When this item breaks after after used
-
-**itemDamage**<br>When this item is damaged by being used
-
-
-
-**hitMob**<br>When a player hits a mob with this item
-
-**hitPlayer**<br>When a player hits a player with this item
-
-**rightClickPlayer**<br>When a player right clicks another player with this item
-
-**mine**<br>When a player mines a block with this item
-
-**projectileShoot**<br>When a player shoots this projectile
-
-**projectileHitMob**<br>When this projectile hits a mob
-
-**projectileHitPlayer**<br>When this projectile hits a player
-
-**projectileHitBlock**<br>When this projectile hits a block
-
-**consume**<br>When a player eats this item
-
-**bowShoot**<br>When this bow is shot
+###itemDamage
+<br>When this item is damaged by being used
 
 
 
-**blockBreak**<br>When a player breaks this block
+###hitMob
+<br>When a player hits a mob with this item
 
-**blockPlace**<br>When a player places this block
+###hitPlayer
+<br>When a player hits a player with this item
 
-**blockHit**<br>When a player hits this block
+###rightClickPlayer
+<br>When a player right clicks another player with this item
 
-**blockInteract**<br>When a player interacts with this block (right-clicks it)
+###mine
+<br>When a player mines a block with this item
 
-**blockStep**<br>When a player steps onto this block (called only when they switch to a new block)
+###projectileShoot
+<br>When a player shoots this projectile
+
+###projectileHitMob
+<br>When this projectile hits a mob
+
+###projectileHitPlayer
+<br>When this projectile hits a player
+
+###projectileHitBlock
+<br>When this projectile hits a block
+
+###consume
+<br>When a player eats this item
+
+###bowShoot
+<br>When this bow is shot
+
+
+
+###blockBreak
+<br>When a player breaks this block
+
+###blockPlace
+<br>When a player places this block
+
+###blockHit
+<br>When a player hits this block
+
+###blockInteract
+<br>When a player interacts with this block (right-clicks it)
+
+###blockStep
+<br>When a player steps onto this block (called only when they switch to a new block)
 
 # Conditions
 
