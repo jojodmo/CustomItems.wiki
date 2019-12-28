@@ -16,77 +16,77 @@ Or, if you have a better way of formatting, that works too!
 # Handlers
 
 
-###rightClickBlock
+### rightClickBlock
 <br>When a player right-clicks a block with this item
 
-###leftClicks
+### leftClicks
 <br>When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
 
-###leftClickAir
+### leftClickAir
 <br>When a player hits air with this item
 
-###leftClickBlock
+### leftClickBlock
 <br>When a player hits a block with this item
 
-###drop
+### drop
 <br>When a player drops this item
 
-###itemPickup
+### itemPickup
 <br>When a player picks up this item
 
-###itemBreak
+### itemBreak
 <br>When this item breaks after after used
 
-###itemDamage
+### itemDamage
 <br>When this item is damaged by being used
 
 
 
-###hitMob
+### hitMob
 <br>When a player hits a mob with this item
 
-###hitPlayer
+### hitPlayer
 <br>When a player hits a player with this item
 
-###rightClickPlayer
+### rightClickPlayer
 <br>When a player right clicks another player with this item
 
-###mine
+### mine
 <br>When a player mines a block with this item
 
-###projectileShoot
+### projectileShoot
 <br>When a player shoots this projectile
 
-###projectileHitMob
+### projectileHitMob
 <br>When this projectile hits a mob
 
-###projectileHitPlayer
+### projectileHitPlayer
 <br>When this projectile hits a player
 
-###projectileHitBlock
+### projectileHitBlock
 <br>When this projectile hits a block
 
-###consume
+### consume
 <br>When a player eats this item
 
-###bowShoot
+### bowShoot
 <br>When this bow is shot
 
 
 
-###blockBreak
+### blockBreak
 <br>When a player breaks this block
 
-###blockPlace
+### blockPlace
 <br>When a player places this block
 
-###blockHit
+### blockHit
 <br>When a player hits this block
 
-###blockInteract
+### blockInteract
 <br>When a player interacts with this block (right-clicks it)
 
-###blockStep
+### blockStep
 <br>When a player steps onto this block (called only when they switch to a new block)
 
 # Conditions
