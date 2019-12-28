@@ -13,7 +13,6 @@ Or, if you have a better way of formatting, that works too!
 
 # Start of unformatted info
 
-<center>
 # Handlers
 
 - **rightClick** When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
