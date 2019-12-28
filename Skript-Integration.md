@@ -22,6 +22,26 @@ You could also check if a block is a custom block!
 if the block is a Custom Item with the id "myBlock":
 ```
 
+
+Here's an example of the item "magicStick", which will run the below Skript file when a player right-clicks a block with it!
+
+## Example item file
+```yml
+# in magicStick.yml
+name: Magic Stick
+item:
+  material: "minecraft:STICK"
+handlers:
+  rightClickBlock:
+    actions:
+      -
+        action: runSkript
+        actionIDs:
+          - "myActionID"
+```
+
+Now, when a player right-clicks a block with the magicStick item, `on CustomItems handle` in Skript will run. The actionID we used is "myActionID", so we can check if we have the correct action ID using `if the action id is "myActionID"`:
+
 ## Example Skript File
 ```skript
 on CustomItems handle:
