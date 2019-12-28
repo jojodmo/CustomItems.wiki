@@ -17,7 +17,7 @@ Or, if you have a better way of formatting, that works too!
 
 
 ### rightClickBlock
-<br>When a player right-clicks a block with this item
+When a player right-clicks a block with this item
 
 ### leftClicks
 <br>When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
