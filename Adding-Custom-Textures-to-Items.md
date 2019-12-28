@@ -130,9 +130,7 @@ Now, Minecraft will look at the "/assets/minecraft/models/**item/custom/disword/
 
 You could change this to some other path. For example, changing it to "item/**custom/diswrd/texture27**" would make the png file be at:
 
-```
 /assets/minecraft/textures/item/**custom/diswrd/texture27.png**
-```
 
 13. Then, just go into that folder and edit the png file to be the texture you want! For example, if we kept "layer0" set to "item/**custom/texture27**", then we would edit the PNG file /assets/minecraft/textures/item/**custom/texture27.png**
 
