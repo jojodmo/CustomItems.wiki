@@ -30,3 +30,6 @@
 
 ### Other<br>
 **[Developer API](https://github.com/jojodmo/CustomItems/wiki/Developer-API)**<br>
+
+### Support Custom Items<br>
+**[Click here when you want to shop on Amazon](http://bit.ly/minecraft-amazon)**
