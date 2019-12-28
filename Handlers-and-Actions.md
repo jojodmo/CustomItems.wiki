@@ -22,9 +22,11 @@ handlers:
   rightClickAir: # when a player right-clicks air with this item
     actions: # run these actions 
       -
-        # action 1 ...
+        action: # ...
+        # the rest of action 1 ...
       -
-        # action 2 ...
+        action: # ...
+        # the rest of action 2 ...
 ```
 
 ### rightClicks
@@ -107,6 +109,26 @@ When a player interacts with this block (right-clicks it)
 When a player steps onto this block (called only when they switch to a new block)
 
 # Conditions
+
+Conditions are optional. For each action, you can add one or more conditions. The action will only run if your conditions are satisfied.
+
+For example, let's make it so that when a player right-clicks air with this item (the handler `rightClickAir`), the first action will run only if they right-clicked a **diamond block** or **gold block**, and the second action will run only if they have the permission "customitems.action.superPlayer" 
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+      -
+        ifBlockTypes: # if the block type is a diamond block or a gold block
+          - "minecraft:DIAMOND_BLOCK"
+          - "minecraft:GOLD_BLOCK"
+        action: # ...
+        # ... the rest of action 1 ...
+      -
+        ifHasPerission: "superPlayer" # if the player has the permission customitems.action.superPlayer
+        action: # ...
+        # ... the rest action 2 ...
+```
 
 
 ### ifBlockType
@@ -270,7 +292,7 @@ You can also use "**XOR**" to run the action only if exactly one statement is tr
 Default is "**AND**"
 
 
-### **invertIfResult
+### invertIfResult
 **SPECIAL PARAMETER**<br>
 **boolean (true/false)** — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
 
