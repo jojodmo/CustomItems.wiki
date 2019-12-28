@@ -42,6 +42,16 @@ Lastly, for more information about creating custom blocks, you can head over to 
 
 If you're a developer looking to add Custom Items to your plugin, awesome! You can find some more information about that on the [Developer API page](https://github.com/jojodmo/CustomItems/wiki/Developer-API)
 
+# Support Custom Items
+
+Support Custom Items by using our referral links when you sign up for things online (you'll never be charged more, and in some cases you could even get a discount when you use our links)
+
+**amazon.com** — every time you want to go to Amazon to buy something, use the link http://bit.ly/minecraft-amazon
+
+**enjin.com** — server website/donation hosting — sign up using the link https://www.enjin.com/?ref=6494933
+
+**fiverr.com** — marketplace where you can order things like custom plugins, server videos, and more — sign up using the link https://track.fiverr.com/visit/?bta=66686&brand=fiverrcpa
+
 # Wiki Construction
 
 If you would like to contribute to the wiki, that would be amazing! I'll give you recognition on this wiki, and if the contributions are significant, also on the plugin's page on SpigotMC. If you go crazy and make some huge contributions, I'll recognize you in the plugin itself, as well!
