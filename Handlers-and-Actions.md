@@ -15,6 +15,24 @@ Or, if you have a better way of formatting, that works too!
 
 # Handlers
 
+The handler is what should happen for your actions to run. For example, we could use the handler `rightClickAir` to run actions when a player right-clicks air
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+      -
+        # action 1 ...
+      -
+        # action 2 ...
+```
+
+### rightClicks
+When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
+
+### rightClickAir
+When a player right-clicks air with this item
+
 ### rightClickBlock
 When a player right-clicks a block with this item
 
@@ -91,32 +109,60 @@ When a player steps onto this block (called only when they switch to a new block
 # Conditions
 
 
-- **ifBlockType(s)** — string or string list — if the block type is (one of)
-- **ifHasPermission** — string — if the player has the permission. Automatically prefixed with "customitems.action." For example, "useMyItem" will require the permission "customitems.action.useMyItem"
-- **ifNotHasPermission** — string — if the player doesn't have the permission. Automatically prefixed like *ifHasPermission*
+### ifBlockType
+**Alias: ifBlockTypes**<br>
+**string or string list** — if the block type is (one of)
+
+### ifHasPermission
+**string** — if the player has the permission. Automatically prefixed with "customitems.action." For example, "useMyItem" will require the permission "customitems.action.useMyItem"
+
+### ifNotHasPermission
+**string** — if the player doesn't have the permission. Automatically prefixed like *ifHasPermission*
 
 
-- **ifHasPermissionRaw** — string — if the player has the permission, not prefixed
+
+### ifHasPermissionRaw
+**string** — if the player has the permission, not prefixed
 
 
-- **ifNotHasPermissionRaw** — string — if the player doesn't have the permission, not prefixed
+
+### ifNotHasPermissionRaw
+**string** — if the player doesn't have the permission, not prefixed
 
 
-- **ifItem(s)InHand** — string or string list — if the item in the player's hand is (one of)
-- **ifItem(s)InOffHand** — string or string list — if the item in the player's off hand is (one of)
 
-- **ifWearingFullSet** - string or string list - if the player is wearing a full set of this armor category
+### ifItemInHand
+**Alias: ifItemsInHand**<br>
+**string or string list** — if the item in the player's hand is (one of)
 
-- **ifPlayerHeadIs** — string or string list — if the player is wearing this on their head — set this to "nothing" to require the player wears nothing in this slot
-- **ifPlayerChestIs** — string or string list — if the player is wearing this on their chest — set this to "nothing" to require the player wears nothing in this slot
-- **ifPlayerLegsAre** — string or string list — if the player is wearing this on their legs — set this to "nothing" to require the player wears nothing in this slot
-- **ifPlayerFeetAre** — string or string list — if the player is wearing this on their feet — set this to "nothing" to require the player wears nothing in this slot
+### ifItemInOffHand
+**Alias: ifItemsInOffHand**<br>
+**string or string list** — if the item in the player's off hand is (one of)
 
-- **ifItemEnchants** — enchantments map — if the item in the player's hand has the given enchantments. Formatted like this:
+
+### ifWearingFullSet
+**string or string list** - if the player is wearing a full set of this armor category
+
+
+### ifPlayerHeadIs
+**string or string list** — if the player is wearing this on their head — set this to "nothing" to require the player wears nothing in this slot
+
+### ifPlayerChestIs
+**string or string list** — if the player is wearing this on their chest — set this to "nothing" to require the player wears nothing in this slot
+
+### ifPlayerLegsAre
+**string or string list** — if the player is wearing this on their legs — set this to "nothing" to require the player wears nothing in this slot
+
+### ifPlayerFeetAre
+**string or string list** — if the player is wearing this on their feet — set this to "nothing" to require the player wears nothing in this slot
+
+
+### ifItemEnchants
+**map of enchantments** — if the item in the player's hand has the given enchantments. Formatted like this:
 
 ```yml
 ifItemEnchants:
- # Only run if the item has the fortune enchantment at a level ABOVE 1
+  # Only run if the item has the fortune enchantment at a level ABOVE 1
   "minecraft:FORTUNE": "> 1"
 
   # AND Only run if the item has a silk touch enchantment at a level LESS THAN OR EQUAL TO 2
@@ -126,50 +172,109 @@ ifItemEnchants:
   "minecraft:SHARPNESS": "= 0"
 ```
 
-- **ifTargetDistance** — string — if the player is this distance away from the target. You can use the same operators like in **ifItemEnchants**, like
+### ifTargetDistance
+**string** — if the player is this distance away from the target. You can use the same operators like in **ifItemEnchants**, like
 
 ```yml
 ifTargetDistance: "< 5" # less than five blocks away
 ```
 
-- **ifPlayerHealth** — string — if the player has this amount of health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in **ifItemEnchants**, like
+### ifPlayerHealth
+**string** — if the player has this amount of health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in **ifItemEnchants**, like
 
 ```yml
 ifPlayerHealth: ">= 8" # at least 8 half-hearts (4 hearts)
 ```
 
-- **ifPlayerFoodLevel** — string — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in ** ifPlayerHealth**, like
+### ifPlayerFoodLevel
+**string** — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in ** ifPlayerHealth**, like
 
 ```yml
 ifPlayerFoodLevel: "< 20" # less than 20 half-hunger (anything less than the normal full hunger bar)
 ```
 
-- **ifTargetHealth** — string — if the target has this health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in ** ifPlayerHealth**
-
-- **ifTargetFoodLevel** — string — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in **ifPlayerFoodLevel**
-
-- **ifPlayerHasItem(s)** — string or string list — if the player has (one of these) this items in their inventory
-- **ifTargetHasItem(s)**— string or string list — if the target has (one of these) this items in their inventory
-
-- **ifTargetHeadIs** — string or string list — if the target entity is wearing this on their head — set this to "nothing" to require the target entity wears nothing in this slot
-- **ifTargetChestIs** — string or string list — if the target entity is wearing this on their chest — set this to "nothing" to require the target entity wears nothing in this slot
-- **ifTargetLegsAre** — string or string list — if the target entity is wearing this on their legs — set this to "nothing" to require the target entity wears nothing in this slot
-- **ifTargetFeetAre** — string or string list — if the target entity is wearing this on their feet — set this to "nothing" to require the target entity wears nothing in this slot
-
-- **ifTargetType(s)** — string or string list — if the target's entity type is (one of)
-- **ifNotTargetType(s)** — string or string list — if the target's entity type is not (one of)
-- **ifSneaking** — true/false — if the player is sneaking
-- **ifSwimming** — true/false — if the player is swimming
-- **ifGliding** — true/false — if the player is gliding (with an elytra, for example)
-- **ifFlying** — true/false — if the player is flying (flying in creative or with a /fly command, for example)
-- **ifGamemode(s)** — string or string list — if the player's Game Mode is (one of)
-- **ifWorld(s)**— string or string list — if the player's current world is (one of)
-- **ifInRegion(s)** — string or string list — if the player is currently in (one of) the World Guard Regions
-- **ifNotInRegion(s)**— string or string list — if the player is not currently in (one of) the World Guard Regions
+### ifTargetHealth
+**string** — if the target has this health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in ** ifPlayerHealth**
 
 
-- **ifStatementCombine** — string — SPECIAL PARAMETER — How the if statements should be combined. "AND" to make sure all conditions are satisfied, or "OR" to run as long as one or more of the conditions is satisfied, no matter whether or not the other conditions are satisfied. You can also use "XOR" to run the action only if exactly one statement is true — if multiple are true, or none are true, the action will not run with "XOR". Default is "AND"
-- **invertIfResult** — boolean (default false) — SPECIAL PARAMETER — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
+### ifTargetFoodLevel
+**string** — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in **ifPlayerFoodLevel**
+
+
+### ifPlayerHasItem
+**Alias: ifPlayerHasItems**<br>
+**string or string list** — if the player has (one of these) this items in their inventory
+
+### ifTargetHasItem
+**Alias: ifTargetHasItems**<br>
+**string or string list** — if the target has (one of these) this items in their inventory
+
+
+### ifTargetHeadIs
+**string or string list** — if the target entity is wearing this on their head — set this to "nothing" to require the target entity wears nothing in this slot
+
+### ifTargetChestIs
+**string or string list** — if the target entity is wearing this on their chest — set this to "nothing" to require the target entity wears nothing in this slot
+
+### ifTargetLegsAre
+**string or string list** — if the target entity is wearing this on their legs — set this to "nothing" to require the target entity wears nothing in this slot
+
+### ifTargetFeetAre
+**string or string list** — if the target entity is wearing this on their feet — set this to "nothing" to require the target entity wears nothing in this slot
+
+
+### ifTargetType
+**Alias: ifTargetTypes**<br>
+**string or string list** — if the target's entity type is (one of)
+
+### ifNotTargetType
+**Alias: ifNotTargetTypes**<br>
+**string or string list** — if the target's entity type is not (one of)
+
+### ifSneaking
+**true/false** — if the player is sneaking
+
+### ifSwimming
+**true/false** — if the player is swimming
+
+### ifGliding
+**true/false** — if the player is gliding (with an elytra, for example)
+
+### ifFlying
+**true/false** — if the player is flying (flying in creative or with a /fly command, for example)
+
+### ifGamemode
+**Alias: ifGamemodes**<br>
+**string or string list** — if the player's Game Mode is (one of)
+
+### ifWorld
+**Alias: ifWorlds**<br>
+**string or string list** — if the player's current world is (one of)
+
+### ifInRegion
+**Alias: ifInRegions**<br>
+**string or string list** — if the player is currently in (one of) the World Guard Regions
+
+### ifNotInRegion
+**Alias: ifNotInRegion**<br>
+**string or string list** — if the player is not currently in (one of) the World Guard Regions
+
+## Special Conditions
+
+### ifStatementCombine
+**SPECIAL PARAMETER**<br>
+**string** — How the if statements should be combined. "**AND**" to make sure all conditions are satisfied, or "**OR**" to run as long as one or more of the conditions is satisfied, no matter whether or not the other conditions are satisfied.
+
+You can also use "**XOR**" to run the action only if exactly one statement is true — if multiple are true, or none are true, the action will not run with "**XOR**".
+
+Default is "**AND**"
+
+
+### **invertIfResult
+**SPECIAL PARAMETER**<br>
+**boolean (true/false)** — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
+
+Default is **false**
 
 # Actions and Parameters
 **__underlined__ parameters are __required__**
