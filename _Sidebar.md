@@ -9,6 +9,7 @@
 ### Setting up your Custom Items
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
 **[Creating a Crafting/Smelting Recipe](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list)**<br>
+**[Adding triggers and actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)**<br>
 
 ### Custom Textures<br>
 **[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)**<br>
