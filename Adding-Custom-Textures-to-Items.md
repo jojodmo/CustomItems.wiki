@@ -94,7 +94,7 @@ Next, in this file, you can change "parent": "item/handheld" to be something els
 
 Now, take a look at this code:
 
-```
+```json
 { "predicate": { "custom_model_data": 27 }, "model": "item/custom/dihoe/model27" },
 ```
 
@@ -102,7 +102,9 @@ This tells you where Minecraft will find the texture file for the given item ID.
 
 So, for example, you could change this to something like
 
-```{ "predicate": { "custom_model_data": 27 }, "model": "item/custom/diswrd/model27" }```,
+```json
+{ "predicate": { "custom_model_data": 27 }, "model": "item/custom/diswrd/model27" }
+```
 
 This will make it so that instead of looking at the "item/custom/dihoe/model27" file to find the model for the item, Minecraft will look at the "item/custom/diswrd/model27" file.
 
@@ -118,11 +120,15 @@ Open that up. Make "parent": "item/handheld" if the item is just a normal hand-h
 
 Then, under "textures", the entry under "layer0" will be the location of the png file. For example, if it was "item/custom/texture27", this would be the file
 
-```/assets/minecraft/textures/item/custom/texture27.png```
+```
+/assets/minecraft/textures/item/custom/texture27.png
+```
 
 You could change this to some other path. For example, changing it to "item/custom/diswrd/texture27" would make the png file be at 
 
-```/assets/minecraft/textures/item/custom/diswrd/texture27.png```
+```
+/assets/minecraft/textures/item/custom/diswrd/texture27.png
+```
 
 Then, just go into that folder and edit the png file to be the texture you want!
 
