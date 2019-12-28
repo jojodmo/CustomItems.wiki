@@ -1,6 +1,6 @@
 # Getting started
 
-This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters)
+This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters). It also has a section on [{placeholders} in messages and commands](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
 
 # Handlers
 
