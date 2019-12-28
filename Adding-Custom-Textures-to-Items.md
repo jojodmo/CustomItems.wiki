@@ -86,53 +86,57 @@ item:
   textureID: 27
 ```
 
-First, open up your resource pack folder. Everything we do will be in there. Then find the /assets/minecraft/models/item folder in your resource pack.
+0. Before you start, make sure you've downloaded the correct starter resource pack using the link above
 
-Then, copy the "diamond_hoe.json" file, and paste it into the same folder with a new name. This new name will be whatever the item material is block is, all lowercase with underscores for spaces. So, for example, if the base material (what you have "material" set to under "item" in your item.yml) is an oak sapling, re-name it to "oak_sapling.json". In our example, because we're using "minecraft:DIAMOND_SWORD" as out base material, rename it to "diamond_sword.json"
+1. First, open up your resource pack folder. Everything we do will be in there. 
 
-Next, in this file, you can change "parent": "item/handheld" to be something else like "parent": "item/block", depending on what you want. Read [The Minecraft wiki on models](https://minecraft.gamepedia.com/Model) for  more info.
+2. Find the **/assets/minecraft/models/item** folder in your resource pack.
 
-Now, take a look at this code:
+3. Next, copy the "diamond_hoe.json" file in this folder, and paste it into the same folder with a new name. This new name will be whatever the item material is block is, all lowercase with underscores for spaces. 
+  - So, for example, if the base material (what you have "material" set to under "item" in your item.yml) is an oak sapling, re-name it to "oak_sapling.json". In our example, because we're using "minecraft:DIAMOND_SWORD" as our base material, rename it to "diamond_sword.json"
+
+5. Next, if you want, you can change "parent": "item/handheld" to be something else like "parent": "item/block", depending on what you want. Read [The Minecraft wiki on models](https://minecraft.gamepedia.com/Model) for  more info.
+
+6. Now, take a look at this json. **DON'T CHANGE ANYTHING YET**:
 
 ```json
 { "predicate": { "custom_model_data": 27 }, "model": "item/custom/dihoe/model27" },
 ```
 
-This tells you where Minecraft will find the texture file for the given item ID. The one above is for items with "textureID" set to 27 in their item yml file, because "custom_model_data" is 27.
+This tells you where Minecraft will find the texture file for the given item ID. The one above is for items with "textureID" set to **27** in their item yml file, because "**custom_model_data**" is **27**.
 
-So, for example, you could change this to something like
+So, for example, you could change this to something like **NOW YOU CAN CHANGE THINGS**:
 
 ```json
 { "predicate": { "custom_model_data": 27 }, "model": "item/custom/diswrd/model27" }
 ```
 
-This will make it so that instead of looking at the "item/custom/dihoe/model27" file to find the model for the item, Minecraft will look at the "item/custom/diswrd/model27" file.
+Now, Minecraft will look at the "/assets/minecraft/models/**item/custom/disword/model27**" file to find the model for the item (instead of the old "/assets/minecraft/models/item/custom/dihoe/model27").
 
-You should change all of the "model"s to the correct path for every texture ID you wanna use. Make sure you ONLY change the "dihoe" part to "diswrd" or another folder name like that. If you change anything before "custom", bad things will happen.
+7. You should change all of the "model"s to the correct path for every texture ID you want use. Make sure you ONLY change the "dihoe" part to "**diswrd**" or another folder name like that. **If you change anything before "custom", bad things will happen**.
+  - **IMPORTANT**: Minecraft has a limit on the length of the things between the slashes, so make sure you don't make the folder names too long. Otherwise, your resource pack won't work
 
-**IMPORTANT**: Minecraft has a limit on the length of the things between the slashes, so make sure you don't make the folder names too long. Otherwise, your resource pack won't work
+8. Then, open up the "custom" folder at **/assets/minecraft/models/item/custom**
 
-Then, click on the "custom" folder /assets/minecraft/models/item/custom, and copy the "dihoe" folder and paste it, and re-name it to your new name that you created above (so, using the example above, we would re-name it to "diswrd").
+9. Copy the "dihoe" folder and paste it, and re-name it to your new name that you created above (so, using the example above, we would re-name it to "**diswrd**").
 
-Next, find the .json file corresponding to the texture ID you're using. For us, this would be the texture ID 27, so we would look for "model27.json".
+10. Next, find the .json file corresponding to the texture ID you're using. For us, this would be the texture ID **27**, so we would look for "model**27**.json". Open it up.
 
-Open that up. Make "parent": "item/handheld" if the item is just a normal hand-held item, and "parent": "item/block" if the item is a block (THIS WON'T CHANGE BLOCK TEXTURES — ONLY WHAT THE ITEM LOOKS LIKE IN YOUR HAND).
+11. OPTIONAL: If you want, you can make "parent": "item/handheld" if the item is just a normal hand-held item, and "parent": "item/block" if the item is a block (THIS WON'T CHANGE BLOCK TEXTURES — ONLY WHAT THE ITEM LOOKS LIKE IN YOUR HAND).
 
-Then, under "textures", the entry under "layer0" will be the location of the png file. For example, if it was "item/custom/texture27", this would be the file
+12. Then, under "textures", the entry under "layer0" will be the location of the png file. For example, if it was "item/**custom/texture27**", this would be the file
+
+/assets/minecraft/textures/item/**custom/texture27.png**
+
+You could change this to some other path. For example, changing it to "item/**custom/diswrd/texture27**" would make the png file be at:
 
 ```
-/assets/minecraft/textures/item/custom/texture27.png
+/assets/minecraft/textures/item/**custom/diswrd/texture27.png**
 ```
 
-You could change this to some other path. For example, changing it to "item/custom/diswrd/texture27" would make the png file be at 
+13. Then, just go into that folder and edit the png file to be the texture you want! For example, if we kept "layer0" set to "item/**custom/texture27**", then we would edit the PNG file /assets/minecraft/textures/item/**custom/texture27.png**
 
-```
-/assets/minecraft/textures/item/custom/diswrd/texture27.png
-```
-
-Then, just go into that folder and edit the png file to be the texture you want!
-
-Then, in your item yml file, just set the "textureID" of the item to be what you edited in the resource pack. So, for us, we would be using "textureID: 27"
+14. Then, in your item yml file, just set the "textureID" of the item to be what you edited in the resource pack. So, for us, we would be using "textureID: 27"
 
 ```yml
 # in myCustomItem.yml
@@ -141,7 +145,7 @@ item:
   textureID: 27
 ```
 
-Now, if you want to use a different textureID (say, 42", just repeat the above steps, replacing everywhere you see a "27" with "42", or whatever textureID you want! (textureID has to be a whole number above 0)
+15. Now, if you want to use a different textureID (say, 42", just repeat the above steps, replacing everywhere you see a "27" with "42", or whatever textureID you want! (textureID has to be a whole number above 0)
 
 ## [MC 1.13 and below]
 In Minecraft 1.13 and below, you must use some type of damageable item (like a diamond hoe, diamond sword, bow, etc.). Keep in mind that, by default, if you change the material of the item, your custom item will act like that item. If you don't want that, you can add some handlers to change the item's behavior.
