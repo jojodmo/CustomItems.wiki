@@ -64,7 +64,7 @@ If you set the material for your item, but also give it a custom texture ID, you
 
 ## IMPORTANT — [Read the Minecraft Wiki on creating resource packs](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack) and [The Minecraft Wiki on models](https://minecraft.gamepedia.com/Model) first
 
-### IMPORTANT — This tutorial is just if you don't have any experience with resource packs at all**, just to help you get custom textures working — it is very basic, and there's a ton of awesome things you can do with resource packs (remember that resource packs are a Minecraft thing — not a CustomItems thing, so you can find tons of great tutorials online). 
+### IMPORTANT — This tutorial is just if you don't have any experience with resource packs at all. It is just to help you get custom textures working — it is very basic, and there's a ton of awesome things you can do with resource packs (remember that resource packs are a Minecraft thing — not a CustomItems thing, so you can find tons of great tutorials online). 
 
 Try Googling "Creating a resource pack with custom_model_data", or looking for some video tutorials on YouTube for creating resource packs
 
