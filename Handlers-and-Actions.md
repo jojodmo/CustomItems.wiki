@@ -1,3 +1,7 @@
+# Getting started
+
+This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters)
+
 # Handlers
 
 The handler is what should happen for your actions to run. For example, we could use the handler `rightClickAir` to run actions when a player right-clicks air
