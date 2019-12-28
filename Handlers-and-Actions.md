@@ -15,79 +15,78 @@ Or, if you have a better way of formatting, that works too!
 
 # Handlers
 
-
 ### rightClickBlock
 When a player right-clicks a block with this item
 
 ### leftClicks
-<br>When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
+When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
 
 ### leftClickAir
-<br>When a player hits air with this item
+When a player hits air with this item
 
 ### leftClickBlock
-<br>When a player hits a block with this item
+When a player hits a block with this item
 
 ### drop
-<br>When a player drops this item
+When a player drops this item
 
 ### itemPickup
-<br>When a player picks up this item
+When a player picks up this item
 
 ### itemBreak
-<br>When this item breaks after after used
+When this item breaks after after used
 
 ### itemDamage
-<br>When this item is damaged by being used
+When this item is damaged by being used
 
 
 
 ### hitMob
-<br>When a player hits a mob with this item
+When a player hits a mob with this item
 
 ### hitPlayer
-<br>When a player hits a player with this item
+When a player hits a player with this item
 
 ### rightClickPlayer
-<br>When a player right clicks another player with this item
+When a player right clicks another player with this item
 
 ### mine
-<br>When a player mines a block with this item
+When a player mines a block with this item
 
 ### projectileShoot
-<br>When a player shoots this projectile
+When a player shoots this projectile
 
 ### projectileHitMob
-<br>When this projectile hits a mob
+When this projectile hits a mob
 
 ### projectileHitPlayer
-<br>When this projectile hits a player
+When this projectile hits a player
 
 ### projectileHitBlock
-<br>When this projectile hits a block
+When this projectile hits a block
 
 ### consume
-<br>When a player eats this item
+When a player eats this item
 
 ### bowShoot
-<br>When this bow is shot
+When this bow is shot
 
 
 
 ### blockBreak
-<br>When a player breaks this block
+When a player breaks this block
 
 ### blockPlace
-<br>When a player places this block
+When a player places this block
 
 ### blockHit
-<br>When a player hits this block
+When a player hits this block
 
 ### blockInteract
-<br>When a player interacts with this block (right-clicks it)
+When a player interacts with this block (right-clicks it)
 
 ### blockStep
-<br>When a player steps onto this block (called only when they switch to a new block)
+When a player steps onto this block (called only when they switch to a new block)
 
 # Conditions
 
