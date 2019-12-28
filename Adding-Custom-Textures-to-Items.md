@@ -86,7 +86,7 @@ item:
   textureID: 27
 ```
 
-0. Before you start, make sure you've downloaded the correct starter resource pack using the link above (https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles.zip)
+0. Before you start, make sure you've downloaded the correct starter resource pack using the link above (https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
 
 1. First, open up your resource pack folder. Everything we do will be in there. 
 
