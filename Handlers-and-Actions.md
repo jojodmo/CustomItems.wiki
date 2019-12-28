@@ -11,6 +11,33 @@ prefix — optional boolean — whether or not prefix the message(s) with the st
 
 Or, if you have a better way of formatting, that works too!
 
+List of handlers:
+[rightClicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClicks) •
+[rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) •
+[rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) •
+[leftClicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClicks) •
+[leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) •
+[leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) •
+[drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) •
+[itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) •
+[itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) •
+[itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) •
+[hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) •
+[hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) •
+[rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) •
+[mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) •
+[projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) •
+[projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) •
+[projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) •
+[projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) •
+[consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) •
+[bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) •
+[blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) •
+[blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) •
+[blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) •
+[blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) •
+[blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
+
 # Start of unformatted info
 
 # Handlers
