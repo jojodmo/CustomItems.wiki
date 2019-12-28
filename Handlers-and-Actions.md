@@ -337,6 +337,8 @@ zRadius: 5
 - **playerAddEffect(s)** *Add potion effects to the player. *__effect(s)__ — potion(s) see referencing potions above
 - **playerRemoveEffect(s)** *Remove the potion effects from the player. *__effect(s)__ — string(s)
 - **playerClearEffects** *Remove all potion effects from the player.* (no parameters)
+- **playerPlaySound** *Play a sound effect to the player.* __sound(s)__ - string(s)
+
 - **targetAddHealth** *Adds health to the target in half-hearts. *__amount__ — integer
 - **targetSetHealth** *Sets the health of the target in half-hearts. *__amount__ — integer
 - **damageTarget** *Damages the target in half-hearts.* __amount__ — integer
