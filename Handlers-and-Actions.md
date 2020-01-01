@@ -290,6 +290,31 @@ Default is **false**
 # Actions and Parameters
 __bolded__ parameters are __required__
 
+Actions are what actually do things when players interact with custom items
+
+For example, let's make it so that when a player right-clicks air with this item (the handler `rightClickAir`), they get teleported to the location x: 0, y: 0, z: 0 in "world". We'll do this using the [teleportPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#teleportplayer) action
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+      -
+        action: teleportPlayer
+
+        world: "world" # this is REQUIRED because it's bolded in the action reference
+        x: 0 # this is REQUIRED because it's bolded in the action reference
+        y: 0 # this is REQUIRED because it's bolded in the action reference
+        z: 0 # this is REQUIRED because it's bolded in the action reference
+        
+        method: "set" # this is NOT required because it's NOT bolded in the action reference
+        bringToTop: true # this is NOT required because it's NOT bolded in the action reference. However, we want to change the default behavior of this action (if you look at the action reference, by default bringToTop is false)
+      -
+        action: # you can put a second action here, if you like
+      -
+        action: # you can put a third action here, and so on...
+```
+
+Here is a list of all actions. Remember, __bolded__ parameters are __required__
 
 ### sendMessage
 **Alias: sendMessages**<br>
@@ -352,7 +377,7 @@ zRadius: 5
 ### setDrops
 Set the items to drop. 
 
-__item(s)__ — string(s)
+__item__ — (alas: items) string or string list 
 
 ### givePlayerItem
 Give the player the specified item. 
@@ -450,25 +475,24 @@ __locationZ__ — decimal<br>
 function — string ("set" or "add" to the player's location. Default is "set")<br>
 bringToSurface — boolean (default false)
 
-### playerAddEffect(s)
-Add potion effects to the player. 
+### playerAddEffect
+**Alias: playerAddEffects**<br>
+Add potion effect(s) to the player. 
 
-__effect(s)__ — potion(s) see referencing potions above
+__effect__ — potion(s) see [Referencing Potions](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#referencing-potions)
 
 ### playerRemoveEffect(s)
 Remove the potion effects from the player. 
 
-__effect(s)__ — string(s)
+__effect__ — string or string list
 
 ### playerClearEffects
-Remove all potion effects from the player
-
-(no parameters)
+Remove all potion effects from the player (no parameters)
 
 ### playerPlaySound
 Play a sound effect to the player
 
-__sound(s)__ - string(s)
+__sound__ - string or string list
 
 
 ### targetAddHealth
@@ -487,14 +511,10 @@ Damages the target in half-hearts
 __amount__ — integer
 
 ### killTarget
-Kills the target
-
-(no parameters)
+Kills the target. (no parameters)
 
 ### despawnTarget
-Despawns the target
-
-(no parameters)
+Despawns the target. (no parameters)
 
 ### targetAddFireTicks
 Adds to the number of ticks the target is on fire
@@ -507,9 +527,7 @@ Sets the number of ticks the target is on fire
 __ticks__ — integer
 
 ### extinguishTarget
-Extinguishes the target
-
-(no parameters)
+Extinguishes the target. (no parameters)
 
 ### teleportTarget
 Teleport the target
@@ -521,31 +539,28 @@ __locationZ__ — decimal<br>
 function — string ("set" or "add" to the target's location. Default is "set")<br>
 bringToSurface — boolean (default false)
 
-### targetAddEffect(s)
+### targetAddEffect
+**Alias: targetAddEffects**<br>
 Add potion effects to the target
 
-__effect(s)__ — potion(s) see referencing potions above
+__effect__ — potion(s) see [Referencing Potions](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#referencing-potions)
 
-### targetRemoveEffect(s)
+### targetRemoveEffect
+**Alias: targetRemoveEffects**<br>
 Remove the potion effects from the target
 
-__effect(s)__ — string(s)
+__effect__ — string or string list
 
 ### targetClearEffects
-Remove all potion effects from the target
-
-(no parameters)
+Remove all potion effects from the target. (no parameters)
 
 ### println
-Print something to the console<br>
-useful for debugging
+Print something to the console. Useful for debugging your actions
 
-__message(s)__ - string(s)
+__message__ - string or string list
 
 ### none
-runs no action
-
-(no parameter)
+runs no action. (no parameter)
 
 ### runActions
 Special action that runs more actions. 
@@ -555,25 +570,33 @@ __actions__ — action list
 ### runDrupi
 Special action that calls a Drupi event with the specified ID.
 
-__actionID(s)__ — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
+__actionID__ — string or string list — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
 
 ### runSkript(s)
 Special action that runs Skript code with the specified ID
 
-__actionID(s)__ — the id(s) of the actions to run in the Skript files
+__actionID__ — string or string list — the id(s) of the actions to run in the Skript files
 
 
-****Special Action Parameters****
+## Special Action Parameters
 **Valid for every action**
 
-- ****probability******** — decimal between 0.0 and 1.0 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time.
-- **tickDelay —**number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running
-- **runInterval****** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
-- **cooldown** — number (default 0) - the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
+**probability** — decimal between 0.0 and 1.0 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time.
 
-- **elseActions** — formatted like "actions", run if the conditions (the "if..." conditions) aren't met
-- **notRunIntervalActions** — formatted like "actions", run if the run interval isn't met
-- **notProbabilityActions** — formatted like "actions", run if the probability isn't met
+**tickDelay** — number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
+
+**runInterval** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
+
+**cooldown** - number (default 0) - the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
+
+**elseActions** — formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+
+**notRunIntervalActions** — formatted like "actions", run if the run interval isn't met
+
+**notProbabilityActions** — formatted like "actions", run if the probability isn't met
+
+### Notes
+- **runInterval** is evaluated AFTER **probability**. Also, the current interval resets on server restarts (for now)
 
 # Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced.
@@ -622,7 +645,5 @@ Additionally, you can round numbers using the `round <decimal points>` operator:
 If the player's x location were 712.572, then `{player.location.x round 0}` would be 713, `{player.location.x round 1}` would be 712.6, and `{player.location.x round 2}` would be 712.57
 
 ### Notes
-** skullOwner only works if the item is a player head
-**** runInterval is evaluated AFTER probability. Also, the current interval resets on server restarts (for now)
+- **skullOwner** only works if the item is a player head
 
-</center>
