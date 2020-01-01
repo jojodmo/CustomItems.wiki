@@ -288,7 +288,7 @@ Default is "**AND**"
 Default is **false**
 
 # Actions and Parameters
-**__underlined__ parameters are __required__**
+__bolded__ parameters are __required__
 
 
 ### sendMessage
@@ -349,48 +349,219 @@ yRadius: 1
 zRadius: 5
 ```
 
-- **setDrops***Set the items to drop. *__item(s)__ — string(s)
-- **givePlayerItem** *Give the player the specified item. *__type__ — string, amount — integer (default 1)
-- **playerRemoveItem** *Remove the specified item from the player's inventory. *__type__ — string, amount — integer (default all items)
-- **giveTargetItem** *Give the target the specified item. *__type__ — string, amount — integer (default 1)
-- **targetRemoveItem** *Remove the specified item from the target's inventory. *__type__ — string, amount — integer (default all items)
-- **cancel** *Cancel what just happened. *(no parameters)
-- **uncancel** *Uncancel what just happened. *(no parameter)
-- **addFood** *Adds food to the player*. __amount__ — integer
+### setDrops
+Set the items to drop. 
+
+__item(s)__ — string(s)
+
+### givePlayerItem
+Give the player the specified item. 
+
+__type__ — string<br>
+amount — integer (default 1)
+
+### playerRemoveItem
+Remove the specified item from the player's inventory. 
+
+__type__ — string<br>
+amount — integer (default all items)
+
+### giveTargetItem
+Give the target the specified item. 
+
+__type__ — string<br>
+amount — integer (default 1)
+
+### targetRemoveItem
+Remove the specified item from the target's inventory. 
+
+__type__ — string<br>
+amount — integer (default all items)
+
+### cancel
+Cancel what just happened. 
+
+(no parameters)
+
+### uncancel
+Uncancel what just happened. 
+
+(no parameter)
+
+### addFood
+Adds food to the player
+
+__amount__ — integer
 
 
-- **setFood** *Sets the food of the player.* __amount__ — integer
-- **addSaturation** *Adds saturation to the player*. __amount__ — integer
-- **setSaturation** *Sets the saturation of the player*. __amount__ — integer
-- **addHealth** *Adds health to the player in half-hearts. *__amount__ — integer
-- **setHealth** *Sets the health of the player in half-hearts.* __amount__ — integer
-- **damagePlayer** *Damages the player in half-hearts. *__amount__ — integer
-- **addFireTicks** *Adds to the number of ticks the player is on fire.* __ticks__ — integer
-- **setFireTicks** *Sets the number of ticks the player is on fire.* __ticks__ — integer
-- **extinguishPlayer** *Extinguishes the player* (no parameters)
-- **teleportPlayer** *Teleport the player. *__world__ — string, __locationX__ — decimal, __locationY__ — decimal, __locationZ__ — decimal, function — string ("set" or "add" to the player's location. Default is "set"), bringToSurface — boolean (default false)
-- **playerAddEffect(s)** *Add potion effects to the player. *__effect(s)__ — potion(s) see referencing potions above
-- **playerRemoveEffect(s)** *Remove the potion effects from the player. *__effect(s)__ — string(s)
-- **playerClearEffects** *Remove all potion effects from the player.* (no parameters)
-- **playerPlaySound** *Play a sound effect to the player.* __sound(s)__ - string(s)
 
-- **targetAddHealth** *Adds health to the target in half-hearts. *__amount__ — integer
-- **targetSetHealth** *Sets the health of the target in half-hearts. *__amount__ — integer
-- **damageTarget** *Damages the target in half-hearts.* __amount__ — integer
-- **killTarget** *Kills the target.* (no parameters)
-- **despawnTarget** *Despawns the target.* (no parameters)
-- **targetAddFireTicks** *Adds to the number of ticks the target is on fire.* __ticks__ — integer
-- **targetSetFireTicks** *Sets the number of ticks the target is on fire.* __ticks__ — integer
-- **extinguishTarget** *Extinguishes the target* (no parameters)
-- **teleportTarget** *Teleport the target.* __world__ — string, __locationX__ — decimal, __locationY__ — decimal, __locationZ__ — decimal, function — string ("set" or "add" to the target's location. Default is "set"), bringToSurface — boolean (default false)
-- **targetAddEffect(s)** *Add potion effects to the target.* __effect(s)__ — potion(s) see referencing potions above
-- **targetRemoveEffect(s)** *Remove the potion effects from the target.* __effect(s)__ — string(s)
-- **targetClearEffects** *Remove all potion effects from the target*. (no parameters)
-- **println** *Print something to the console, useful for debugging.* __message(s)__ - string(s)
-- **none***runs no action.* (no parameter)
-- **runActions***Special action that runs more actions. *__actions__ — action list
-- **runDrupi** Special action that calls a Drupi event with the specified ID.*__actionID(s)__ — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
-- **runSkript(s)***Special action that runs Skript code with the specified ID*. __actionID(s)__ — the id(s) of the actions to run in the Skript files
+### setFood
+Sets the food of the player
+
+__amount__ — integer
+
+### addSaturation
+Adds saturation to the player
+
+__amount__ — integer
+
+### setSaturation
+Sets the saturation of the player
+
+__amount__ — integer
+
+### addHealth
+Adds health to the player in half-hearts. 
+
+__amount__ — integer
+
+### setHealth
+Sets the health of the player in half-hearts
+
+__amount__ — integer
+
+### damagePlayer
+Damages the player in half-hearts. 
+
+__amount__ — integer
+
+### addFireTicks
+Adds to the number of ticks the player is on fire
+
+__ticks__ — integer
+
+### setFireTicks
+Sets the number of ticks the player is on fire
+
+__ticks__ — integer
+
+### extinguishPlayer
+Extinguishes the player
+
+(no parameters)
+
+### teleportPlayer
+Teleport the player. 
+
+__world__ — string<br>
+__locationX__ — decimal<br>
+__locationY__ — decimal<br>
+__locationZ__ — decimal<br>
+function — string ("set" or "add" to the player's location. Default is "set")<br>
+bringToSurface — boolean (default false)
+
+### playerAddEffect(s)
+Add potion effects to the player. 
+
+__effect(s)__ — potion(s) see referencing potions above
+
+### playerRemoveEffect(s)
+Remove the potion effects from the player. 
+
+__effect(s)__ — string(s)
+
+### playerClearEffects
+Remove all potion effects from the player
+
+(no parameters)
+
+### playerPlaySound
+Play a sound effect to the player
+
+__sound(s)__ - string(s)
+
+
+### targetAddHealth
+Adds health to the target in half-hearts. 
+
+__amount__ — integer
+
+### targetSetHealth
+Sets the health of the target in half-hearts. 
+
+__amount__ — integer
+
+### damageTarget
+Damages the target in half-hearts
+
+__amount__ — integer
+
+### killTarget
+Kills the target
+
+(no parameters)
+
+### despawnTarget
+Despawns the target
+
+(no parameters)
+
+### targetAddFireTicks
+Adds to the number of ticks the target is on fire
+
+__ticks__ — integer
+
+### targetSetFireTicks
+Sets the number of ticks the target is on fire
+
+__ticks__ — integer
+
+### extinguishTarget
+Extinguishes the target
+
+(no parameters)
+
+### teleportTarget
+Teleport the target
+
+__world__ — string<br>
+__locationX__ — decimal<br>
+__locationY__ — decimal<br>
+__locationZ__ — decimal<br>
+function — string ("set" or "add" to the target's location. Default is "set")<br>
+bringToSurface — boolean (default false)
+
+### targetAddEffect(s)
+Add potion effects to the target
+
+__effect(s)__ — potion(s) see referencing potions above
+
+### targetRemoveEffect(s)
+Remove the potion effects from the target
+
+__effect(s)__ — string(s)
+
+### targetClearEffects
+Remove all potion effects from the target
+
+(no parameters)
+
+### println
+Print something to the console<br>
+useful for debugging
+
+__message(s)__ - string(s)
+
+### none
+runs no action
+
+(no parameter)
+
+### runActions
+Special action that runs more actions. 
+
+__actions__ — action list
+
+### runDrupi
+Special action that calls a Drupi event with the specified ID.
+
+__actionID(s)__ — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
+
+### runSkript(s)
+Special action that runs Skript code with the specified ID
+
+__actionID(s)__ — the id(s) of the actions to run in the Skript files
+
 
 ****Special Action Parameters****
 **Valid for every action**
