@@ -18,7 +18,7 @@ handlers:
         # the rest of action 2 ...
 ```
 
-### rightClicks
+### rightClick
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
 
 ### rightClickAir
@@ -27,7 +27,7 @@ When a player right-clicks air with this item
 ### rightClickBlock
 When a player right-clicks a block with this item
 
-### leftClicks
+### leftClick
 When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
 
 ### leftClickAir
