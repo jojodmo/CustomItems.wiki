@@ -481,6 +481,19 @@ Add potion effect(s) to the player.
 
 __effect__ — potion(s) see [Referencing Potions](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#referencing-potions)
 
+Example:
+```yaml
+action: playerAddEffects
+effects:
+  -
+    type: "NIGHT_VISION"
+    time: 20 # 20 seconds
+    strength: 1
+    particles: false
+  -
+    type: # another potion effect, if you want...
+```
+
 ### playerRemoveEffect(s)
 Remove the potion effects from the player. 
 
