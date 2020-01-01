@@ -14,20 +14,20 @@ myList:
   - "item 2"
 ```
 
-**Reference Lists**<br>
+### Reference Lists
 [Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
 [Minecraft Entity Type List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)<br>
 [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)<br>
 [Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)<br>
 [Minecraft Biome List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
 
-**Referencing Items**
+### Referencing Items
 For custom items, use the custom item's unique id (yml file name). For Minecraft items, use the Minecraft item name (preferably prefixed with "minecraft:")
 
-**Referencing Colors**
+### Referencing Colors
 On any "color" attribute, you can provide a six-character hexadecimal color code like "00AAFF" or "E41517". Google "hex color code picker".
 
-**Referencing Enchantments**
+### Referencing Enchantments
 To reference enchantments, set create a key in the YAML file with the enchantment's name, and set it to the level of the enchantment. This also works with custom enchantments from other plugins:
 
 ```yml
@@ -38,7 +38,7 @@ enchantments:
   "minecraft:THORNS": 2
 ```
 
-**Referencing Potions**
+### Referencing Potions
 To reference just the effect (for string parameters), use the potion's Minecraft name (you can find a list of names in the reference list above)
 
 To reference potions (for potion parameters), use the following keys:
