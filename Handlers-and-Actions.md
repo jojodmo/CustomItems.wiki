@@ -291,16 +291,51 @@ Default is **false**
 **__underlined__ parameters are __required__**
 
 
-- **sendMessage(s)** *Send message(s) to the player*. __message(s)__ — string(s), prefix — boolean (default true)
-- **playerRunCommand(s)** *Force the player to run command(s)*. __command(s)__ — string(s)
-- **consoleRunCommand(s)***Force the console to run command(s).* __command(s)__ — string(s)
-- **destroyItemUsed***Destroy the item in the player's hand.* amount — integer (default 1, use -1 to remove all items of the same type)
-- **damageItemUsed** *Damage the item in the player's hand.* amount — integer (default 1)
-- **repairItemUsed** Repair the item in the player's hand. amount - integer (default 1)
+### sendMessage
+**Alias: sendMessages**<br>
+Send message(s) to the player
 
-- **placeBlock***Place a block on the clicked block. *__type__ — string
+__message__ — string or string list<br>
+prefix — boolean (default true)
 
-- **setBlockType***Set the clicked block to type. *__type__ — string
+### playerRunCommand
+**Alias: playerRunCommands**<br>
+Force the player to run command(s)
+
+__command__ — string or string list
+
+### consoleRunCommand
+**Alias: consoleRunCommands**<br>
+Force the console to run command(s)
+
+__command__ — string or string list
+
+### destroyItemUsed
+Destroy the item in the player's hand
+
+amount — integer (default 1, use -1 to remove all items of the same type)
+
+### damageItemUsed
+Damage the item in the player's hand
+
+amount — integer (default 1)
+
+### repairItemUsed
+Repair the item in the player's hand
+
+amount - integer (default 1)
+
+### placeBlock
+Place a block on the clicked block
+
+__type__ — string
+
+
+### setBlockType
+Set the clicked block to type
+
+__type__ — string
+
 
 You can also specify a radius in `setBlockType`, to set all blocks in that radius to __type__. Just set `xRadius`, `yRadius`, and/or `zRadius`:
 
