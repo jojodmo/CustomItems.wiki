@@ -697,10 +697,15 @@ Here's a few more examples:
 
 ```yml
 action: sendMessages
+messages:
    - "10 + 10 = {10 + 10}" # will print "10 + 10 = 20"
    - "10 * 10 * 10" = {10 * {10 * 10}}" # will print "10 * 10 * 10 = 1000"
    - "{{10 / 9} round 1}" # will print "1.1" (1.11111, rounded to 1 decimal place)
    - "if we multiply your coordinates, we get {player.location.x * {player.location.y * player.location.z}}" # will print the product of the player's x, y, and z coordinates
    - "{{10 + 10} + {10 + 10}}" # will print "40"
    - "{{{location.x + {location.y + location.z}} / 10} round 2}" # will print whatever (x + y + z) / 10 is, with 2 decimal points
+
+   - "20 * 20 = {{10 + 10} * {10 + 10}}" # will print "20 * 20 = 4000"
+   - "20 * 20 =  {10 + 10} * {10 + 10} " # will print "20 * 20 = 20 * 20"
+   - "20 * 20 =   10 + 10  * {10 + 10} " # will print "20 * 20 = 10 + 10 + 20"
 ```
