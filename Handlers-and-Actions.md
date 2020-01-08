@@ -669,6 +669,25 @@ Additionally, you can round numbers using the `round <decimal points>` operator:
 
 If the player's x location were 712.572, then `{player.location.x round 0}` would be 713, `{player.location.x round 1}` would be 712.6, and `{player.location.x round 2}` would be 712.57
 
-### Notes
-- **skullOwner** only works if the item is a player head
+## Nested Placeholders
 
+You can nest placeholders and do operations using multiple placeholders, too! However, you can only ever do an operation using two things at a time. For example, if you wanted to compute `x + y + z`, you would need to do either `{x + {y + z}}` or `{x + {y + z}}`. If you instead try to do `{x + y + z}`, **the placeholder won't work**
+
+Let's a * b = x, c * d = y, and x + y = z
+
+So, if we wanted to compute (a * b) + (c * d), we would need to use `my number is {{a * b} + {c * d}}`, because on the first pass, the placeholder will be computed to `my number is {x + y}`, and then, this will be evaluated to just `my number is z`. However, If we didn't have the outside curly braces, and instead tried to do `huh? {a * b} + {c * d}`, then this would just evaluate to `huh? x + y`, and this would be the final string that we get!
+
+So what if we wanted to compute (a * b) + (c * d) + e, rounded to 2 decimal points? We could use 
+`{{a * b} + {c * d}}` to get the (a * b) + (c * d) part. Now, we want to also add `e` to this, so we can add another set of curly braces around it and add e: `{e + {{a * b} + {c * d}}}`, and now we want to round this to 2 decimal points, so we could add another set of curly braces: `{{e + {{a * b} + {c * d}}} round 2}`
+
+Here's a few more examples:
+
+```yml
+action: sendMessages
+   - "10 + 10 = {10 + 10}" # will print "10 + 10 = 20"
+   - "10 * 10 * 10" = {10 * {10 * 10}}" # will print "10 * 10 * 10 = 1000"
+   - "{{10 / 9} round 1}" # will print "1.1" (1.11111, rounded to 1 decimal place)
+   - "if we multiply your coordinates, we get {player.location.x * {player.location.y * player.location.z}}" # will print the product of the player's x, y, and z coordinates
+   - "{{10 + 10} + {10 + 10}}" # will print "40"
+   - "{{{location.x + {location.y + location.z}} / 10} round 2}" # will print whatever (x + y + z) / 10 is, with 2 decimal points
+```
