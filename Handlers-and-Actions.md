@@ -671,14 +671,27 @@ If the player's x location were 712.572, then `{player.location.x round 0}` woul
 
 ## Nested Placeholders
 
-You can nest placeholders and do operations using multiple placeholders, too! However, you can only ever do an operation using two things at a time. For example, if you wanted to compute `x + y + z`, you would need to do either `{x + {y + z}}` or `{x + {y + z}}`. If you instead try to do `{x + y + z}`, **the placeholder won't work**
+You can nest placeholders and do operations using multiple placeholders, too! However, you can only ever do an operation using two things at a time. **curly braces are like parentheses in math** — the things 'deeper' in curly braces get evaluated first:<br>
+{10 + {2 * 2}} = {10 + 4} = __14__, but {{10 + 2} * 2} = {12 * 2} = __24__
 
-Let's a * b = x, c * d = y, and x + y = z
+For example, if you wanted to compute `x + y + z`, you would need to do either `{x + {y + z}}` or `{x + {y + z}}`. If you instead try to do `{x + y + z}`, **the placeholder won't work**
 
-So, if we wanted to compute (a * b) + (c * d), we would need to use `my number is {{a * b} + {c * d}}`, because on the first pass, the placeholder will be computed to `my number is {x + y}`, and then, this will be evaluated to just `my number is z`. However, If we didn't have the outside curly braces, and instead tried to do `huh? {a * b} + {c * d}`, then this would just evaluate to `huh? x + y`, and this would be the final string that we get!
+Let's say that:<br>
+a * b = __x__<br>
+c * d = __y__<br>
+__x + y = _z___
 
-So what if we wanted to compute (a * b) + (c * d) + e, rounded to 2 decimal points? We could use 
-`{{a * b} + {c * d}}` to get the (a * b) + (c * d) part. Now, we want to also add `e` to this, so we can add another set of curly braces around it and add e: `{e + {{a * b} + {c * d}}}`, and now we want to round this to 2 decimal points, so we could add another set of curly braces: `{{e + {{a * b} + {c * d}}} round 2}`
+So, if we wanted to compute (a * b) + (c * d), we would need to use `{{a * b} + {c * d}}`, because on the first pass, the placeholder will be computed to `{x + y}`, and then, this will be evaluated to just `z`
+
+However, If we didn't have the outside curly braces, and instead tried to do `{a * b} + {c * d}`, then this would just evaluate to `x + y`, and this would be the final message that we get!
+
+Now, what if we want to compute (a * b) + (c * d) + e, rounded to 2 decimal points?
+
+1. We could use `{{a * b} + {c * d}}` from above to get the (a * b) + (c * d) part.
+2. Now, we want to also add `e` to this, so we can add another set of curly braces around it and add e: `{e + {{a * b} + {c * d}}}`. This gives us (a * b) + (c * d) + e
+3. Lastly, we want to round this to 2 decimal points, so we could add another set of curly braces: `{{e + {{a * b} + {c * d}}} round 2}`. This gives us (a * b) + (c * d) + e, rounded to 2 decimal points!
+
+Make sure you have all of the curly braces in the right places! If you had misplaced some curly braces and used `{{{e + a} * {b + c}} * {d round 2}}` instead, this would give you (e + a) * (b + c) * (d rounded to 2 decimal points), which is not what we wanted!
 
 Here's a few more examples:
 
