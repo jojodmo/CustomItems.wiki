@@ -362,9 +362,10 @@ Repair the item in the player's hand
 amount - integer (default 1)
 
 ### placeBlock
-Place a block on the clicked block
+Place a block on the clicked block. Set "force": true to make it so that the block will be placed regardless of whether or not the player has permission to build
 
 __type__ — string
+force — true/false (default: false)
 
 
 ### setBlockType
