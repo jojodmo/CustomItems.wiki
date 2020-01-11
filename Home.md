@@ -2,7 +2,7 @@ Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 Download Custom Items on MC-Market: https://www.mc-market.org/resources/10728/
 
 ## Overview
-_CustomItems is a highly customizable, easy to use plugin that allows you to add custom items and blocks with new textures to your Minecraft server, and add custom recipes and triggers for both your custom items and Minecraft items. CustomItems even hooks into Skript, so you can write your own Skripts to run when players do something with your item!_
+CustomItems is a highly customizable, easy to use plugin that allows you to add custom items and blocks with new textures to your Minecraft server, and add custom recipes and triggers for both your custom items and Minecraft items. CustomItems even hooks into Skript, so you can write your own Skripts to run when players do something with your item!
 
 ## Discord
 
@@ -15,6 +15,7 @@ These examples files are for Minecraft 1.14 and above **ONLY**  https://s3.amazo
 
 **Creating a Custom Item** [Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)<br>
 **Custom Item Reference** [Custom Item Reference](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference)<br>
+**Adding Variables to Items** [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables)<br>
 **Creating a Custom Block** [Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)<br>
 **Custom Block Reference** [Custom Block Reference](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)<br>
 **Adding Custom Textures to Items** [Adding Custom Textures to Items](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)<br>
