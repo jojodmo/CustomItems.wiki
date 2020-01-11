@@ -1,6 +1,6 @@
 # Getting started
 
-For more info about variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page
+For more info about the actions, conditions, and placeholders related to variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
 This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters). It also has a section on [{placeholders} in messages and commands](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
 
