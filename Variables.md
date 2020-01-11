@@ -1,1 +1,168 @@
-# Coming Soon...
+Variables allow you to store information, like a number or text, on items. Variables are unique to each item, so a player could have several of the same CustomItems, each with different variables with different values!
+
+If a player drops an item with certain variables on it, and another player picks up the item, that item will still have the same variables on it!
+
+As of right now, most of what you do with variables is done within triggers and actions:
+
+```yaml
+handlers:
+  rightClick:
+    actions:
+      -
+        action: addToVariable
+        variable: "myCustomVariable"
+        amount: 10
+      -
+        action: setVariable
+        variable: "myCustomVariableDoubled"
+        value: "{{variable.myCustomVariable} * 2}"
+      
+```
+
+# Formatting variables
+
+Variables should only contain letters, numbers, dashes and underscores. For example, "myVariable_number-1" is a valid variable name, but "my first variable.name" is not valid! Invalid variable names will simply be ignored
+
+# Modifying variable on an item
+
+To set a variable to something on an item, you can use the **setVariable** action:
+
+```yaml
+# set myVariableName to whatever `value` is
+action: setVariable
+variable: "myVariableName"
+
+# You can use placeholders like {player.location.x} or {variable.anotherVariable} here
+value: [some value — either a number or "text"]
+```
+
+You can also use the actions **addToVariable** and **subtractFromVariable** to add or subtract a certain amount from a number variable. This will only work if the variable is a number:
+
+```yaml
+# add 10 to the variable myNumberVariable
+action: addToVariable
+variable: "myNumberVariable"
+amount: 10
+```
+
+Lastly, you can use the action **deleteVariable** to delete a variable
+
+```yaml
+action: deleteVariable
+variable: "aVariableIDontWant"
+```
+
+# Placeholders
+
+You can use {placeholders} for variables, too! Just use `{variable.myVariableName}`
+
+# Checking the value of a variable
+
+You can check the value of a variable using the **ifVariables** condition. You can use {placeholders} and operations like `<=` and `>` here, too!
+
+```yaml
+ifVariables:
+  # if myFirstVariable is 10, and...
+  "myFirstVariable": "= 10"
+
+  # if mySecondVariable is less than 15, and...
+  "mySecondVariable": "< 15"
+
+  # if myThirdVariable is greater than the player's current health, and...
+  "myThirdVariable": "> {player.health}"
+
+  # if myFourthVariable is less than or equal to myFirstVariable, and...
+  "myFourthVariable": "<= {variable.myFirstVariable}"
+
+  # if myLastVariable is greater than myThirdVariable + myFourthVariable
+  "myLastVariable": "> {{variable.myThirdVariable} + {variable.myFourthVariable}}"
+
+action: sendMessage
+message: "This message will only be sent if all of my variable conditions were met!"
+elseActions:
+  -
+    action: sendMessage
+    message: "One or more of my variable conditions wasn't met!"
+```
+
+# Example
+
+Here's an example of a variable that allows a player to "store" a diamond blocks by right-clicking them, and then allows the player to "place" the diamond block by hitting a dirt block.
+
+In this example, every time a player hits a diamond block, it gets removed and the stick's variable "diamondBlocks" goes up by one. Then, when they hit a dirt block, if "diamondBlocks" is greater than zero, the dirt block turns into a diamondBlock. Otherwise, they get a message
+
+```yaml
+# in items/diamondBlockStoringStick.yml
+
+name: "diamondBlockStoringStick"
+item:
+  material: "minecraft:STICK"
+  displayName: "&bDiamond Block Storing Stick"
+  lore:
+    - "Right-click a diamond block to store it"
+    - "Hit a dirt block to place it"
+
+handlers:
+  # When the player right-clicks a block with this item, run these actions
+  rightClickBlock:
+    actions:
+      -
+        # if the block is a diamond block...
+        ifBlockType: "minecraft:DIAMOND_BLOCK"
+        action: runActions
+
+        # run these actions
+        actions:
+          -
+            # add one to the variable "diamondBlocks"
+            action: addToVariable
+            variable: "diamondBlocks"
+            amount: 1
+          -
+            # set the clicked block to air
+            action: setBlockType
+            type: "minecraft:AIR"
+          -
+            # send the player a message telling them how many diamond blocks they have stored
+            action: sendMessage
+            message: "&bYou stored a diamond block! You now have&l {variable.diamondBlocks} &bdiamond blocks stored! Hit a dirt block to place it."
+
+  # when the player left-clicks (hits) a block with this item, run these actions
+  leftClickBlock:
+    actions:
+      -
+        # if the block hit was dirt...
+        ifBlockType: "minecraft:DIRT"
+        actions: runActions
+
+        # run these actions
+        actions:
+          -
+            # if the value of the "diamondBlocks" is greater than zero...
+            ifVariable:
+              "diamondBlocks": "> 0"
+            action: runActions
+
+            # run these actions. Otherwise, run "elseActions below"
+            actions:
+              -
+                # subtract one from the variable "diamondBlocks"
+                action: subtractFromVariable
+                variable: "diamondBlocks"
+                amount: 1
+              -
+                # set the hit block to a diamond block
+                action: setBlockType
+                type: "minecraft:DIAMOND_BLOCK"
+              -
+                # send the player a message telling them how many diamond blocks they now have stored
+                action: sendMessage
+                message: "&bYou placed a diamond block! You now have&l {variable.diamondBlocks} &bdiamond blocks stored!"
+
+            # Otherwise (else), if the variable diamondBlocks is NOT greater than zero, run these actions
+            elseActions:
+              -
+                # send the player a message!
+                action: sendMessage
+                message: "You don't have any diamond blocks stored! right-click a diamond block with this stick to store it!"
+                
