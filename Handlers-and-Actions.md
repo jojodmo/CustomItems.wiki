@@ -1,4 +1,4 @@
-# Variables
+### Variables
 
 For more info about the actions, conditions, and placeholders related to **variables**, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
