@@ -681,7 +681,7 @@ In messages and commands, the following things are placeholders that are automat
 
 **{target.experience}** replaced with the total number of experience points the target has (doesn't reset on level up)
 
-**{variable.VARIABLE_NAME}** is replaced with the value of whatever the **VARIABLE_NAME** variable is set to
+[**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
