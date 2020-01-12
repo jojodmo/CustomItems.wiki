@@ -125,7 +125,7 @@ handlers:
           -
             # send the player a message telling them how many diamond blocks they have stored
             action: sendMessage
-            message: "&bYou stored a diamond block! You now have&l {variable.diamondBlocks} &bdiamond blocks stored! Hit a dirt block to place it."
+            message: "&aYou stored a diamond block!&b You now have&l {variable.diamondBlocks} &bdiamond blocks stored! Hit a dirt block to place it."
 
   # when the player left-clicks (hits) a block with this item, run these actions
   leftClickBlock:
@@ -133,7 +133,7 @@ handlers:
       -
         # if the block hit was dirt...
         ifBlockType: "minecraft:DIRT"
-        actions: runActions
+        action: runActions
 
         # run these actions
         actions:
@@ -157,12 +157,12 @@ handlers:
               -
                 # send the player a message telling them how many diamond blocks they now have stored
                 action: sendMessage
-                message: "&bYou placed a diamond block! You now have&l {variable.diamondBlocks} &bdiamond blocks stored!"
+                message: "&cYou placed a diamond block! &bYou now have&l {variable.diamondBlocks} &bdiamond blocks stored!"
 
             # Otherwise (else), if the variable diamondBlocks is NOT greater than zero, run these actions
             elseActions:
               -
                 # send the player a message!
                 action: sendMessage
-                message: "You don't have any diamond blocks stored! right-click a diamond block with this stick to store it!"
+                message: "&eYou don't have any diamond blocks stored! &bright-click a diamond block with this stick to store it!"
                 
