@@ -25,8 +25,8 @@ The handler is what should happen for your actions to run. For example, we could
 handlers:
   rightClickAir: # when a player right-clicks air with this item
     actions: # run these actions 
-      -
-        action: # ...
+      - # make sure everything is indented correctly!
+        action: # ... (there's a list of possible actions below)
         # the rest of action 1 ...
       -
         action: # ...
@@ -318,7 +318,7 @@ For example, let's make it so that when a player right-clicks air with this item
 handlers:
   rightClickAir: # when a player right-clicks air with this item
     actions: # run these actions 
-      -
+      - # make sure you have all of the indenting correct!
         action: teleportPlayer
 
         world: "world" # this is REQUIRED because it's bolded in the action reference
