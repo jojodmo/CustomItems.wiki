@@ -24,6 +24,8 @@ myList:
 ### Referencing Items
 For custom items, use the custom item's unique id (yml file name). For Minecraft items, use the Minecraft item name (preferably prefixed with "minecraft:")
 
+[Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+
 ### Referencing Colors
 On any "color" attribute, you can provide a six-character hexadecimal color code like "00AAFF" or "E41517". Google "hex color code picker".
 
@@ -37,6 +39,8 @@ enchantments:
   # Thorns 2
   "minecraft:THORNS": 2
 ```
+
+See [Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) for the names of the Minecraft enchantments
 
 ### Referencing Potions
 To reference just the effect (for string parameters), use the potion's Minecraft name (you can find a list of names in the reference list above)
@@ -52,6 +56,7 @@ ambient: (true/false | default: true)
 showIcon: (true/false | default: true)
 ```
 
+See [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) for the names of the Minecraft potion effects
 
 # Top level entries
 
