@@ -2,7 +2,9 @@
 
 Let's get started making your first CustomItem!
 
-To make a new CustomItem, create a new **.yml** file in the items directory of the plugin folder (in plugins/CustomItems/items). This is where we'll be creating the item! The file's name will be the item's CustomItem ID. For example, **purpleSword.yml** is the CustomItem with the ID "purpleSword". Remember, these CustomItem IDs have to be unique and can't be the same as Minecraft material ID. 
+To make a new CustomItem, create a new **.yml** file in the items directory of the plugin folder (in plugins/CustomItems/items). This is where we'll be creating the item!
+
+The file's name will be the item's CustomItem ID. For example, **purpleSword.yml** is the CustomItem with the ID "purpleSword". Remember, these CustomItem IDs have to be unique and can't be the same as Minecraft material ID. 
 
 The CustomItem ID is what you use to give the CustomItem to players using the /cui give <player> <CustomItem ID> <amount> command, and is also how you reference the CustomItem as an ingredient or something else for other CustomItems (more on that later).
 
