@@ -647,7 +647,7 @@ __actionID__ — string or string list — the id(s) of the actions to run in th
 ## Special Action Parameters
 **Valid for every action**
 
-**probability** — decimal between 0.0 and 1.0 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time.
+**probability** — decimal between 0 and 1 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time. Set it to 0.025 to have your action run 2.5% of the time, and not the other 97.5% of the time
 
 **delay** — number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
 
