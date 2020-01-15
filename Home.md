@@ -1,7 +1,7 @@
 Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 Download Custom Items on MC-Market: https://www.mc-market.org/resources/10728/
 
-Unofficial **tutorial videos** by @Brickgard: https://www.youtube.com/playlist?list=PLlfRkPeBRr31l0tjwgNbrjVq5b0CR5OtI
+Some really amazing **tutorial videos** by @Brickgard: https://www.youtube.com/playlist?list=PLlfRkPeBRr31l0tjwgNbrjVq5b0CR5OtI
 
 ## Overview
 CustomItems is a highly customizable, easy to use plugin that allows you to add custom items and blocks with new textures to your Minecraft server, and add custom recipes and triggers for both your custom items and Minecraft items. CustomItems even hooks into Skript, so you can write your own Skripts to run when players do something with your item!
