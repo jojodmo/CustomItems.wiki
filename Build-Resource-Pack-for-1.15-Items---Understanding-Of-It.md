@@ -17,4 +17,4 @@ Create a folder with the name of your pack For this we will use Test_Pack
 
 **description**: Text that will be shown below the pack name in the resource pack menu. The text will be shown on two lines.
 
-# This is a WIP Last edited 16/01/2020 9:54PM GMT
+# This is a WIP Last edited 16/01/2020 9:54PM GMT Jack will carry this on
