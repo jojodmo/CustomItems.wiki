@@ -10,39 +10,25 @@
 
 Custom Textures enable you to define a custom texture from a resource pack to be used for an item. To add a custom texture:
 
-1. Set the textureID of the item in its item.yml to a number from **1** to **1560**. This will be its texture ID. 
-2. Make sure there's a folder under assets/minecraft/models/item. If there is not, create that folder.
-3. Download the correct ZIP file for your server's Minecraft version. **If you're using Minecraft 1.14 or above**, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles.zip).
+First, download the correct example resource pack for your version. If you don't download the correct version **it will not work**:
 
-If you're using Minecraft 1.12 or below, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.12_OR_BELOW_ONLY.zip).
+[1.14 and above](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip) <br>
+[1.12 and below](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack_1.12.zip)
 
-If you're using Minecraft 1.13, download [this file](https://s3.amazonaws.com/projects.store/spigot/CustomItemsModelFiles_MC1.13_OR_BELOW_ONLY.zip)
+In this folder you'll find item yml files which you can use on your server as example files (put the files like emeraldHoe.yml into plugins/CustomItems/items on your server).
+
+You'll also find a folder called "CUIResourcePack". This is the resource pack! To add new textures, go to CUIResourcePack/assets/minecraft/textures/item/custom. Here you'll find .png files corresponding to different textureIDs. For example, if your item.yml has
+
+```yaml
+item:
+  textureID: 27
+```
+
+then you should create a new file in CUIResourcePack/assets/minecraft/textures/item/custom called `texture27.png`, and put the texture of your CustomItem here.
+
+After you modify it as you like, just make sure to make CUIResourcePack your server's resource pack. For more info about resource packs, see [Creating a resource pack on the Minecraft wiki](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack).
 
 **Keep in mind that if you'd like to change the material of an item (change it from a diamond hoe to a sword or something), or use fallback textures (make players without your resource pack see your custom item as a golden ingot, for example), _you'll need to create your own resource pack_ — these are only starter packs. See  [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below**
-
-You should ultimately end up with something akin to this: ![](https://proxy.spigotmc.org/108ebbea5fc5bb7bb3a0d65bc928513db89047b3?url=https%3A%2F%2Fi.imgur.com%2F4Tg3XKJ.png)
-
-4. Go to the `assets/minecraft/textures/item` folder of the resource pack. If this folder doesn't already exist, create it (**it's very important that its exactly `assets/minecraft/textures/item`**)
-
-5. In the `assets/minecraft/textures/item` folder, create a new folder called "custom". This is where you'll be adding all of your custom items.
-
-Now, every time you want to give an item a custom texture, set the texture ID in its .yml file to a unique ID, and then in the `assets/minecraft/textures/item/custom` folder, create a new png file called "texture<id>.png", corresponding to the ID.
-
-For example, if you created a custom item and set its texture ID to 42, its custom texture would be at `assets/minecraft/textures/item/custom/texture42.png`.
-
-After doing this, your file structure should look similar to this:
-![](https://proxy.spigotmc.org/778e23c7f250d94bacfef0d834fd10d6a86630c5?url=https%3A%2F%2Fi.imgur.com%2F4q2A7wk.png)
-
-This texture would show up for a custom item with an item file like this:
-
-```YAML
-name: "My Custom Textured Item"
-
-item:
- # This corresponds to texture42.png in the resource pack
-  textureID: 42
-  displayName: "My Custom Item"
-```
 
 # Fallback Textures
 
