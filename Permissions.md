@@ -1,5 +1,7 @@
 # Permissions
 
+A list of all commands can be found [on the Command page, here](https://github.com/jojodmo/CustomItems/wiki/Commands)
+
 ## Commands
 
 ### customitems.inspect.[item]<br>
