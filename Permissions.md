@@ -73,5 +73,9 @@ Allows usage of /customitems create and /customitems edit
 ### customitems.setblock
 Allows the usage of /customitems setblock
 
+
+### customitems.drop
+Allows the usage of /customitems drop
+
 ### customitems.reload
 Allows the usage of /customitems reload
