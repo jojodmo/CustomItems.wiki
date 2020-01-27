@@ -1,4 +1,7 @@
 # Commands
+
+A list of all permissions for commands can be found [on the Permissions page, here](https://github.com/jojodmo/CustomItems/wiki/Permissions)
+
 ### All commands are prefixed by the main command "/customitems"
 Arguments in [] are mandatory
 Arguments in <> are optional
