@@ -66,11 +66,17 @@ noPermissionMessage: (optional)
 
 ## Admin commands
 
+### customitems.get<br>
+Allows the usage of /customitems get but NOT /customitems give
+
 ### customitems.give<br>
 Allows the usage of /customitems <give/get>
 
 ### customitems.create<br>
 Allows usage of /customitems create and /customitems edit
+
+### customitems.scan<br>
+Allows usage of /customitems scan
 
 ### customitems.setblock
 Allows the usage of /customitems setblock
