@@ -11,6 +11,7 @@ Arguments in <> are optional
 |list | Opens a GUI containing all custom items | 
 |inspect | Opens a GUI containing information about item in the player's hand | 
 |info|Opens a GUI containing information about the specified item|[item] the id of the custom item to lookup
+|scan|Prints internal information about the item in the player's hand — it's item ID and the variables on it| | Admin Command
 |give|Gives a player a number of a custom item | [Player] [Item] <Amount> | Default amount is 1
 |get|Gives yourself a number of a custom item | [Item] <Amount> | Default amount is 1
 |create|Opens a GUI to create a custom item|[ItemID]
