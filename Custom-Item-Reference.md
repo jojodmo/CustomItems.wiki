@@ -251,7 +251,7 @@ armor:
 
 # (attributes)
 
-The attributes key should go under the "item" key
+Attributes are a way that Minecraft adds buffs/debuffs to items. You can learn more about them on the [Minecraft Wiki](https://minecraft.gamepedia.com/Attribute) The attributes key should go under the "item" key.
 
 There are three ways to set attributes. If after you read one of them you would like to see an example, check out the [Custom Item Reference Example](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example) below
 
