@@ -400,7 +400,27 @@ zRadius: 5
 ### setDrops
 Set the items to drop. 
 
-__item__ — (alas: items) string or string list 
+__item__ — (alas: items) string or string list, or a map of the item and the amount
+
+For example, this will drop three diamonds, 4 CustomItems with the ID myCustomItem, and 1 apple:
+
+```yaml
+action: setDrops
+items:
+  "minecraft:DIAMOND": 3
+  "minecraft:APPLE": 1
+  "myCustomItem": 4
+```
+
+And this will drop 1 diamond, 1 apple, and 1 CustomItem with the ID myCustomItem
+```yaml
+action: setDrops
+# Notice how this is now a "list" because each item has a "-" before it, and there's no number after the item
+items:
+  - "minecraft:DIAMOND"
+  - "minecraft:APPLE"
+  - "myCustomItem"
+```
 
 ### givePlayerItem
 Give the player the specified item. 
