@@ -667,19 +667,60 @@ __actionID__ — string or string list — the id(s) of the actions to run in th
 ## Special Action Parameters
 **Valid for every action**
 
-**probability** — decimal between 0 and 1 (default 1.0) — the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time. Set it to 0.025 to have your action run 2.5% of the time, and not the other 97.5% of the time
+### probability
+<br>**decimal between 0 and 1 (default 1.0)**
+<br>the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time. Set it to 0.025 to have your action run 2.5% of the time, and not the other 97.5% of the time.
 
-**delay** — number (default 0) — the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
+**probability** and **relativeProbability** do very different things — read **relativeProbability** just below this for some more info!
 
-**runInterval** — number (default 1) — number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
+### relativeProbability
+<br>**number (default none)**
+<br>the RELATIVE probability that this action will run, and it looks at the other actions in the action list. If you have a list of actions, and you give each of them "relativeProbability: 1", then each one of them will have the same chance of running, and exactly one will run. If you set this to "10" for one action and "1" for ten other actions, then the action with "10" will have a 50% chance of running while the other actions will each have a 5% (1 in 20) chance of running. 
 
-**cooldown** - number (default 0) - the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
+If you don't set this for an action in an action list, then that action will run. Here's an example:
 
-**elseActions** — formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+```yaml
+actions:
+  -
+    action: sendMessage
+    message: "You will always get this message, and you have a 10% chance of getting a diamond, and a 90% chance of getting iron"
+    # There's no "relativeProbability", so this action will always run!
+    # If you want, you can also set "relativeProbability: -1" to do this
+    # more explicitly, and the action will always run.
+  -
+    action: givePlayerItem
+    type: "minecraft:DIAMOND"
+    relativeProbability: 10
+  -
+    action: givePlayerItem
+    type: "minecraft:IRON_INGOT" 
+    relativeProbability: 90
+```
 
-**notRunIntervalActions** — formatted like "actions", run if the run interval isn't met
+On the other hand, if you had used `probability` in this instance, a player would get diamond 10% of the time AND they would get iron 90% of the time. There's actually a 9% chance the player would get both iron and a diamond, and a 9% chance the player would get neither.
 
-**notProbabilityActions** — formatted like "actions", run if the probability isn't met
+`relativeProbability` ensures that **exactly** one of the actions will run. So, there is a 10% chance the player would get a diamond OR a 90% chance the player would get iron. There's no chance they would get both or neither.
+
+### delay
+<br>**number (default 0)**
+<br>the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
+
+### runInterval
+<br>number (default 1)
+<br>number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
+
+### cooldown
+<br>number (default 0)
+<br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
+
+### elseActions
+<br>formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+
+### notRunIntervalActions
+<br>formatted like "actions", run if the run interval isn't met
+
+### notProbabilityActions
+<br>formatted like "actions", run if either the probability or relativeProbability isn't met
 
 ### Notes
 - **runInterval** is evaluated AFTER **probability**. Also, the current interval resets on server restarts (for now)
