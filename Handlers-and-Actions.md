@@ -690,16 +690,20 @@ actions:
   -
     action: givePlayerItem
     type: "minecraft:DIAMOND"
+    # There's a 10 in 100 chance this will run
     relativeProbability: 10
   -
     action: givePlayerItem
     type: "minecraft:IRON_INGOT" 
+    # There's a 90 in 100 chance this will run
     relativeProbability: 90
 ```
 
 On the other hand, if you had used `probability` in this instance, a player would get diamond 10% of the time AND they would get iron 90% of the time. There's actually a 9% chance the player would get both iron and a diamond, and a 9% chance the player would get neither.
 
 `relativeProbability` ensures that **exactly** one of the actions will run. So, there is a 10% chance the player would get a diamond OR a 90% chance the player would get iron. There's no chance they would get both or neither.
+
+The `relativeProbability`s don't have to add up to exactly 100 — the plugin accounts for whatever you set them to. So, if you set one `relativeProbability` to 109 and another `relativeProbability` to 12, then one of the actions will run 109 in 109 + 12 = 121 times, and the other will run 12 in 121 times
 
 ### delay
 **number (default 0)**
