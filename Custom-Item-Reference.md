@@ -112,7 +112,7 @@ item:
   lore: (list of strings)
   enchantments: (list of strings)
   color: (color - see "general info" above)
-  headUsername: (string - only valid for player heads)
+  headOwner: (string - only valid for player heads — can be either a UUID or a username)
 
   durability: (number | default: -1, meaning unbreakable)
   itemDamage: (number | default: 0)
