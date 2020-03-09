@@ -83,7 +83,7 @@ info: (optional)
 
 recipes: (recipe list - see below)
 
-canBeUsedGenerically: (true/false | default: false)
+canBeUsedGenerically: (true/false | default: false) (See Below For Explain and use case)
 canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block, or true if canBeUsedGenerically isn't set and the item is a block)
 
 consumable: (true/false | default: canBeUsedGenerically)
@@ -96,6 +96,29 @@ handlers: (handlers - see below)
 See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
 
 If `forceUpdate` is `true`, all Custom Items of previous versions will automatically be updated to ones of the newest version when a player clicks on them. Be careful! Only enchantments are carried over to the new item — anything else the player added, like custom names, will be removed! Set `version` to `-1` and `forceUpdate` to `true` to force the item to update every time the server starts
+
+### canBeUsedGenerically explain and use case
+You enable it when you want your custom item to behave like the original material, requiring much less coding on your part.
+For example:
+```yml name: emerald_hoe
+item:
+  material: diamond_hoe
+  textureID: 1
+canBeUsedGenerically: true
+```
+### Thanks to that, all you'd have to do is add the proper texture, and you'd have a custom emerald hoe that operates just like a diamond one.
+
+### So if you had canBeUsedGenerically on a material:apple, you're assumably making a food item that by default acts/restores just like an apple.
+
+Such as:
+```yml name: purple_apple
+item:
+  material: apple
+  textureID: 1
+canBeUsedGenerically: true 
+```
+### If the above purple_apple instead had false, you'd have a purple apple item that did nothing and had no actions 
+
 
 # [item]
 
