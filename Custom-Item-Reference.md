@@ -83,7 +83,7 @@ info: (optional)
 
 recipes: (recipe list - see below)
 
-canBeUsedGenerically: (true/false | default: false) (See Below For Explain and use case)
+canBeUsedGenerically: (true/false | default: false) (See Below For Explanation and use case)
 canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block, or true if canBeUsedGenerically isn't set and the item is a block)
 
 consumable: (true/false | default: canBeUsedGenerically)
@@ -97,8 +97,8 @@ See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#
 
 If `forceUpdate` is `true`, all Custom Items of previous versions will automatically be updated to ones of the newest version when a player clicks on them. Be careful! Only enchantments are carried over to the new item — anything else the player added, like custom names, will be removed! Set `version` to `-1` and `forceUpdate` to `true` to force the item to update every time the server starts
 
-### canBeUsedGenerically explain and use case
-You enable it when you want your custom item to behave like the original material, requiring much less coding on your part.
+### canBeUsedGenerically explanation and use case
+The useGenerically attribute simply tells the game if your custom item should act like your material: by default, or not.  It's recommended that it's only used for if you're making a tool similar to a vanilla one.
 For example:
 ```yml name: emerald_hoe
 item:
