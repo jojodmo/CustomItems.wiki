@@ -1,6 +1,7 @@
 # Using CustomItems with Skript
 
 ***
+**Make sure you have the skript plugin on your server**
 
 To use CustomItems with Skript, use the action `runSkript` in your item yml file, and provide the parameter `actionID(s)`. This ID will be used to run your Skript code.
 
@@ -58,4 +59,67 @@ on CustomItems handle:
              broadcast "%player% just hit a custom myBlock with a magicStick!"
 ```
 
-You could also check if 
+## Template item file
+The template below for 1 level turns lava in to cobblestone and also turns water in to ice.
+```yml
+# in transmute_staff.yml
+name: transmute_staff
+item:
+  material: BLAZE_ROD
+  textureID: 25
+  displayName: '&dTransmute Staff'
+  lore:
+  - '&7A magical item that harnesses the power of the &8Your XP&r&7.'
+  - '&7Item Use : Turns lava in to cobblestone for 1 level.'
+  - '&7Item Use 2 : Turns water in to ice for 1 level.'
+canBeUsedGenerically: false
+canBePlaced: false
+enchantable: false
+glows: false
+consumable: false
+recpies:
+-
+  shaped: true
+  shape:
+    - cac
+    - xbx
+    - xbx
+  items:
+    -
+      item: minecraft:WATER_BUCKET
+      amount: 1
+      key: a
+    -
+      item: minecraft:BLAZE_ROD
+      amount: 1
+      key: b
+    -
+      item: minecraft:LAVA_BUCKET
+      amount: 1
+      key: c
+handlers:
+  rightClick:
+    actions:
+      -
+        action: runSkript
+        actionIDs:
+          - "waterlava"
+      -
+        action: playerPlaySound
+        sound: entity.experience_orb.pickup
+```
+## Template Script file to go with template file
+File in plugins\Skript\scripts
+```yml
+# in waterlava.sk
+on CustomItems handle:
+    if the action id is "waterlava":
+        if target block is water:
+            if player's level is higher or equal to 1:
+                remove 1 from player's level
+                set target block to ice			
+        if target block is lava:
+            if player's level is higher or equal to 1:
+                remove 1 from player's level
+                set target block to cobblestone
+```
