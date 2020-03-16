@@ -89,7 +89,8 @@ When this item is damaged by being used
 When a player hits a mob with this item
 
 ### rightClickMob
-You can alos use "rightClickEntity"
+You can also use "rightClickEntity"
+
 When a player right clicks a mob with this item
 
 ### hitPlayer
