@@ -1,3 +1,4 @@
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -25,7 +26,7 @@ This page has three sections — [Handlers](https://github.com/jojodmo/CustomIte
 For more info about variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
 ### List of handlers
-[rightClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClick) • [rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) • [rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) • [leftClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClick) • [leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) • [leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) • [drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) • [itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) • [itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) • [itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [rightClickMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) • [hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) • [rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) • [mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) • [projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) • [projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) • [projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) • [projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) • [consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) • [bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) • [blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) • [blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) • [blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) • [blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) • [blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
+[rightClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClick) • [rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) • [rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) • [leftClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClick) • [leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) • [leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) • [inHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inHand) • [drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) • [itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) • [itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) • [itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [rightClickMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) • [hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) • [rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) • [mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) • [projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) • [projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) • [projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) • [projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) • [consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) • [bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) • [blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) • [blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) • [blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) • [blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) • [blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
 
 ### List of conditions
 
@@ -72,6 +73,24 @@ When a player hits air with this item
 
 ### leftClickBlock
 When a player hits a block with this item
+
+
+### inHand
+Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions!
+```yaml
+handlers:
+  inHand:
+    interval:  10 #run once every 10 ticks (every ½ of a second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: sendMessage
+        message:  "You'll get this message every half second!"
+      -
+        interval:  5  # run this action every 5th time the handler runs (on every 5th handler interval, or 10 * 5 = 50 ticks = 2.5 seconds
+        action: sendMessage
+        message:  "&cYou'll get this message every 2.5 seconds!"
+```
+
 
 ### drop
 When a player drops this item
