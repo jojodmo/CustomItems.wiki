@@ -95,6 +95,8 @@ handlers: (handlers - see below)
 
 See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
 
+### forceUpdate and version
+
 If `forceUpdate` is `true`, all Custom Items of previous versions will automatically be updated to ones of the newest version when a player clicks on them. Be careful! Only enchantments are carried over to the new item — anything else the player added, like custom names, will be removed! Set `version` to `-1` and `forceUpdate` to `true` to force the item to update every time the server starts
 
 ### canBeUsedGenerically
