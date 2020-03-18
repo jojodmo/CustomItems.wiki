@@ -97,18 +97,10 @@ See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#
 
 If `forceUpdate` is `true`, all Custom Items of previous versions will automatically be updated to ones of the newest version when a player clicks on them. Be careful! Only enchantments are carried over to the new item — anything else the player added, like custom names, will be removed! Set `version` to `-1` and `forceUpdate` to `true` to force the item to update every time the server starts
 
-### canBeUsedGenerically explanation and use case
-The useGenerically attribute simply tells the game if your custom item should act like your material: by default, or not.  It's recommended that it's only used for if you're making a tool similar to a vanilla one.
-For example:
-```yml name: emerald_hoe
-item:
-  material: diamond_hoe
-  textureID: 1
-canBeUsedGenerically: true
-```
-### Thanks to that, all you'd have to do is add the proper texture, and you'd have a custom emerald hoe that operates just like a diamond one.
+### canBeUsedGenerically
+The canBeUsedGenerically attribute simply tells the game if your custom item should act like your material by default, or not. This also allows your CustomItem to be used in crafting recipes in place of the vanilla item. It's recommended that it's only used for if you're making a tool very similar to a vanilla one.
 
-### So if you had canBeUsedGenerically on a material:apple, you're assumably making a food item that by default acts/restores just like an apple.
+So if you had canBeUsedGenerically on a material:apple, you're making a food item that by default acts/restores just like an apple. This also allows it to be used in crafting recipes in place of a normal Minecraft apple
 
 Such as:
 ```yml name: purple_apple
@@ -117,7 +109,8 @@ item:
   textureID: 1
 canBeUsedGenerically: true 
 ```
-### If the above purple_apple instead had false, you'd have a purple apple item that did nothing and had no actions 
+
+If the above purple_apple instead had false, you'd have a purple apple item that did nothing and had no actions, and also couldn't be used in place of an apple in crafting.
 
 
 # [item]
