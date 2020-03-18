@@ -25,7 +25,8 @@ if the block is a Custom Item with the id "myBlock":
 
 Here's an example of the item "magicStick", which will run the below Skript file when a player right-clicks a block with it!
 
-## Example item file
+# Magic Stick Example
+
 ```yml
 # in magicStick.yml
 name: Magic Stick
@@ -42,7 +43,7 @@ handlers:
 
 Now, when a player right-clicks a block with the magicStick item, `on CustomItems handle` in Skript will run. The actionID we used is "myActionID", so we can check if we have the correct action ID using `if the action id is "myActionID"`:
 
-## Example Skript File
+### Example Skript File for Magic Stick
 ```skript
 on CustomItems handle:
     if the action id is "myActionID":
@@ -58,44 +59,21 @@ on CustomItems handle:
              broadcast "%player% just hit a custom myBlock with a magicStick!"
 ```
 
-## Template item file
+# Another Example Item (Transmute Staff)
+
 The template below for 1 level turns lava in to cobblestone and also turns water in to ice.
+
 ```yml
 # in transmute_staff.yml
 name: transmute_staff
 item:
   material: BLAZE_ROD
-  textureID: 25
   displayName: '&dTransmute Staff'
   lore:
   - '&7A magical item that harnesses the power of the &8Your XP&r&7.'
   - '&7Item Use : Turns lava in to cobblestone for 1 level.'
   - '&7Item Use 2 : Turns water in to ice for 1 level.'
 canBeUsedGenerically: false
-canBePlaced: false
-enchantable: false
-glows: false
-consumable: false
-recpies:
--
-  shaped: true
-  shape:
-    - cac
-    - xbx
-    - xbx
-  items:
-    -
-      item: minecraft:WATER_BUCKET
-      amount: 1
-      key: a
-    -
-      item: minecraft:BLAZE_ROD
-      amount: 1
-      key: b
-    -
-      item: minecraft:LAVA_BUCKET
-      amount: 1
-      key: c
 handlers:
   rightClick:
     actions:
@@ -107,8 +85,11 @@ handlers:
         action: playerPlaySound
         sound: entity.experience_orb.pickup
 ```
-## Template Script file to go with template file
+
+### Example Skript File for Transmute Staff
+
 File in plugins\Skript\scripts
+
 ```yml
 # in waterlava.sk
 on CustomItems handle:
