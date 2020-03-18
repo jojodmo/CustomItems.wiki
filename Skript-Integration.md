@@ -1,6 +1,5 @@
 # Using CustomItems with Skript
 
-***
 **Make sure you have the skript plugin on your server**
 
 To use CustomItems with Skript, use the action `runSkript` in your item yml file, and provide the parameter `actionID(s)`. This ID will be used to run your Skript code.
