@@ -1,4 +1,5 @@
 
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -34,7 +35,10 @@ For more info about variables, check out the [Variables](https://github.com/jojo
 
 ### List of actions
 
-[sendMessage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#sendMessage) • [playerRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRunCommand) • [consoleRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consoleRunCommand) • [destroyItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#destroyItemUsed) • [damageItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageItemUsed) • [repairItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#repairItemUsed) • [placeBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#placeBlock) • [setBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setBlockType) • [setDrops](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setDrops) • [givePlayerItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#givePlayerItem) • [playerRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveItem) • [giveTargetItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#giveTargetItem) • [targetRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveItem) • [cancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#cancel) • [uncancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#uncancel) • [addFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFood) • [setFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFood) • [addSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addSaturation) • [setSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setSaturation) • [addHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addHealth) • [setHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setHealth) • [damagePlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damagePlayer) • [addFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFireTicks) • [setFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFireTicks) • [extinguishPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishPlayer) • [teleportPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#teleportPlayer) • [playerAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEffect) • [playerRemoveEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEffects) • [playerClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerClearEffects) • [targetAddHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddHealth) • [playerSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetEXP) • [playerAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEXP) • [playerRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEXP) • [targetSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetEXP) • [targetAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEXP) • [targetRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEXP) • [damageTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageTarget) • [killTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#killTarget) • [targetSetFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetFireTicks) • [extinguishTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishTarget) • [targetAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEffect) • [targetRemoveEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEffect) • [targetClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetClearEffects) • [none](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#none) • [runDrupi](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runDrupi) • [runSkript](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runSkript)
+[sendMessage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#sendMessage) • [playerRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRunCommand) • [consoleRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consoleRunCommand) • [destroyItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#destroyItemUsed) • [damageItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageItemUsed) • [repairItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#repairItemUsed) • [placeBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#placeBlock) • [setBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setBlockType) • [setDrops](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setDrops) • [givePlayerItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#givePlayerItem) • [playerRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveItem) • [giveTargetItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#giveTargetItem) • [targetRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveItem) • [cancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#cancel) • [uncancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#uncancel) • [addFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFood) • [setFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFood) • [addSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addSaturation) • [setSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setSaturation) • [addHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addHealth) • [setHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setHealth) • [damagePlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damagePlayer) • [addFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFireTicks) • [setFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFireTicks) • [extinguishPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishPlayer) • [teleportPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#teleportPlayer) • [playerAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEffect) • [playerRemoveEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEffects) • [playerClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerClearEffects) • [targetAddHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddHealth) • [damageTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageTarget) • [killTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#killTarget) • [targetSetFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetFireTicks) • [extinguishTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishTarget) • [targetAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEffect) • [targetRemoveEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEffect) • [targetClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetClearEffects) • [none](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#none) • [runDrupi](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runDrupi) • [runSkript](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runSkript)
+__________
+#### EXP & LEVEL ACTIONS
+ [playerSetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetLevel) • [playerAddLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddLevels) • [playerRemoveLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveLevels) • [targetSetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetLevel) • [targetAddLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddLevels) • [targetRemoveLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveLevels) • [playerSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetEXP) • [playerAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEXP) • [playerRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEXP) • [targetSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetEXP) • [targetAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEXP) • [targetRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEXP) 
 
 ### Variables
 
@@ -580,6 +584,36 @@ Set the total number of experience points the target has
 
 __amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
 
+### playerAddLevels
+Give levels to the player
+
+__amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerRemoveLevels
+Remove levels from the player
+
+__amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerSetLevel
+Set the total number of levels the player has
+
+__amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetAddLevels
+Give levels to the target
+
+__amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetRemoveLevels
+Remove levels from the target
+
+__amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetSetLevel
+Set the total number of levels the target has
+
+__amount__ - integer or string using [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
 ### teleportPlayer
 Teleport the player. 
 
@@ -778,7 +812,9 @@ In messages and commands, the following things are placeholders that are automat
 
 **{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{player.health / 2} hearts" would turn into "10 hearts"
 
-**{player.experience}** replaced with the total number of experience points the player has (doesn't reset on level up)
+**{player.exp}** replaced with the total number of **experience points** the player has (This doesn't reset on level up or down)
+
+**{player.level}** replaced with the total number of **Levels** the player has
 
 **{block.location.world}, {block.location.x}, {block.location.y}, {block.location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
 
@@ -788,7 +824,9 @@ In messages and commands, the following things are placeholders that are automat
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
-**{target.experience}** replaced with the total number of experience points the target has (doesn't reset on level up)
+**{target.exp}** replaced with the total number of **experience points** the target has (This doesn't reset on level up or down)
+
+**{target.level}** replaced with the total number of **Levels** the target has
 
 [**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
 
