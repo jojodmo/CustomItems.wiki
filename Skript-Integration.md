@@ -61,7 +61,7 @@ on CustomItems handle:
 
 # Another Example Item (Transmute Staff)
 
-The template below for 1 level turns lava in to cobblestone and also turns water in to ice.
+When a player right-clicks lava with this item, it turns into cobblestone and removes one experience level from the player, and when they right-click water, it turns into ice and removes one experience level from the player.
 
 ```yml
 # in transmute_staff.yml
