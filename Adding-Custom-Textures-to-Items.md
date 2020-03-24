@@ -36,15 +36,16 @@ First, make yourself a texture t least a 16x16 image or find the resource pack w
 Now open up an image editor, such as Paint.net or Photoshop.  
 For each frame, you will need to have at least a 16x16 image size. Each frame is kept in the same image file. The below example has 4 frames that are 32x32 each:  
 ![enter image description here](https://i.imgur.com/BMl5xVX.png)
+
 Now create a new .txt file in the same folder as the item image.
 Rename it to a .mcmeta file.  
 Make sure the text file is not example.png, but instead example.png.mcmeta
 Open in up in a program such as Notepad.  
 Now copy and paste this code into the file.
-{"animation":{"frametime":1,"frames":[0,1,2,3,4,3,2,1,0]}}  
-This will be depending on how many frames you have.  
-The frames will rotate every 1 tick, and will go from 0 to 4 and then back again.
-If you need more help or some examples head over to the discord.
+{ "animation": { "frametime": 4 } }
+
+**What is Frametime:**  Frame time is the rate the animation moves between the frames.
+**Need more help:** If you need more help or some examples head over to the discord.
 
 
 # Fallback Textures
