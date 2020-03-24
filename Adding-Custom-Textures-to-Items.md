@@ -1,3 +1,4 @@
+
 # Custom Item Textures
 
 ## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
@@ -29,6 +30,22 @@ then you should create a new file in CUIResourcePack/assets/minecraft/textures/i
 After you modify it as you like, just make sure to make CUIResourcePack your server's resource pack. For more info about resource packs, see [Creating a resource pack on the Minecraft wiki](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack).
 
 **Keep in mind that if you'd like to change the material of an item (change it from a diamond hoe to a sword or something), or use fallback textures (make players without your resource pack see your custom item as a golden ingot, for example), _you'll need to create your own resource pack_ — these are only starter packs. See  [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below**
+
+# Animated Textures
+First, make yourself a texture t least a 16x16 image or find the resource pack with a texture you would like to animate.
+Now open up an image editor, such as Paint.net or Photoshop.  
+For each frame, you will need to have at least a 16x16 image size. Each frame is kept in the same image file. The below example has 4 frames that are 32x32 each:  
+![enter image description here](https://i.imgur.com/BMl5xVX.png)
+Now create a new .txt file in the same folder as the item image.
+Rename it to a .mcmeta file.  
+Make sure the text file is not example.png, but instead example.png.mcmeta
+Open in up in a program such as Notepad.  
+Now copy and paste this code into the file.
+{"animation":{"frametime":1,"frames":[0,1,2,3,4,3,2,1,0]}}  
+This will be depending on how many frames you have.  
+The frames will rotate every 1 tick, and will go from 0 to 4 and then back again.
+If you need more help or some examples head over to the discord.
+
 
 # Fallback Textures
 
