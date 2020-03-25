@@ -14,6 +14,8 @@
 ### Custom Textures<br>
 **[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)**<br>
 **[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)**<br>
+**[Optifine Textures](https://github.com/jojodmo/CustomItems/wiki/OptiFine's-Custom-Textures-feature.)**<br>
+
 
 ### Other Custom Item/Block Options<br>
 **[Variables](https://github.com/jojodmo/CustomItems/wiki/Variables)**<br>
