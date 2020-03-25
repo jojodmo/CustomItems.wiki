@@ -49,10 +49,6 @@ If a player on your server had your resource pack, they would see this as a cust
 
 For more info about how to set up your resource pack for fallback textures, read [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below
 
-# If you set the material for your item
-
-If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. 
-
 # Animated Textures
 First, make yourself a texture t least a 16x16 image or find the resource pack with a texture you would like to animate.
 Now open up an image editor, such as Paint.net or Photoshop.  
@@ -69,6 +65,9 @@ Now copy and paste this code into the file.
 **What is Frametime:**  Frame time is the rate the animation moves between the frames.
 **Need more help:** If you need more help or some examples head over to the discord.
 
+# If you set the material for your item
+
+If you set the material for your item, but also give it a custom texture ID, you'll need to modify your resource pack. 
 
 ## IMPORTANT — [Read the Minecraft Wiki on creating resource packs](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack) and [The Minecraft Wiki on models](https://minecraft.gamepedia.com/Model) first
 
