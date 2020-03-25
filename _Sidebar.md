@@ -14,7 +14,7 @@
 ### Custom Textures<br>
 **[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)**<br>
 **[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)**<br><br>
-**[Custom Textured Armor/Shields using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-OptiFine-with-CustomItems)**<br>
+**[Armor/Shield Textures using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures)**<br>
 
 
 ### Other Custom Item/Block Options<br>
