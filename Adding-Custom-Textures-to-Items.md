@@ -43,7 +43,7 @@ item:
 
 Due to limitations with Minecraft, some extra steps are needed to give armors, Elytras, and shields completely new textures that show up while a player is wearing them. You can give armor a completely custom appearance in a player's inventory, but making it show up when they wear it is a more involved (unless you use the leather armor method above)
 
-For more info on giving armor, elytras, and shields using Optifine, check out [Using Optifine for armor textures](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures). Remember: You only need optifine for giving armor a custom appearance while a player is wearing it. You **don't** need optifine or any other mods for any other custom models or textures.
+For more info on giving armor, elytras, and shields using Optifine, check out [Using Optifine for armor textures](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures). Remember: You only need optifine for giving armor a custom appearance while a player is wearing it. **You _don't_ need optifine or any other mods for any other custom models or textures**.
 
 # Fallback Textures
 
