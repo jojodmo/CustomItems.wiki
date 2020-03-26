@@ -31,6 +31,20 @@ After you modify it as you like, just make sure to make CUIResourcePack your ser
 
 **Keep in mind that if you'd like to change the material of an item (change it from a diamond hoe to a sword or something), or use fallback textures (make players without your resource pack see your custom item as a golden ingot, for example), _you'll need to create your own resource pack_ — these are only starter packs. See  [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below**
 
+## Armor, Elytra, and Shield Textures
+
+One way of giving armor a custom texture is to change the default texture of leather armor (to make it look more like the "solid" armors like diamond and gold, or whatever you want). Then, you can use the `color` attribute of your custom item to the color you want your armor to be:
+
+```yaml
+item:
+  material: "minecraft:LEATHER_CHESTPLATE"
+  color: "#00aaff"
+```
+
+Due to limitations with Minecraft, some extra steps are needed to give armors, Elytras, and shields completely new textures that show up while a player is wearing them. You can give armor a completely custom appearance in a player's inventory, but making it show up when they wear it is a more involved (unless you use the leather armor method above)
+
+For more info on giving armor, elytras, and shields using Optifine, check out [Using Optifine for armor textures](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures). Remember: You only need optifine for giving armor a custom appearance while a player is wearing it. You **don't** need optifine or any other mods for any other custom models or textures.
+
 # Fallback Textures
 
 **Important** if you do this, you'll need to modify your resource pack to work with the fallback texture. Otherwise, you won't see any texture on the item. For more info about doing this, check out [If you set the material for your item](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item) below
