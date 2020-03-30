@@ -1,6 +1,6 @@
 
 ### [Home](https://github.com/jojodmo/CustomItems/wiki)
-**[Join Discord Server](http://bit.ly/cui-discord)**<br>**Download on:**<br>
+**[Join Discord Server](https://customitems.page.link/discord)**<br>**Download on:**<br>
 **[SpigotMC](https://www.spigotmc.org/resources/63848/) • [MCMarket](https://www.mc-market.org/resources/10728/)**
 
 ### Getting Started<br>
