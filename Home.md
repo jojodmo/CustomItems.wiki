@@ -8,7 +8,7 @@ CustomItems is a highly customizable, easy to use plugin that allows you to add 
 
 ## Discord
 
-[**Click here to join the Custom Items Discord server**](http://bit.ly/cui-discord)
+[**Click here to join the Custom Items Discord server**](https://customitems.page.link/discord)
 
 # Getting Started
 
