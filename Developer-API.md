@@ -46,6 +46,18 @@ String getCustomItemID(ItemStack stack)
 
 This will return the Custom Item ID of the `ItemStack` stack, or `null` if the stack is not a Custom Item.
 
+So, if you wanted to get either the CustomItem ID of an item or the Minecraft material of an item, you could do something like this
+
+```java
+public String getItemStackType(ItemStack stack){
+    if(stack == null){return null;} // fix null-pointer exceptions incase this code is copied and pasted :)
+
+    String customItemID = CustomItemsAPI.getCustomItemID(stack);
+    if(stack != null){return "cui:" + customItemID;} // prefix CustomItem IDs with "cui:"
+
+    return "minecraft:" + stack.getType().name(); // prefix Minecraft items with "minecraft:"
+}```
+
 # API Documentation
 
 There's lots of more methods available in the API! You can view the source code of the API here to see a full list of available methods, and documentation on each: 
