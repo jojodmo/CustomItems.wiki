@@ -56,7 +56,8 @@ public String getItemStackType(ItemStack stack){
     if(stack != null){return "cui:" + customItemID;} // prefix CustomItem IDs with "cui:"
 
     return "minecraft:" + stack.getType().name(); // prefix Minecraft items with "minecraft:"
-}```
+}
+```
 
 # API Documentation
 
