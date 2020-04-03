@@ -10,7 +10,7 @@ Handlers and actions are a way of telling your item to do something (_run an **a
 
 [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions) are ways of making sure certain conditions are met before an action runs. For example, `ifHasPermission` — if the player has the given permission, `ifSneaking` — if the player is sneaking, and so many more!
 
-You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders) to tell the plugin to insert information somewhere. For example, `{player.name}` is replaced with the player's name, and `{player.location.world}` is replaced with the world the player is currently in. *If you want to get something to not act like a placeholder, you need to escape it by doubling-up the curly braces. For example, `{{not a placeholder}}` will turn in to `{not a placeholder}`*
+You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders) to tell the plugin to insert information somewhere. For example, `{player.name}` is replaced with the player's name, and `{player.location.world}` is replaced with the world the player is currently in.
 
 There's also [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters) that let you do things like give actions a certain chance of running (like, make this action run 10% of the time, and make this one run 90% of the time), or giving actions a cooldown (like, only let this action happen every 10 minutes).
 
@@ -893,7 +893,7 @@ In messages and commands, the following things are placeholders that are automat
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
-**Note**: If you want to get something to not act like a placeholder, you need to escape it by doubling-up the curly braces. For example, `{{not a placeholder}}` will turn into `{not a placeholder}`
+**Note**: If you want to get something to not act like a placeholder, you need to escape it with backslashes. For example, `\{not a placeholder\}` will turn into `{not a placeholder}`. BE CAREFUL doing this in your item yml files! You may need to do `\\{not a placeholder\\}` if you're using double quotes like `"\\{this\\}"`
 
 This also works in the actions "teleportPlayer" and "teleportTarget":
 
