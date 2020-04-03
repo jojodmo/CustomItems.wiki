@@ -27,7 +27,7 @@ This page has three sections — [Handlers](https://github.com/jojodmo/CustomIte
 For more info about variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
 ### List of handlers
-[rightClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClick) • [rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) • [rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) • [leftClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClick) • [leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) • [leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) • [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) • [inOffHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inOffHand) • [drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) • [itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) • [itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) • [itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) • [rightClickMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickMob) • [hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) • [rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) • [mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) • [projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) • [projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) • [projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) • [projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) • [consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) • [bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) • [blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) • [blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) • [blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) • [blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) • [blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
+[rightClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClick) • [rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) • [rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) • [leftClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClick) • [leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) • [leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) • [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) • [inOffHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inOffHand) • [wearing](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#wearing) • [drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) • [itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) • [itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) • [itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) • [rightClickMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickMob) • [hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) • [rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) • [mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) • [projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) • [projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) • [projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) • [projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) • [consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) • [bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) • [blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) • [blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) • [blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) • [blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) • [blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
 
 ### List of conditions
 
@@ -96,6 +96,11 @@ handlers:
 
 ### inOffHand
 Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this
+
+### wearing
+Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this.
+
+If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
 
 ### drop
 When a player drops this item
@@ -213,6 +218,16 @@ handlers:
 ### ifItemInOffHand
 **Alias: ifItemsInOffHand**<br>
 **string or string list** — if the item in the player's off hand is (one of)
+
+### ifSlot
+**Alias: ifSlotUsed**<br>
+**string or string list** — if the equipment slot that was used is one of these. You can use the following slots: "HAND", "OFF_HAND", "HEAD", "CHEST", "LEGS", and "FEET"
+
+```yaml
+ifSlot: # if this action was run by an item that is either on the player's head or their off hand
+  - "HEAD"
+  - "OFF_HAND"
+```
 
 
 ### ifWearingFullSet
