@@ -10,7 +10,7 @@ Handlers and actions are a way of telling your item to do something (_run an **a
 
 [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions) are ways of making sure certain conditions are met before an action runs. For example, `ifHasPermission` — if the player has the given permission, `ifSneaking` — if the player is sneaking, and so many more!
 
-You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders) to tell the plugin to insert information somewhere. For example, `{player.name}` is replaced with the player's name, and `{player.location.world}` is replaced with the world the player is currently in.
+You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders) to tell the plugin to insert information somewhere. For example, `{player.name}` is replaced with the player's name, and `{player.location.world}` is replaced with the world the player is currently in. *If you need to use curly braces and DON'T want them acting like a placeholder, you can escape them with backslashes like this* `\{not a placeholder\}`
 
 There's also [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters) that let you do things like give actions a certain chance of running (like, make this action run 10% of the time, and make this one run 90% of the time), or giving actions a cooldown (like, only let this action happen every 10 minutes).
 
