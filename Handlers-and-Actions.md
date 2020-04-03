@@ -223,12 +223,13 @@ handlers:
 
 ### ifSlot
 **Alias: ifSlotUsed**<br>
-**string or string list** — if the equipment slot that was used is one of these. You can use the following slots: "HAND", "OFF_HAND", "HEAD", "CHEST", "LEGS", and "FEET"
+**string or string list** — if the equipment slot that was used is one of these. You can use the following slots: "HAND", "OFF_HAND", "HEAD", "CHEST", "LEGS", and "FEET". You can also use placeholders here!
 
 ```yaml
 ifSlot: # if this action was run by an item that is either...
   - "HEAD" # on the player's head, or...
-  - "OFF_HAND" # in their off hand
+  - "OFF_HAND" # in their off hand, or...
+  - "{variable.mySlotToCheck}" # in the slot name stored in the "mySlotToCheck variable"
 ```
 
 
