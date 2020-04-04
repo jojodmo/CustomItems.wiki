@@ -8,7 +8,7 @@ Handlers and actions are a way of telling your item to do something (_run an **a
 
 [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters) are the things that happen when one of your handlers gets triggered. For example, `sendMessage` — send the player a message, `runConsoleCommand` — run a command from the console, or `damageItemUsed` — damage the item the player used, and many many more!
 
-[Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions) are ways of making sure certain conditions are met before an action runs. For example, `ifHasPermission` — if the player has the given permission, `ifSneaking` — if the player is sneaking, and so many more!
+[Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions) are ways of making sure certain conditions are met before an action runs. For example, `ifHasPermission` — if the player has the given permission, `ifSneaking` — if the player is sneaking, and so many more! You can even use [Operators] in conditions (https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions)
 
 You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders) to tell the plugin to insert information somewhere. For example, `{player.name}` is replaced with the player's name, and `{player.location.world}` is replaced with the world the player is currently in.
 
@@ -23,6 +23,8 @@ You can read more about how you format Handlers, Actions, and Conditions in your
 # Getting started
 
 This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters). It also has a section on [{placeholders} in messages and commands](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders). For info about some special action parameters (like delays or probability), check out [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters)
+
+For more info about the operators you can use in conditions, check out [Operators in Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions)
 
 For more info about variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
@@ -415,6 +417,21 @@ Default is "**AND**"
 **boolean (true/false)** — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
 
 Default is **false**
+
+## Operators in Conditions
+
+You can use all of the following operators in conditions: `=`, `>`, `>=` (greater than or equal to), `<`, `<=` (less than or equal to), `between X and Y` (will satisfy the condition if the value is between X and Y)
+
+For example:
+
+```yaml
+ifPlayerLevel: "= 1"
+ifPlayerX: "< 0"
+ifPlayerY: "> 64"
+ifPlayerZ: ">= 0"
+
+ifPlayerYaw: "between 0 and 180"
+```
 
 # Actions and Parameters
 __bolded__ parameters are __required__
@@ -888,6 +905,8 @@ In messages and commands, the following things are placeholders that are automat
 **{target.exp}** replaced with the total number of **experience points** the target has (This doesn't reset on level up or down)
 
 **{target.level}** replaced with the total number of **Levels** the target has
+
+**{random.number from X to Y}** is replaced with a random integer number between X and Y. For example, {random.number from 0 to 64} will automatically be replaced with some random number between 0 and 64, inclusive. Keep in mind that this number will be randomly chosen every time.
 
 [**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
 
