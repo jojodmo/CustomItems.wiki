@@ -2,6 +2,9 @@
 https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI_PLACEHOLDER.jar
 Note that this is non-functional, but when a server with Custom Items installed uses your plugin, the API will work as intended!
 
+## ItemBridge
+If you just want to parse a String into an ItemStack, check out [ItemBridge](https://www.spigotmc.org/resources/itembridge.77080/)! It's super simple to add to your plugin, and lets you parse strings into Minecraft items, CustomItem items, and items from other plugins, with ease!
+
 # API Documentation
 
 One way you can check if the server has Custom Items installed by using
