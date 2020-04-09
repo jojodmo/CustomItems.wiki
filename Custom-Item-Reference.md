@@ -325,7 +325,17 @@ item:
     [slot name — string]:
       # ... etc
 ```
+If you are struggling on getting it working your best bet is using the below example and going from there.
 
+```
+item:
+  attributes:
+    attackDamage:
+     slots:
+       - mainHand
+       - offHand
+     amount: 40
+```
 
 You can find more info about what each option does at these pages:
 
