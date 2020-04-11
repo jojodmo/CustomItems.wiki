@@ -10,6 +10,15 @@ For custom items, use the custom item's unique id (yml file name).
 
 For Minecraft items, use the Minecraft item name (preferably prefixed with "minecraft:"). See [Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 
+For example,
+```yml
+items:
+  - "minecraft:DIAMOND"
+  - "minecraft:GOLD_INGOT"
+  - "myCustomItemID"
+  - "anotherCustomItemID"
+```
+
 If you want to reference an item that has some special characteristics but isn't a default Minecraft item or a CustomItem, Check out [**ItemBridge**](https://www.spigotmc.org/resources/77080/), which lets you save items, and later reference them in CustomItem using "saved:item"
 
 ### Referencing Colors
