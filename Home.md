@@ -12,6 +12,8 @@ You can also edit files directly using yml files, which is more complex but is m
 
 Some really amazing **tutorial videos** by @Brickgard (if you don't want to use the GUI): https://www.youtube.com/playlist?list=PLlfRkPeBRr31l0tjwgNbrjVq5b0CR5OtI. They go in-depth about how to directly edit item .yml files!
 
+Also Some intresting **tutorial videos** by @Nathan (if you do or dont want to use the GUI): https://www.youtube.com/playlist?list=PLrIVdw3Zc45neCLJ0iLKguF5SrqaIXx0b.
+
 ## Discord
 
 [**Click here to join the Custom Items Discord server**](https://customitems.page.link/discord)
