@@ -310,9 +310,12 @@ item:
  attributes:
   #Valid options for attribute name are "maxHealth", "speed", "attackDamage", "armor", "armorToughness", "attackSpeed", "luck"
   [attribute name - string]:
+    name: (string | default: randomly generated)
     amount: [decimal]
     operator: (string - options "0", "1", and "2". See below for more info | default: "0", or "add")
     slots: (string list — options: "mainHand", "offHand", "feet", "legs", "chest", and "head" | default: "mainHand" and "offHand")
+    uuidMost: (number | default: randomly generated)
+    uuidLeast: (number | default: randomly generated)
   (attribute 2 name):
     # ...
   (attribute 3 name):
@@ -326,8 +329,11 @@ item:
  attributes:
   [attribute name - string]:
     [slot name — string]:
+      name: (string | default: randomly generated)
       amount: [decimal]
       operator: (string - options "0", "1", and "2". See below for more info | default: "0", or "add")
+      uuidMost: (number | default: randomly generated)
+      uuidLeast: (number | default: randomly generated)
     (slot 2 name - string):
       # ...
     (slot 3 name — string):
