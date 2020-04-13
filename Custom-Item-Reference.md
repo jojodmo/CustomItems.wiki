@@ -273,6 +273,17 @@ Attributes are a way that Minecraft adds buffs/debuffs to items. You can learn m
 
 There are three ways to set attributes. If after you read one of them you would like to see an example, check out the [Custom Item Reference Example](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example) below
 
+If you're looking for a quick way to add attributes to an item, you can use this method to apply the given attribute to the item when it's in the player's main hand or off hand *only*. If you want it to apply while the player is wearing it, for example, use one of the other methods below
+
+```yml
+item:
+  attributes:
+    [attribute 1 name]: [decimal]
+    (attribute 2 name): [decimal]
+    # For example,
+    # attackDamage: 5.1
+```
+
 The simplest way is to set a selection of attributes for a specified slot, or multiple slots (the "selection of attributes" method):
 
 ```yml
