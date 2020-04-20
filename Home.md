@@ -18,6 +18,10 @@ Also Some intresting **tutorial videos** by @Nathan (if you do or dont want to u
 
 [**Click here to join the Custom Items Discord server**](https://customitems.page.link/discord)
 
+## Editing the wiki
+
+You can edit the wiki! To do so, first sign up for a GitHub account if you don't already have one. Then, just click the "edit" button on the top right of any wiki page!
+
 # Getting Started
 
 If you're just starting with CustomItems, run the command `/cui create myItemNameHere` to open up a GUI to create your first item! If you want to edit yml files directly, then read the rest of this section. Otherwise, just type `/cui create myItemName` in-game to get started!
