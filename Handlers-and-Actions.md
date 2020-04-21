@@ -513,16 +513,17 @@ Set the lore of the item that the player used. You can use {placeholders} and &c
 __lore__ - list of strings
 
 ### placeBlock
-Place a block on the clicked block. Set "force": true to make it so that the block will be placed regardless of whether or not the player has permission to build
+Place a block on the clicked block. Setting "force": true to make it so that the block will be placed regardless of whether or not the player has permission to build
 
 __type__ — string<br>
 force — true/false (default: false)
 
 
 ### setBlockType
-Set the clicked block to type
+Set the clicked block to type. Set "force": true to make it so that the block will be set regardless of whether or not the player has permission to build
 
-__type__ — string
+__type__ — string<br>
+force — true/false (default: false)
 
 
 You can also specify a radius in `setBlockType`, to set all blocks in that radius to __type__. Just set `xRadius`, `yRadius`, and/or `zRadius`:
