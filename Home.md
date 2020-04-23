@@ -1,4 +1,4 @@
-**Download Custom Items on Polymart: https://polymart.org/resource/1/**<br>
+**Download Custom Items on Polymart: https://polymart.org/resource/1/CustomItems**<br>
 Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 Download Custom Items on MC-Market: https://www.mc-market.org/resources/10728/
 
