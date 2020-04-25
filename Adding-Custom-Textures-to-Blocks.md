@@ -6,7 +6,7 @@ The easy-to-use method supports up to 160 textures, and the advanced method supp
 
 Here's some example files that includes a resource pack and a few Custom Item examples (blueGemOre.yml is a custom-textured block). This file works for 1.14 and above only:
 
-https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
+[click to download 1.14 and above](http://www.mediafire.com/file/s6maukyqvws50e7/CustomItemsExampleFiles.zip/file)
 
 You can set the texture ID of a block by setting "textureID" under the block's "texture" key:
 
@@ -80,7 +80,7 @@ The website already has everything set up that needs to be set up! Just note tha
 
 Here's some example files that includes a resource pack and a few Custom Item examples (purpleGemOre.yml is a custom-textured block). This file works for 1.14 and above only:
 
-https://s3.amazonaws.com/projects.store/spigot/CustomItemsExampleFiles.zip
+[click to download 1.14 and above](http://www.mediafire.com/file/s6maukyqvws50e7/CustomItemsExampleFiles.zip/file)
 
 
 ## Super-advanced: For Advanced Users Only
