@@ -1,7 +1,7 @@
 
 # Custom Item Textures
 
-## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
+## This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](http://www.mediafire.com/file/s6maukyqvws50e7/CustomItemsExampleFiles.zip/file)
 
 **IMPORTANT FOR YOUR RESOURCE PACK TO WORK** If you're setting the material for your item (setting `material: "minecraft:APPLE"`, or something like that in your item yml file) **[Make sure to read here](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item)**, otherwise, your resource pack will not work.
 
@@ -13,7 +13,7 @@ Custom Textures enable you to define a custom texture from a resource pack to be
 
 First, download the correct example resource pack for your version. If you don't download the correct version **it will not work**:
 
-[1.14 and above](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip) <br>
+[1.14 and above](http://www.mediafire.com/file/s6maukyqvws50e7/CustomItemsExampleFiles.zip/file) <br>
 [1.12 and below](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack_1.12.zip)
 
 In this folder you'll find item yml files which you can use on your server as example files (put the files like emeraldHoe.yml into plugins/CustomItems/items on your server).
@@ -103,7 +103,7 @@ item:
   textureID: 27
 ```
 
-0. Before you start, make sure you've downloaded the correct starter resource pack using the link above (https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack.zip)
+0. Before you start, make sure you've downloaded the correct starter resource pack using the link above (http://www.mediafire.com/file/s6maukyqvws50e7/CustomItemsExampleFiles.zip/file)
 
 1. First, open up your resource pack folder. Everything we do will be in there. 
 
