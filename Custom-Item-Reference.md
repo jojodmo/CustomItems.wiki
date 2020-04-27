@@ -64,6 +64,7 @@ See [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bu
 #in myCustomItem.yml:
 name: [string]
 category: (string | default: "miscellaneous")
+native: (true/false | default: false | read below for more info)
 
 version: (number | default: 1)
 forceUpdate: (true/false | default: false)
@@ -94,6 +95,20 @@ handlers: (handlers - see below)
 ```
 
 See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
+
+### Native
+
+Set this to `true` **only** when you want to modify a default Minecraft item. Make sure that you set `item.material` to the Minecraft material, and name the item.yml file the name of the Minecraft item. For example, if you wanted to modify the behavior of Iron Ore,
+
+```yaml
+# in iron_ore.yml (it MUST be called "iron_ore.yml" for iron ore)
+name: "Iron Ore"
+native: true
+item:
+  material: "minecraft:IRON_ORE"
+
+# anything else you want to put here
+```
 
 ### forceUpdate and version
 
