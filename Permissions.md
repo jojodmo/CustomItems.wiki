@@ -59,7 +59,7 @@ Allows player to craft recipes one of "permission(s)" set to [recipe]
 shaped: false
 ingredients: #...
 permission: "myRecipe" # The player needs the permission customitems.recipe.myRecipe to craft this item
-prefixPermission: (true/false | default: true) # set this to false to make the permission not be prefixed by "customitems.recipe."
+prefixPermissions: (true/false | default: true) # set this to false to make the permission not be prefixed by "customitems.recipe."
 noPermissionMessage: (optional)
 ```
 
