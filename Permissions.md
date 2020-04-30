@@ -64,12 +64,12 @@ noPermissionMessage: (optional)
 ```
 
 ### customitems.soulbound.[item]<br>
-Makes [item] soulbound for the player if and only if `soulbound` is set to `true` in the item's .yml file. Give the permission `customitems.soulbound.*` to make it so all items with `soulbound` set to `true` take effect.
+Allows the item [item] to be soulbound if and only if `soulbound` is set to `true` in the item's .yml file. Give the permission `customitems.soulbound.*` to make it so all items with `soulbound` set to `true` take effect for the player.
 
 REMEMBER: `soulbound` must be set to `true` on the item!
 
 ### customitems.soulbound.category.[category]<br>
-Makes the player's item soulbound if and only if `soulbound` is set to `true` in the item's .yml file, and the item is in the category [category] 
+Allows an item to be soulbound if and only if it is in the category [category], and `soulbound` is set to `true` in the item's .yml file
 
 # Admin commands
 
