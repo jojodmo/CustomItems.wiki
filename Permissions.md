@@ -72,6 +72,9 @@ Allows the usage of /customitems get but NOT /customitems give
 ### customitems.give<br>
 Allows the usage of /customitems <give/get>
 
+### customitems.giveall<br>
+Allows the usage of /customitems give @a <item>, which gives all players <item>
+
 ### customitems.create<br>
 Allows usage of /customitems create and /customitems edit
 
