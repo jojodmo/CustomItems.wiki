@@ -2,7 +2,7 @@
 
 A list of all commands can be found [on the Command page, here](https://github.com/jojodmo/CustomItems/wiki/Commands)
 
-## Commands
+# Commands
 
 ### customitems.inspect.[item]<br>
 Allows the usage of /customitems inspect when holding the item [item]
@@ -50,7 +50,7 @@ Allows the player to see all items in the category [category]<br>
 Allows the player to see all items and categories in /customitems list
 
 
-## General
+# General
 
 ### customitems.recipe.[recipe]<br>
 Allows player to craft recipes one of "permission(s)" set to [recipe]
@@ -71,9 +71,10 @@ Allows the usage of /customitems get but NOT /customitems give
 
 ### customitems.give<br>
 Allows the usage of /customitems <give/get>
+Does not allow the player to run `/customitems give @a`
 
 ### customitems.giveall<br>
-Allows the usage of /customitems give @a <item>, which gives all players <item>
+Allows the usage of `/customitems give @a <item>`, which gives all players `<item>`
 
 ### customitems.create<br>
 Allows usage of /customitems create and /customitems edit
