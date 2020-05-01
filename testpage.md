@@ -44,6 +44,12 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 (Special Actions)<br>
 [runActions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runActions) • [runDrupi](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runDrupi) • [runSkript](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runSkript) • [print](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#println)
 
+| Actions             | Player Actions             | Target Actions             | Special Actions |
+|---------------------|----------------------------|----------------------------|-----------------|
+| [sendMessage](testpage#sendMessage)         | givePlayerItem             | giveTargetItem             | runActions      |
+| playerRunCommand    | playerRemoveItem           | targetRemoveItem           | runDrupi        |
+| consoleRunCommand   | damagePlayer               | damageTarget               | runSkript       |
+| destroyItemUsed     | extinguishPlayer           | extinguishTarget           | print           |
 [test](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#test)
 ### Variables
 
