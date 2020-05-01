@@ -253,9 +253,9 @@ When a player hits a mob with this item
 ### rightClickMob
 <details>
   <summary><b>Click for explanation</summary>
+  
+**Alias: rightClickEntity** <p>
 When a player right clicks a mob with this item
-
-Alias "rightClickEntity"
 <p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
@@ -280,125 +280,114 @@ When a player right clicks another player with this item
 
 ------
 
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-
 ### mine
+<details>
+  <summary><b>Click for explanation</summary>
 When a player mines a block with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileShoot
+<details>
+  <summary><b>Click for explanation</summary>
 When a player shoots this projectile
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileHitMob
+<details>
+  <summary><b>Click for explanation</summary>
 When this projectile hits a mob
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileHitPlayer
+<details>
+  <summary><b>Click for explanation</summary>
 When this projectile hits a player
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileHitBlock
+<details>
+  <summary><b>Click for explanation</summary>
 When this projectile hits a block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### consume
+<details>
+  <summary><b>Click for explanation</summary>
 When a player eats this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### bowShoot
-When this bow is shot
+<details>
+  <summary><b>Click for explanation</summary>
+When a player shoots this bow
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
 
-
+------
 
 ### blockBreak
+<details>
+  <summary><b>Click for explanation</summary>
 When a player breaks this block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockPlace
+<details>
+  <summary><b>Click for explanation</summary>
 When a player places this block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockHit
+<details>
+  <summary><b>Click for explanation</summary>
 When a player hits this block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockInteract
+<details>
+  <summary><b>Click for explanation</summary>
 When a player interacts with this block (right-clicks it)
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockStep
+<details>
+  <summary><b>Click for explanation</summary>
 When a player steps onto this block (called only when they switch to a new block)
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
 
 # Conditions
 
