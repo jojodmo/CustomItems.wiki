@@ -69,8 +69,8 @@ handlers:
 ### rightClick
 <details>
   <summary><b><b>Click for explanation</summary>
-When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock <p>
-[[Back To Handlers List|testpage#list-of-handlers]]
+When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -79,6 +79,7 @@ When a player right-clicks air or a block with this item. The actions in this ha
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player right-clicks air with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -87,6 +88,7 @@ When a player right-clicks air with this item
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player right-clicks a block with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -95,6 +97,7 @@ When a player right-clicks a block with this item
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -103,6 +106,7 @@ When a player left-clicks air or a block with this item. The actions in this han
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player hits air with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -111,6 +115,7 @@ When a player hits air with this item
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player hits a block with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -138,6 +143,7 @@ handlers:
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
 </details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -164,6 +170,7 @@ handlers:
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
 </details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -193,6 +200,7 @@ handlers:
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
 </details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -201,6 +209,7 @@ If you want, you can check the slot the item is in using the [ifSlot](https://gi
 <details>
   <summary><b>Click for explanation</summary>
 When this item is dropped by a player
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -209,6 +218,7 @@ When this item is dropped by a player
 <details>
   <summary><b>Click for explanation</summary>
 When this item is picked up by a player
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -217,6 +227,7 @@ When this item is picked up by a player
 <details>
   <summary><b>Click for explanation</summary>
 When this item breaks after all durability is gone
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -225,6 +236,7 @@ When this item breaks after all durability is gone
 <details>
   <summary><b>Click for explanation</summary>
 When this item is damaged by being used
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -233,6 +245,7 @@ When this item is damaged by being used
 <details>
   <summary><b>Click for explanation</summary>
 When a player hits a mob with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -243,6 +256,7 @@ When a player hits a mob with this item
 When a player right clicks a mob with this item
 
 Alias "rightClickEntity"
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -252,6 +266,7 @@ Alias "rightClickEntity"
 <details>
   <summary><b>Click for explanation</summary>
 When a player hits another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -260,6 +275,88 @@ When a player hits another player with this item
 <details>
   <summary><b>Click for explanation</summary>
 When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
+### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
+When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -302,7 +399,6 @@ When a player interacts with this block (right-clicks it)
 
 ### blockStep
 When a player steps onto this block (called only when they switch to a new block)
-
 
 # Conditions
 
