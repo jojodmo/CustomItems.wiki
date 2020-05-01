@@ -68,7 +68,7 @@ handlers:
 
 ### rightClick
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b><b>Click for explanation</summary>
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
 </details>
 
@@ -76,7 +76,7 @@ When a player right-clicks air or a block with this item. The actions in this ha
 
 ### rightClickAir
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b><b>Click for explanation</summary>
 When a player right-clicks air with this item
 </details>
 
@@ -84,7 +84,7 @@ When a player right-clicks air with this item
 
 ### rightClickBlock
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b><b>Click for explanation</summary>
 When a player right-clicks a block with this item
 </details>
 
@@ -92,7 +92,7 @@ When a player right-clicks a block with this item
 
 ### leftClick
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b><b>Click for explanation</summary>
 When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
 </details>
 
@@ -100,7 +100,7 @@ When a player left-clicks air or a block with this item. The actions in this han
 
 ### leftClickAir
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b><b>Click for explanation</summary>
 When a player hits air with this item
 </details>
 
@@ -108,7 +108,7 @@ When a player hits air with this item
 
 ### leftClickBlock
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b><b>Click for explanation</summary>
 When a player hits a block with this item
 </details>
 
@@ -117,11 +117,11 @@ When a player hits a block with this item
 
 ### inMainHand
 <details>
-  <summary>Click for explination</summary>
+  <summary><b>Click for explanation</summary>
 Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
-  <summary>Click for example formatting</summary>
+  <summary><u><b>Click for example formatting</summary>
 
 ```yaml
 handlers:
@@ -143,11 +143,11 @@ handlers:
 
 ### inOffHand
 <details>
-  <summary>Click for explination</summary>
+  <summary><b>Click for explanation</summary>
 Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
-  <summary>Click for example formatting</summary>
+  <summary><u><b>Click for example formatting</summary>
 
 ```yaml
 handlers:
@@ -169,11 +169,11 @@ handlers:
 
 ### wearing
 <details>
-  <summary>Click for explination</summary>
+  <summary><b>Click for explanation</summary>
 Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
-  <summary>Click for example formatting</summary>
+  <summary><u><b>Click for example formatting</summary>
 
 ```yaml
 handlers:
@@ -198,7 +198,7 @@ If you want, you can check the slot the item is in using the [ifSlot](https://gi
 
 ### drop
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When this item is dropped by a player
 </details>
 
@@ -206,7 +206,7 @@ When this item is dropped by a player
 
 ### itemPickup
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When this item is picked up by a player
 </details>
 
@@ -214,7 +214,7 @@ When this item is picked up by a player
 
 ### itemBreak
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When this item breaks after all durability is gone
 </details>
 
@@ -222,7 +222,7 @@ When this item breaks after all durability is gone
 
 ### itemDamage
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When this item is damaged by being used
 </details>
 
@@ -230,7 +230,7 @@ When this item is damaged by being used
 
 ### hitMob
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When a player hits a mob with this item
 </details>
 
@@ -238,7 +238,7 @@ When a player hits a mob with this item
 
 ### rightClickMob
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When a player right clicks a mob with this item
 
 Alias "rightClickEntity"
@@ -249,7 +249,7 @@ Alias "rightClickEntity"
 
 ### hitPlayer
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When a player hits another player with this item
 </details>
 
@@ -257,7 +257,7 @@ When a player hits another player with this item
 
 ### rightClickPlayer
 <details>
-  <summary>Click for explanation</summary>
+  <summary><b>Click for explanation</summary>
 When a player right clicks another player with this item
 </details>
 
