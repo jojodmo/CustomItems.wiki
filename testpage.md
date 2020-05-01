@@ -66,6 +66,8 @@ handlers:
         # the rest of action 2 ...
 ```
 
+<details>
+
 ### rightClick
 <details>
   <summary><b><b>Click for explanation</summary>
@@ -301,6 +303,8 @@ When a player interacts with this block (right-clicks it)
 
 ### blockStep
 When a player steps onto this block (called only when they switch to a new block)
+
+</details>
 
 # Conditions
 
