@@ -196,104 +196,73 @@ If you want, you can check the slot the item is in using the [ifSlot](https://gi
 
 ------
 
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explanation</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-
-### 
-
-
-### 
-
-
-
 ### drop
-When a player drops this item
+<details>
+  <summary>Click for explanation</summary>
+When this item is dropped by a player
+</details>
+
+------
 
 ### itemPickup
-When a player picks up this item
+<details>
+  <summary>Click for explanation</summary>
+When this item is picked up by a player
+</details>
+
+------
 
 ### itemBreak
-When this item breaks after after used
+<details>
+  <summary>Click for explanation</summary>
+When this item breaks after all durability is gone
+</details>
+
+------
 
 ### itemDamage
+<details>
+  <summary>Click for explanation</summary>
 When this item is damaged by being used
+</details>
+
+------
 
 ### hitMob
+<details>
+  <summary>Click for explanation</summary>
 When a player hits a mob with this item
+</details>
+
+------
 
 ### rightClickMob
-You can also use "rightClickEntity"
-
+<details>
+  <summary>Click for explanation</summary>
 When a player right clicks a mob with this item
 
+Alias "rightClickEntity"
+</details>
+
+------
+
+
 ### hitPlayer
-When a player hits a player with this item
+<details>
+  <summary>Click for explanation</summary>
+When a player hits another player with this item
+</details>
+
+------
 
 ### rightClickPlayer
+<details>
+  <summary>Click for explanation</summary>
 When a player right clicks another player with this item
+</details>
+
+------
+
 
 ### mine
 When a player mines a block with this item
