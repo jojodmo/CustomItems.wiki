@@ -68,7 +68,7 @@ handlers:
 
 ### rightClick
 <details>
-  <summary>Click for explination</summary>
+  <summary>Click for explanation</summary>
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
 </details>
 
@@ -76,150 +76,53 @@ When a player right-clicks air or a block with this item. The actions in this ha
 
 ### rightClickAir
 <details>
-  <summary>Click for explination</summary>
+  <summary>Click for explanation</summary>
 When a player right-clicks air with this item
 </details>
 
 ------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary>Click for explination</summary>
-When a player right-clicks air with this item
-</details>
-
-------
-
-
 
 ### rightClickBlock
+<details>
+  <summary>Click for explanation</summary>
 When a player right-clicks a block with this item
+</details>
+
+------
 
 ### leftClick
+<details>
+  <summary>Click for explanation</summary>
 When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
+</details>
+
+------
 
 ### leftClickAir
+<details>
+  <summary>Click for explanation</summary>
 When a player hits air with this item
+</details>
+
+------
 
 ### leftClickBlock
+<details>
+  <summary>Click for explanation</summary>
 When a player hits a block with this item
+</details>
+
+------
 
 
 ### inMainHand
-Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions!
+<details>
+  <summary>Click for explination</summary>
+Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary>Click for example formatting</summary>
+
 ```yaml
 handlers:
   inHand:
@@ -233,14 +136,138 @@ handlers:
         action: sendMessage
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
+</details>
+</details>
+
+------
 
 ### inOffHand
-Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this
+<details>
+  <summary>Click for explination</summary>
+Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary>Click for example formatting</summary>
+
+```yaml
+handlers:
+  inOffHand:
+    interval:  20 #run once every 20 ticks (every second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: sendMessage
+        message:  "You'll get this message every half second!"
+      -
+        interval:  5  # run this action every 5th time the handler runs (on every 5th handler interval, or 10 * 5 = 50 ticks = 2.5 seconds
+        action: sendMessage
+        message:  "&cYou'll get this message every 2.5 seconds!"
+```
+</details>
+</details>
+
+------
 
 ### wearing
-Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this.
+<details>
+  <summary>Click for explination</summary>
+Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary>Click for example formatting</summary>
+
+```yaml
+handlers:
+  inOffHand:
+    interval:  400 #run once every 400 ticks (every 20 seconds second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: playerAddEffects
+        effects:
+          -
+           type: "NIGHT_VISION"
+           time: 20 # 20 seconds
+           strength: 1
+           particles: false
+```
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
+</details>
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explanation</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+
+### 
+
+
+### 
+
+
 
 ### drop
 When a player drops this item
