@@ -71,7 +71,7 @@ handlers:
   <summary><b><b>Click for explanation</summary>
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
 
-[[Back To Handlers List|testpage#handlers]]
+[[Back To Handlers List|testpage#list-of-handlers]]
 </details>
 
 ------
