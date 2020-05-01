@@ -68,15 +68,142 @@ handlers:
 
 ### rightClick
 <details>
-  <summary>rightClick explination</summary>
+  <summary>Click for explination</summary>
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
 </details>
 
-### rightClick
-When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
+------
 
 ### rightClickAir
+<details>
+  <summary>Click for explination</summary>
 When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+### rightClickAir
+<details>
+  <summary>Click for explination</summary>
+When a player right-clicks air with this item
+</details>
+
+------
+
+
 
 ### rightClickBlock
 When a player right-clicks a block with this item
