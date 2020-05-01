@@ -1,0 +1,1049 @@
+
+# What are Handlers and Actions?
+
+Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
+
+[Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers) are things that are handled, or things that trigger actions to happen, like `rightClickAir` — when a player right clicks air with this item, or `drop` — when a player drops this item, and lots more!
+
+[Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters) are the things that happen when one of your handlers gets triggered. For example, `sendMessage` — send the player a message, `runConsoleCommand` — run a command from the console, or `damageItemUsed` — damage the item the player used, and many many more!
+
+[Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions) are ways of making sure certain conditions are met before an action runs. For example, `ifHasPermission` — if the player has the given permission, `ifSneaking` — if the player is sneaking, and so many more! You can even use [Operators](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions) in conditions
+
+You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders) to tell the plugin to insert information somewhere. For example, `{player.name}` is replaced with the player's name, and `{player.location.world}` is replaced with the world the player is currently in.
+
+There's also [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters) that let you do things like give actions a certain chance of running (like, make this action run 10% of the time, and make this one run 90% of the time), or giving actions a cooldown (like, only let this action happen every 10 minutes).
+
+Lastly, you can use [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) to store information on items. For example, you could store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond!
+
+You can read more about how you format Handlers, Actions, and Conditions in your item yml files by reading below! There's also a long list of all of the possible handlers, actions, and conditions you can use, which you can scan through to find what you're looking for!
+
+**Make sure you read the examples below to get a good grasp of how to write your own handlers, actions, and conditions!**
+
+# Getting started
+
+This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters). It also has a section on [{placeholders} in messages and commands](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders). For info about some special action parameters (like delays or probability), check out [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters)
+
+For more info about the operators you can use in conditions, check out [Operators in Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions)
+
+For more info about variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
+
+If you want to reference an item (to drop an item, give a player an item, etc.) that isn't a default Minecraft material or CustomItem, just install [ItemBridge](https://polymart.org/resource/4) on your server!
+
+### List of handlers
+[rightClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClick) • [rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) • [rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) • [leftClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClick) • [leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) • [leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) • [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) • [inOffHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inOffHand) • [wearing](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#wearing) • [drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) • [itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) • [itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) • [itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) • [rightClickMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickMob) • [hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) • [rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) • [mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) • [projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) • [projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) • [projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) • [projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) • [consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) • [bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) • [blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) • [blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) • [blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) • [blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) • [blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
+
+### List of conditions
+
+[ifBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifBlockType) • [ifThroughBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifThroughBlockType) • [ifHasPermission](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifHasPermission) • [ifNotHasPermission](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotHasPermission) • [ifHasPermissionRaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifHasPermissionRaw) • [ifNotHasPermissionRaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotHasPermissionRaw) • [ifItemInHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifItemInHand) • [ifItemInOffHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifItemInOffHand) • [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) • [ifWearingFullSet](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWearingFullSet) • [ifPlayerHeadIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerHeadIs) • [ifPlayerChestIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerChestIs) • [ifPlayerLegsAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerLegsAre) • [ifPlayerFeetAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerFeetAre) • [ifItemEnchants](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifItemEnchants) • [ifTargetDistance](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetDistance) • [ifPlayerHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerHealth) • [ifPlayerFoodLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerFoodLevel) • [ifTargetHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetHealth) • [ifTargetFoodLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetFoodLevel) • [ifPlayerHasItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerHasItem) • [ifTargetHasItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetHasItem) • [ifTargetHeadIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetHeadIs) • [ifTargetChestIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetChestIs) • [ifPlayerEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerEXP) • [ifTargetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetEXP) • [ifPlayerLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerLevel) • [ifTargetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetLevel)• [ifTargetLegsAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetLegsAre) • [ifTargetFeetAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetFeetAre) • [ifTargetType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetType) • [ifNotTargetType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotTargetType) • [ifSneaking](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSneaking) • [ifSwimming](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSwimming) • [ifGliding](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifGliding) • [ifFlying](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifFlying) • [ifGamemode](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifGamemode) • [ifWeather](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWeather) • [ifWorldTime](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWorldTime) • [ifWorld](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWorld) • [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX) • [ifPlayerY](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerY) • [ifPlayerZ](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerZ) • [ifPlayerPitch](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerPitch) • [ifPlayerYaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerYaw) • [ifTargetX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetX) • [ifTargetY](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetY) • [ifTargetZ](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetZ) • [ifTargetPitch](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetPitch) • [ifTargetYaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetYaw) • [ifInRegion](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifInRegion) • [ifNotInRegion](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotInRegion) • [ifStatementCombine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifStatementCombine) • [invertIfResult](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#invertIfResult)
+
+### List of actions
+
+[sendMessage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#sendMessage) • [playerRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRunCommand) • [consoleRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consoleRunCommand) • [destroyItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#destroyItemUsed) • [damageItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageItemUsed) • [repairItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#repairItemUsed) • [setItemDisplayName](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setItemDisplayName) • [setItemLore](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setItemLore) • [placeBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#placeBlock) • [setBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setBlockType) • [setThroughBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setThroughBlockType) • [setDrops](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setDrops) • [givePlayerItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#givePlayerItem) • [playerRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveItem) • [giveTargetItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#giveTargetItem) • [targetRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveItem) • [cancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#cancel) • [uncancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#uncancel) • [addFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFood) • [setFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFood) • [addSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addSaturation) • [setSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setSaturation) • [addHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addHealth) • [setHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setHealth) • [damagePlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damagePlayer) • [addFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFireTicks) • [setFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFireTicks) • [extinguishPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishPlayer) • [teleportPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#teleportPlayer) • [playerAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEffect) • [playerRemoveEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEffects) • [playerClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerClearEffects) • [targetAddHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddHealth) • [damageTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageTarget) • [killTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#killTarget) • [targetSetFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetFireTicks) • [extinguishTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishTarget) • [targetAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEffect) • [targetRemoveEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEffect) • [targetClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetClearEffects) • [none](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#none)<br>
+(Experience & Level Actions)<br>
+[playerSetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetLevel) • [playerAddLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddLevels) • [playerRemoveLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveLevels) • [targetSetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetLevel) • [targetAddLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddLevels) • [targetRemoveLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveLevels) • [playerSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetEXP) • [playerAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEXP) • [playerRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEXP) • [targetSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetEXP) • [targetAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEXP) • [targetRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEXP)<br>
+(Special Actions)<br>
+[runActions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runActions) • [runDrupi](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runDrupi) • [runSkript](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runSkript) • [print](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#println)
+
+[test](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#test)
+### Variables
+
+[[my internal link|rightClick]]
+Conditions and actions related to variables aren't listed here. For more info about the actions, conditions, and placeholders related to **variables**, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
+
+# Handlers
+
+The handler is what should happen for your actions to run. For example, we could use the handler `rightClickAir` to run actions when a player right-clicks air
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: # ... (there's a list of possible actions below)
+        # the rest of action 1 ...
+      -
+        action: # ...
+        # the rest of action 2 ...
+```
+
+### rightClick
+<details>
+  <summary>Click to see explination</summary>
+When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
+</details>
+
+### rightClick
+When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
+
+### rightClickAir
+When a player right-clicks air with this item
+
+### rightClickBlock
+When a player right-clicks a block with this item
+
+### leftClick
+When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
+
+### leftClickAir
+When a player hits air with this item
+
+### leftClickBlock
+When a player hits a block with this item
+
+
+### inMainHand
+Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions!
+```yaml
+handlers:
+  inHand:
+    interval:  10 #run once every 10 ticks (every ½ of a second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: sendMessage
+        message:  "You'll get this message every half second!"
+      -
+        interval:  5  # run this action every 5th time the handler runs (on every 5th handler interval, or 10 * 5 = 50 ticks = 2.5 seconds
+        action: sendMessage
+        message:  "&cYou'll get this message every 2.5 seconds!"
+```
+
+### inOffHand
+Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this
+
+### wearing
+Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this.
+
+If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
+
+### drop
+When a player drops this item
+
+### itemPickup
+When a player picks up this item
+
+### itemBreak
+When this item breaks after after used
+
+### itemDamage
+When this item is damaged by being used
+
+### hitMob
+When a player hits a mob with this item
+
+### rightClickMob
+You can also use "rightClickEntity"
+
+When a player right clicks a mob with this item
+
+### hitPlayer
+When a player hits a player with this item
+
+### rightClickPlayer
+When a player right clicks another player with this item
+
+### mine
+When a player mines a block with this item
+
+### projectileShoot
+When a player shoots this projectile
+
+### projectileHitMob
+When this projectile hits a mob
+
+### projectileHitPlayer
+When this projectile hits a player
+
+### projectileHitBlock
+When this projectile hits a block
+
+### consume
+When a player eats this item
+
+### bowShoot
+When this bow is shot
+
+
+
+### blockBreak
+When a player breaks this block
+
+### blockPlace
+When a player places this block
+
+### blockHit
+When a player hits this block
+
+### blockInteract
+When a player interacts with this block (right-clicks it)
+
+### blockStep
+When a player steps onto this block (called only when they switch to a new block)
+
+# Conditions
+
+Conditions are optional. For each action, you can add one or more conditions. The action will only run if your conditions are satisfied.
+
+For example, let's make it so that when a player right-clicks air with this item (the handler `rightClickAir`), the first action will run only if they right-clicked a **diamond block** or **gold block**, and the second action will run only if they have the permission "customitems.action.superPlayer" 
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+      -
+        ifBlockTypes: # if the block type is a diamond block or a gold block
+          - "minecraft:DIAMOND_BLOCK"
+          - "minecraft:GOLD_BLOCK"
+        action: # ...
+        # ... the rest of action 1 ...
+      -
+        ifHasPerission: "superPlayer" # if the player has the permission customitems.action.superPlayer
+        action: # ...
+        # ... the rest action 2 ...
+```
+
+
+### ifBlockType
+**Alias: ifBlockTypes**<br>
+**string or string list** — if the block type is (one of)
+
+### ifThroughBlockType
+**Alias: ifThroughBlock**<br>
+**string or string list** — if the block selected was selected through (one of) the following transparent blocks. For example, when right-clicking dirt at the bottom of water, `ifBlockType` will succeed if you list dirt, and `ifThroughBlockType` will succeed if you list water
+
+### ifHasPermission
+**string** — if the player has the permission. Automatically prefixed with "customitems.action." For example, "useMyItem" will require the permission "customitems.action.useMyItem"
+
+### ifNotHasPermission
+**string** — if the player doesn't have the permission. Automatically prefixed like *ifHasPermission*
+
+
+
+### ifHasPermissionRaw
+**string** — if the player has the permission, not prefixed
+
+
+
+### ifNotHasPermissionRaw
+**string** — if the player doesn't have the permission, not prefixed
+
+
+
+### ifItemInHand
+**Alias: ifItemsInHand**<br>
+**string or string list** — if the item in the player's hand is (one of)
+
+### ifItemInOffHand
+**Alias: ifItemsInOffHand**<br>
+**string or string list** — if the item in the player's off hand is (one of)
+
+### ifSlot
+**Alias: ifSlotUsed**<br>
+**string or string list** — if the equipment slot that was used is one of these. You can use the following slots: "HAND", "OFF_HAND", "HEAD", "CHEST", "LEGS", and "FEET". You can also use placeholders here!
+
+```yaml
+ifSlot: # if this action was run by an item that is either...
+  - "HEAD" # on the player's head, or...
+  - "OFF_HAND" # in their off hand, or...
+  - "{variable.mySlotToCheck}" # in the slot name stored in the "mySlotToCheck variable"
+```
+
+
+### ifWearingFullSet
+**string or string list** - if the player is wearing a full set of this armor category
+
+
+### ifPlayerHeadIs
+**string or string list** — if the player is wearing this on their head — set this to "nothing" to require the player wears nothing in this slot
+
+### ifPlayerChestIs
+**string or string list** — if the player is wearing this on their chest — set this to "nothing" to require the player wears nothing in this slot
+
+### ifPlayerLegsAre
+**string or string list** — if the player is wearing this on their legs — set this to "nothing" to require the player wears nothing in this slot
+
+### ifPlayerFeetAre
+**string or string list** — if the player is wearing this on their feet — set this to "nothing" to require the player wears nothing in this slot
+
+
+### ifItemEnchants
+**map of enchantments** — if the item in the player's hand has the given enchantments. Formatted like this:
+
+```yml
+ifItemEnchants:
+  # Only run if the item has the fortune enchantment at a level ABOVE 1
+  "minecraft:FORTUNE": "> 1"
+
+  # AND Only run if the item has a silk touch enchantment at a level LESS THAN OR EQUAL TO 2
+  "minecraft:SILK_TOUCH": "<= 2"
+
+  # AND Only run if the item has a sharpness enchantment at level 0 (doesn't have the enchantment)
+  "minecraft:SHARPNESS": "= 0"
+```
+
+### ifTargetDistance
+**string** — if the player is this distance away from the target. You can use the same operators like in **ifItemEnchants**, like
+
+```yml
+ifTargetDistance: "< 5" # less than five blocks away
+```
+
+### ifPlayerHealth
+**string** — if the player has this amount of health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in **ifItemEnchants**, like
+
+```yml
+ifPlayerHealth: ">= 8" # at least 8 half-hearts (4 hearts)
+```
+
+### ifPlayerFoodLevel
+**string** — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in ** ifPlayerHealth**, like
+
+```yml
+ifPlayerFoodLevel: "< 20" # less than 20 half-hunger (anything less than the normal full hunger bar)
+```
+
+### ifTargetHealth
+**string** — if the target has this health, measured in HALF-HEARTS (20 is the normal max health). You can use the same operators like in ** ifPlayerHealth**
+
+
+### ifTargetFoodLevel
+**string** — if the player has this food-level, measured in HALVES (20 is the normal max food level). You can use the same operators like in **ifPlayerFoodLevel**
+
+### ifPlayerEXP
+**string** - if the player has this much TOTAL EXPERIENCE (doesn't reset when the player levels up). You can use the same operators like in **ifPlayerHealth**
+
+### ifTargetEXP
+**string** - if the target has this much TOTAL EXPERIENCE (doesn't reset when the player levels up). You can use the same operators like in ** ifTargetHealth**
+
+### ifPlayerLevel
+**string** - if the player has this many EXPERIENCE LEVELS. You can use the same operators like in **ifPlayerHealth**
+
+### ifTargetLevel
+**string** - if the target has this many EXPERIENCE LEVELS. You can use the same operators like in **ifTargetHealth**
+
+### ifPlayerHasItem
+**Alias: ifPlayerHasItems**<br>
+**string or string list** — if the player has (one of these) this items in their inventory
+
+### ifTargetHasItem
+**Alias: ifTargetHasItems**<br>
+**string or string list** — if the target has (one of these) this items in their inventory
+
+
+### ifTargetHeadIs
+**string or string list** — if the target entity is wearing this on their head — set this to "nothing" to require the target entity wears nothing in this slot
+
+### ifTargetChestIs
+**string or string list** — if the target entity is wearing this on their chest — set this to "nothing" to require the target entity wears nothing in this slot
+
+### ifTargetLegsAre
+**string or string list** — if the target entity is wearing this on their legs — set this to "nothing" to require the target entity wears nothing in this slot
+
+### ifTargetFeetAre
+**string or string list** — if the target entity is wearing this on their feet — set this to "nothing" to require the target entity wears nothing in this slot
+
+
+### ifTargetType
+**Alias: ifTargetTypes**<br>
+**string or string list** — if the target's entity type is (one of)
+
+### ifNotTargetType
+**Alias: ifNotTargetTypes**<br>
+**string or string list** — if the target's entity type is not (one of)
+
+### ifSneaking
+**true/false** — if the player is sneaking
+
+### ifSwimming
+**true/false** — if the player is swimming
+
+### ifGliding
+**true/false** — if the player is gliding (with an elytra, for example)
+
+### ifFlying
+**true/false** — if the player is flying (flying in creative or with a /fly command, for example)
+
+### ifGamemode
+**Alias: ifGamemodes**<br>
+**string or string list** — if the player's Game Mode is (one of)
+
+### ifWeather
+**string or string list** — if the the weather in the player's world is this (or one of these, in the case of a list). You can use "rain", "thunder", or "clear"
+
+```yaml
+ifWeather: "clear" # if the weather in the player's world is clear
+```
+
+```yaml
+ifWeather:
+  - "rain" # if the weather in the player's world is rain ...
+  - "thunder" # ... or thunder
+```
+
+### ifWorldTime
+**string** — if the time in the player's world is this. You can use placeholders in this condition!
+
+In Minecraft, time can be anywhere between 0 and 23999. You can check out [this page on the Minecraft Wiki](https://minecraft.gamepedia.com/Day-night_cycle#24-hour_Minecraft_day) for more info about the day-night cycle and what each time means.
+
+For example:
+
+```yaml
+ifWorldTime: "<= 6000" # if it's before time 6000 (noon)
+ifWorldTime: ">= 13000" # if it's after time 13000 (night)
+ifWorldTime: "between 13188 and 22812" # if it's between 13188 and 22812 (when monsters naturally spawn in clear weather)
+```
+
+### ifWorld
+**Alias: ifWorlds**<br>
+**string or string list** — if the player's current world is (one of)
+
+### ifPlayerX
+**number or placeholder** — if the player's current X position is this. Operators are allowed! For example,
+
+```yaml
+ifPlayerX: "> 5000" # if the player's current X position is greater than 5,000
+ifPlayerY: ">= {target.location.y}" # if the player's Y position is higher than the target's Y position 
+ifPlayerZ: "< {variable.MY_VARIABLE}" # if the player's current Z position is less than the variable in MY_VARIABLE. you can learn more about variables here on the wiki!
+```
+
+### ifPlayerY
+**number or placeholder** — if the player's current Y position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifPlayerZ
+**number or placeholder** — if the player's current Z position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifPlayerPitch
+**number or placeholder** — if the player's current pitch is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifPlayerYaw
+**number or placeholder** — if the player's current yaw is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifTargetX
+**number or placeholder** — if the target's current X position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifTargetY
+**number or placeholder** — if the target's current Y position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifTargetZ
+**number or placeholder** — if the target's current Z position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifTargetPitch
+**number or placeholder** — if the target's current pitch is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifTargetYaw
+**number or placeholder** — if the target's current yaw is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifInRegion
+**Alias: ifInRegions**<br>
+**string or string list** — if the player is currently in (one of) the World Guard Regions
+
+### ifNotInRegion
+**Alias: ifNotInRegion**<br>
+**string or string list** — if the player is not currently in (one of) the World Guard Regions
+
+## Special Conditions
+
+### ifStatementCombine
+**SPECIAL PARAMETER**<br>
+**string** — How the if statements should be combined. "**AND**" to make sure all conditions are satisfied, or "**OR**" to run as long as one or more of the conditions is satisfied, no matter whether or not the other conditions are satisfied.
+
+You can also use "**XOR**" to run the action only if exactly one statement is true — if multiple are true, or none are true, the action will not run with "**XOR**".
+
+Default is "**AND**"
+
+
+### invertIfResult
+**SPECIAL PARAMETER**<br>
+**boolean (true/false)** — Inverts the result of your if statements. If your action would normally not run, and you set this to true, your action will run. If your action normally would run, and you set this to true, your action will not run.
+
+Default is **false**
+
+## Operators in Conditions
+
+You can use all of the following operators in conditions: `=`, `>`, `>=` (greater than or equal to), `<`, `<=` (less than or equal to), `between X and Y` (will satisfy the condition if the value is between X and Y)
+
+For example:
+
+```yaml
+ifPlayerLevel: "= 1"
+ifPlayerX: "< 0"
+ifPlayerY: "> 64"
+ifPlayerZ: ">= 0"
+
+ifPlayerYaw: "between 0 and 180"
+```
+
+# Actions and Parameters
+__bolded__ parameters are __required__
+
+Actions are what actually do things when players interact with custom items
+
+For example, let's make it so that when a player right-clicks air with this item (the handler `rightClickAir`), they get teleported to the location x: 0, y: 0, z: 0 in "world". We'll do this using the [teleportPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#teleportplayer) action
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+      - # make sure you have all of the indenting correct!
+        action: teleportPlayer
+
+        world: "world" # this is REQUIRED because it's bolded in the action reference
+        x: 0 # this is REQUIRED because it's bolded in the action reference
+        y: 0 # this is REQUIRED because it's bolded in the action reference
+        z: 0 # this is REQUIRED because it's bolded in the action reference
+        
+        method: "set" # this is NOT required because it's NOT bolded in the action reference
+        bringToTop: true # this is NOT required because it's NOT bolded in the action reference. However, we want to change the default behavior of this action (if you look at the action reference, by default bringToTop is false)
+      -
+        action: # you can put a second action here, if you like
+      -
+        action: # you can put a third action here, and so on...
+```
+
+Here is a list of all actions. Remember, __bolded__ parameters are __required__
+
+### sendMessage
+**Alias: sendMessages**<br>
+Send message(s) to the player
+
+__message__ — string or string list<br>
+prefix — boolean (default true)
+
+### playerRunCommand
+**Alias: playerRunCommands**<br>
+Force the player to run command(s)
+
+__command__ — string or string list
+
+### consoleRunCommand
+**Alias: consoleRunCommands**<br>
+Force the console to run command(s)
+
+__command__ — string or string list
+
+### destroyItemUsed
+Destroy the item in the player's hand
+
+amount — integer (default 1, use -1 to remove all items of the same type)
+
+### damageItemUsed
+Damage the item in the player's hand
+
+amount — integer (default 1)
+
+### repairItemUsed
+Repair the item in the player's hand
+
+amount - integer (default 1)
+
+### setItemDisplayName
+Set the name of the item that the player used. You can use {placeholders} and &color codes.
+
+__name__ - string
+
+### setItemLore
+Set the lore of the item that the player used. You can use {placeholders} and &color codes.
+
+__lore__ - list of strings
+
+### placeBlock
+Place a block on the clicked block. Setting "force": true to make it so that the block will be placed regardless of whether or not the player has permission to build
+
+__type__ — string<br>
+force — true/false (default: false)
+
+
+### setBlockType
+Set the clicked block to type. Set "force": true to make it so that the block will be set regardless of whether or not the player has permission to build
+
+__type__ — string<br>
+force — true/false (default: false)
+
+
+You can also specify a radius in `setBlockType`, to set all blocks in that radius to __type__. Just set `xRadius`, `yRadius`, and/or `zRadius`:
+
+```yml
+ifBlockType: "minecraft:DIRT"
+action: setBlockType
+type: "minecraft:GRASS"
+
+xRadius: 5
+yRadius: 1
+zRadius: 5
+```
+
+### setThroughBlockType
+Set the type of the block that was clicked through. For example, if you have
+
+```yaml
+ifThroughBlockType:
+  - "minecraft:WATER"
+action: setThroughBlockType
+type: "minecraft:ICE"
+```
+
+Then whenever a player right-clicks through water, the water will turn into ice. If the player is on the surface of the water, `setBlockType` would set the block type at the bottom of the water, whereas `setThroughBlockType` will set the block type on the surface of the water
+
+__type__ — string
+
+### setDrops
+Set the items to drop. 
+
+__item__ — (alas: items) string or string list, or a map of the item and the amount
+
+For example, this will drop three diamonds, 4 CustomItems with the ID myCustomItem, and 1 apple:
+
+```yaml
+action: setDrops
+items:
+  "minecraft:DIAMOND": 3
+  "minecraft:APPLE": 1
+  "myCustomItem": 4
+```
+
+And this will drop 1 diamond, 1 apple, and 1 CustomItem with the ID myCustomItem
+```yaml
+action: setDrops
+# Notice how this is now a "list" because each item has a "-" before it, and there's no number after the item
+items:
+  - "minecraft:DIAMOND"
+  - "minecraft:APPLE"
+  - "myCustomItem"
+```
+
+### givePlayerItem
+Give the player the specified item. 
+
+__type__ — string<br>
+amount — integer (default 1)
+
+### playerRemoveItem
+Remove the specified item from the player's inventory. 
+
+__type__ — string<br>
+amount — integer (default all items)
+
+### giveTargetItem
+Give the target the specified item. 
+
+__type__ — string<br>
+amount — integer (default 1)
+
+### targetRemoveItem
+Remove the specified item from the target's inventory. 
+
+__type__ — string<br>
+amount — integer (default all items)
+
+### cancel
+Cancel what just happened. 
+
+(no parameters)
+
+### uncancel
+Uncancel what just happened. 
+
+(no parameter)
+
+### addFood
+Adds food to the player
+
+__amount__ — integer
+
+
+
+### setFood
+Sets the food of the player
+
+__amount__ — integer
+
+### addSaturation
+Adds saturation to the player
+
+__amount__ — integer
+
+### setSaturation
+Sets the saturation of the player
+
+__amount__ — integer
+
+### addHealth
+Adds health to the player in half-hearts. 
+
+__amount__ — integer
+
+### setHealth
+Sets the health of the player in half-hearts
+
+__amount__ — integer
+
+### damagePlayer
+Damages the player in half-hearts. 
+
+__amount__ — integer
+
+### addFireTicks
+Adds to the number of ticks the player is on fire
+
+__ticks__ — integer
+
+### setFireTicks
+Sets the number of ticks the player is on fire
+
+__ticks__ — integer
+
+### extinguishPlayer
+Extinguishes the player
+
+(no parameters)
+
+### playerAddEXP
+Give experience points to the player
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerRemoveEXP
+Remove experience points from the player
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerSetEXP
+Set the total number of experience points the player has
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetAddEXP
+Give experience points to the target
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetRemoveEXP
+Remove experience points from the target
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetSetEXP
+Set the total number of experience points the target has
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerAddLevels
+Give levels to the player
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerRemoveLevels
+Remove levels from the player
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### playerSetLevel
+Set the total number of levels the player has
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetAddLevels
+Give levels to the target
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetRemoveLevels
+Remove levels from the target
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### targetSetLevel
+Set the total number of levels the target has
+
+__amount__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+
+### teleportPlayer
+Teleport the player. 
+
+__world__ — string<br>
+__locationX__ — decimal<br>
+__locationY__ — decimal<br>
+__locationZ__ — decimal<br>
+function — string ("set" or "add" to the player's location. Default is "set")<br>
+bringToSurface — boolean (default false)
+
+### playerAddEffect
+**Alias: playerAddEffects**<br>
+Add potion effect(s) to the player. 
+
+__effect__ — potion(s) see [Referencing Potions](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#referencing-potions)
+
+Example:
+```yaml
+action: playerAddEffects
+effects:
+  -
+    type: "NIGHT_VISION"
+    time: 20 # 20 seconds
+    strength: 1
+    particles: false
+  -
+    type: # another potion effect, if you want...
+```
+
+### playerRemoveEffects
+Remove the potion effects from the player. 
+
+__effect__ — string or string list
+
+### playerClearEffects
+Remove all potion effects from the player (no parameters)
+
+### playerPlaySound
+Play a sound effect to the player
+
+__sound__ - string or string list
+
+
+### targetAddHealth
+Adds health to the target in half-hearts. 
+
+__amount__ — integer
+
+### targetSetHealth
+Sets the health of the target in half-hearts. 
+
+__amount__ — integer
+
+### damageTarget
+Damages the target in half-hearts
+
+__amount__ — integer
+
+### killTarget
+Kills the target. (no parameters)
+
+### despawnTarget
+Despawns the target. (no parameters)
+
+### targetAddFireTicks
+Adds to the number of ticks the target is on fire
+
+__ticks__ — integer
+
+### targetSetFireTicks
+Sets the number of ticks the target is on fire
+
+__ticks__ — integer
+
+### extinguishTarget
+Extinguishes the target. (no parameters)
+
+### teleportTarget
+Teleport the target
+
+__world__ — string<br>
+__locationX__ — decimal<br>
+__locationY__ — decimal<br>
+__locationZ__ — decimal<br>
+function — string ("set" or "add" to the target's location. Default is "set")<br>
+bringToSurface — boolean (default false)
+
+### targetAddEffect
+**Alias: targetAddEffects**<br>
+Add potion effects to the target
+
+__effect__ — potion(s) see [Referencing Potions](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#referencing-potions)
+
+### targetRemoveEffect
+**Alias: targetRemoveEffects**<br>
+Remove the potion effects from the target
+
+__effect__ — string or string list
+
+### targetClearEffects
+Remove all potion effects from the target. (no parameters)
+
+### println
+Print something to the console. Useful for debugging your actions
+
+__message__ - string or string list
+
+### none
+runs no action. (no parameter)
+
+### runActions
+Special action that runs more actions. 
+
+__actions__ — action list
+
+### runDrupi
+Special action that calls a Drupi event with the specified ID.
+
+__actionID__ — string or string list — the id(s) of the actions to run in the drupi script. Listen for onCustomItemsHandle and check event.getActionID()
+
+### runSkript
+Special action that runs Skript code with the specified ID
+
+__actionID__ — string or string list — the id(s) of the actions to run in the Skript files
+
+
+## Special Action Parameters
+**Valid for every action**
+
+### probability
+**decimal between 0 and 1 (default 1.0)**
+<br>the probability that this action will run. For example, set this to 0.7 to have your action run 70% of the time, and not run the other 30% of the time. Set it to 0.025 to have your action run 2.5% of the time, and not the other 97.5% of the time.
+
+**probability** and **relativeProbability** do very different things — read **relativeProbability** just below this for some more info!
+
+### relativeProbability
+**number (default none)**
+<br>the RELATIVE probability that this action will run, and it looks at the other actions in the action list. If you have a list of actions, and you give each of them "relativeProbability: 1", then each one of them will have the same chance of running, and exactly one will run. If you set this to "10" for one action and "1" for ten other actions, then the action with "10" will have a 50% chance of running while the other actions will each have a 5% (1 in 20) chance of running. 
+
+If you don't set this for an action in an action list, then that action will run. Here's an example:
+
+```yaml
+actions:
+  -
+    action: sendMessage
+    message: "You will always get this message, and you have a 10% chance of getting a diamond, and a 90% chance of getting iron"
+    # There's no "relativeProbability", so this action will always run!
+    # If you want, you can also set "relativeProbability: -1" to do this
+    # more explicitly, and the action will always run.
+  -
+    action: givePlayerItem
+    type: "minecraft:DIAMOND"
+    # There's a 10 in 100 chance this will run
+    relativeProbability: 10
+  -
+    action: givePlayerItem
+    type: "minecraft:IRON_INGOT" 
+    # There's a 90 in 100 chance this will run
+    relativeProbability: 90
+```
+
+On the other hand, if you had used `probability` in this instance, a player would get diamond 10% of the time AND they would get iron 90% of the time. There's actually a 9% chance the player would get both iron and a diamond, and a 9% chance the player would get neither.
+
+`relativeProbability` ensures that **exactly** one of the actions will run. So, there is a 10% chance the player would get a diamond OR a 90% chance the player would get iron. There's no chance they would get both or neither.
+
+The `relativeProbability`s don't have to add up to exactly 100 — the plugin accounts for whatever you set them to. So, if you set one `relativeProbability` to 109 and another `relativeProbability` to 12, then one of the actions will run 109 in 109 + 12 = 121 times, and the other will run 12 in 121 times
+
+### delay
+**number (default 0)**
+<br>the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
+
+### runInterval
+number (default 1)
+<br>number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
+
+### cooldown
+number (default 0)
+<br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
+
+### elseActions
+formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+
+### notRunIntervalActions
+formatted like "actions", run if the run interval isn't met
+
+### notProbabilityActions
+formatted like "actions", run if either the probability or relativeProbability isn't met
+
+### Notes
+- **runInterval** is evaluated AFTER **probability** and **relativeProbability**. Also, the current interval resets on server restarts (for now)
+
+# Message and Command Placeholders
+In messages and commands, the following things are placeholders that are automatically replaced.
+
+**{player}** is replaced with the player's name
+
+**{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{player.health / 2} hearts" would turn into "10 hearts"
+
+**{player.exp}** replaced with the total number of **experience points** the player has (This doesn't reset on level up or down)
+
+**{player.level}** replaced with the total number of **Levels** the player has
+
+**{block.location.world}, {block.location.x}, {block.location.y}, {block.location.z}** are respectively replaced with the world, x component, y component, and z component of the clicked block's location
+
+**{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
+
+**{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
+
+**{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
+
+**{target.exp}** replaced with the total number of **experience points** the target has (This doesn't reset on level up or down)
+
+**{target.level}** replaced with the total number of **Levels** the target has
+
+**{random.number from X to Y}** is replaced with a random integer number between X and Y. For example, {random.number from 0 to 64} will automatically be replaced with some random number between 0 and 64, inclusive. Keep in mind that this number will be randomly chosen every time.
+
+[**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
+
+**{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
+
+**Note**: If you want to get something to not act like a placeholder, you need to escape it with backslashes. For example, `\{not a placeholder\}` will turn into `{not a placeholder}`. BE CAREFUL doing this in your item yml files! You may need to do `\\{not a placeholder\\}` if you're using double quotes like `"\\{this\\}"`
+
+This also works in the actions "teleportPlayer" and "teleportTarget":
+
+```yml
+action: teleportPlayer
+
+# It's important to put the quotation marks
+# around the placeholders
+world: "{target.location.world}"
+locationX: "{target.location.x}"
+locationY: "{target.location.y}"
+locationZ: "{target.location.z}"
+``` 
+
+You can also do math in all of the number placeholders like `{player.location.x}` and `{target.location.x}`! Just use one of `+ - * /`, like this:
+
+```yml
+action: sendMessages
+messages:
+  - "Hey there, {player}!"
+  - "Your y position is {player.location.y}!"
+  - "If we add five to that, we get {player.location.y + 5}!"
+  - "If we multiply it by two, we get {player.location.y * 2}"
+  - "If we divide by three, we get {player.location.y / 3}!"
+```
+
+Additionally, you can round numbers using the `round <decimal points>` operator:
+
+If the player's x location were 712.572, then `{player.location.x round 0}` would be 713, `{player.location.x round 1}` would be 712.6, and `{player.location.x round 2}` would be 712.57
+
+## Nested Placeholders
+
+You can nest placeholders and do operations using multiple placeholders, too! However, you can only ever do an operation using two things at a time. **curly braces are like parentheses in math** — the things 'deeper' in curly braces get evaluated first:<br>
+{10 + {2 * 2}} = {10 + 4} = __14__, but {{10 + 2} * 2} = {12 * 2} = __24__
+
+For example, if you wanted to compute `x + y + z`, you would need to do either `{x + {y + z}}` or `{x + {y + z}}`. If you instead try to do `{x + y + z}`, **the placeholder won't work**
+
+Let's say that:<br>
+a * b = __x__<br>
+c * d = __y__<br>
+__x + y = _z___
+
+So, if we wanted to compute (a * b) + (c * d), we would need to use `{{a * b} + {c * d}}`, because on the first pass, the placeholder will be computed to `{x + y}`, and then, this will be evaluated to just `z`
+
+However, If we didn't have the outside curly braces, and instead tried to do `{a * b} + {c * d}`, then this would just evaluate to `x + y`, and this would be the final message that we get!
+
+Now, what if we want to compute (a * b) + (c * d) + e, rounded to 2 decimal points?
+
+1. We could use `{{a * b} + {c * d}}` from above to get the (a * b) + (c * d) part.
+2. Now, we want to also add `e` to this, so we can add another set of curly braces around it and add e: `{e + {{a * b} + {c * d}}}`. This gives us (a * b) + (c * d) + e
+3. Lastly, we want to round this to 2 decimal points, so we could add another set of curly braces: `{{e + {{a * b} + {c * d}}} round 2}`. This gives us (a * b) + (c * d) + e, rounded to 2 decimal points!
+
+Make sure you have all of the curly braces in the right places! If you had misplaced some curly braces and used `{{{e + a} * {b + c}} * {d round 2}}` instead, this would give you (e + a) * (b + c) * (d rounded to 2 decimal points), which is not what we wanted!
+
+Here's a few more examples:
+
+```yml
+action: sendMessages
+messages:
+   - "10 + 10 = {10 + 10}" # will print "10 + 10 = 20"
+   - "10 * 10 * 10" = {10 * {10 * 10}}" # will print "10 * 10 * 10 = 1000"
+   - "{{10 / 9} round 1}" # will print "1.1" (1.11111, rounded to 1 decimal place)
+   - "if we multiply your coordinates, we get {player.location.x * {player.location.y * player.location.z}}" # will print the product of the player's x, y, and z coordinates
+   - "{{10 + 10} + {10 + 10}}" # will print "40"
+   - "{{{location.x + {location.y + location.z}} / 10} round 2}" # will print whatever (x + y + z) / 10 is, with 2 decimal points
+
+   - "20 * 20 = {{10 + 10} * {10 + 10}}" # will print "20 * 20 = 4000"
+   - "20 * 20 =  {10 + 10} * {10 + 10} " # will print "20 * 20 = 20 * 20"
+   - "20 * 20 =   10 + 10  * {10 + 10} " # will print "20 * 20 = 10 + 10 + 20"
+```
