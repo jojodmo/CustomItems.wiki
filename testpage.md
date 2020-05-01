@@ -47,7 +47,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 [test](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#test)
 ### Variables
 
-[[my internal link|rightClick]]
+[[my internal link|testpage#rightClick]]
 Conditions and actions related to variables aren't listed here. For more info about the actions, conditions, and placeholders related to **variables**, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
 # Handlers
