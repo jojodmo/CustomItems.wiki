@@ -1,5 +1,3 @@
-
-
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -53,12 +51,12 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 
 |                 |                  |                     |                    |              |                |
 |-----------------|------------------|---------------------|--------------------|--------------|----------------|
-| [rightClick](testpage#rightClick)      | [rightClickAir](testpage#rightClickAir)    | [rightClickBlock](testpage#rightClickBlock)     | [leftClick](testpage#leftClick)          | [leftClickAir](testpage#leftClickAir) | [leftClickBlock](testpage#leftClickBlock) |
-| [inMainHand](testpage#inMainHand)      | [inOffHand](testpage#inOffHand)        | inInventory (WIP)   | [wearing](testpage#wearing)            | [drop](testpage#drop)         | [itemPickup](testpage#itemPickup)     |
-| [itemBreak](testpage#itemBreak)       | [itemDamage](testpage#itemDamage)       | [mine](testpage#mine)                | [consume](testpage#consume)            |              |                |
-| [hitMob](testpage#hitMob)          | [rightClickMob](testpage#rightClickMob)    | [hitPlayer](testpage#hitPlayer)           | [rightClickPlayer](testpage#rightClickPlayer)   |              |                |
-| [projectileShoot](testpage#projectileShoot) | [projectileHitMob](testpage#projectileHitMob) | [projectileHitPlayer](testpage#projectileHitPlayer) | [projectileHitBlock](testpage#projectileHitBlock) | [bowShoot](testpage#bowShoot)     |                |
-| [blockBreak](testpage#blockBreak)      | [blockPlace](testpage#blockPlace)       | [blockHit](testpage#blockHit)           | [blockInteract](testpage#blockInteract)      | [blockStep](testpage#blockStep)    |                |
+| [rightClick](Handlers-and-Actions#rightClick)      | [rightClickAir](Handlers-and-Actions#rightClickAir)    | [rightClickBlock](Handlers-and-Actions#rightClickBlock)     | [leftClick](Handlers-and-Actions#leftClick)          | [leftClickAir](Handlers-and-Actions#leftClickAir) | [leftClickBlock](Handlers-and-Actions#leftClickBlock) |
+| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | inInventory (WIP)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
+| [itemBreak](Handlers-and-Actions#itemBreak)       | [itemDamage](Handlers-and-Actions#itemDamage)       | [mine](Handlers-and-Actions#mine)                | [consume](Handlers-and-Actions#consume)            |              |                |
+| [hitMob](Handlers-and-Actions#hitMob)          | [rightClickMob](Handlers-and-Actions#rightClickMob)    | [hitPlayer](Handlers-and-Actions#hitPlayer)           | [rightClickPlayer](Handlers-and-Actions#rightClickPlayer)   |              |                |
+| [projectileShoot](Handlers-and-Actions#projectileShoot) | [projectileHitMob](Handlers-and-Actions#projectileHitMob) | [projectileHitPlayer](Handlers-and-Actions#projectileHitPlayer) | [projectileHitBlock](Handlers-and-Actions#projectileHitBlock) | [bowShoot](Handlers-and-Actions#bowShoot)     |                |
+| [blockBreak](Handlers-and-Actions#blockBreak)      | [blockPlace](Handlers-and-Actions#blockPlace)       | [blockHit](Handlers-and-Actions#blockHit)           | [blockInteract](Handlers-and-Actions#blockInteract)      | [blockStep](Handlers-and-Actions#blockStep)    |                |
 ```
 ```
 
@@ -68,20 +66,20 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 
 |                            |                    |                              |                    |                               |
 |----------------------------|--------------------|------------------------------|--------------------|-------------------------------|
-|   [ifGamemode](testpage#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](testpage#ifItemEnchants)     | [ifPlayerHasItem](testpage#ifPlayerHasItem)   |
-| [ifTargetType](testpage#ifTargetType)               | [ifNotTargetType](testpage#ifNotTargetType)    |                              | [ifTargetDistance](testpage#ifTargetDistance)   | [ifTargetHasItem](testpage#ifTargetHasItem)   |
-| [ifItemInHand](testpage#ifItemInHand)   | [ifItemInOffHand](testpage#ifItemInOffHand)  |                              | [ifInRegion](testpage#ifInRegion)         | [ifNotInRegion](testpage#ifNotInRegion)  |
-| ifCrawling (Needs Section) | [ifFlying](testpage#ifFlying) | [ifGliding](testpage#ifGliding)  | [ifSneaking](testpage#ifSneaking)   | [ifSwimming](testpage#ifSwimming)   |
-| [ifPlayerHeadIs](testpage#ifPlayerHeadIs)             | [ifPlayerChestIs](testpage#ifPlayerChestIs)    | [ifPlayerLegsAre](testpage#ifPlayerLegsAre) | [ifPlayerFeetAre](testpage#ifPlayerFeetAre)    |                               |
-| [ifTargetHeadIs](testpage#ifTargetHeadIs)  | [ifTargetChestIs](testpage#ifTargetChestIs)    | [ifTargetLegsAre](testpage#ifTargetLegsAre)  | [ifTargetFeetAre](testpage#ifTargetFeetAre)    |                               |
-| [ifHasPermission](testpage#ifHasPermission)            | [ifHasPermissionRaw](testpage#ifHasPermissionRaw) |                              | [ifNotHasPermission](testpage#ifNotHasPermission) | [ifNotHasPermissionRaw](testpage#ifNotHasPermissionRaw)         |
-| [ifWeather](testpage#ifWeather)  | [ifWorldTime](testpage#ifWorldTime) | [ifWorld](testpage#ifWorld)  |                    |  |
-| [ifPlayerEXP](testpage#ifPlayerEXP) |   [ifPlayerLevel](testpage#ifPlayerLevel)     |      | [ifTargetEXP](testpage#ifTargetEXP) | [ifTargetLevel](testpage#ifTargetLevel)                 |
-| [ifPlayerHealth](testpage#ifPlayerHealth)             | [ifPlayerFoodLevel](testpage#ifPlayerFoodLevel)  |                              | [ifTargetHealth](testpage#ifTargetHealth)     | [ifTargetFoodLevel](testpage#ifTargetFoodLevel)             |
-| [ifPlayerX](testpage#ifPlayerX)   | [ifPlayerY](testpage#ifPlayerY)         | [ifPlayerZ](testpage#ifPlayerZ)                   | [ifPlayerYaw](testpage#ifPlayerYaw)         | [ifPlayerPitch](testpage#ifPlayerPitch)                |
-| [ifTargetX](testpage#ifTargetX)                  | [ifTargetY](testpage#ifTargetY)           | [ifTargetZ](testpage#ifTargetZ)  | [ifTargetYaw](testpage#ifTargetYaw)  | [ifTargetPitch](testpage#ifTargetPitch)    |
-| [ifStatementCombine](testpage#ifStatementCombine)         |    |   [invertIfResult](testpage#invertIfResult)              |      |           |
-|     [ifSlot](testpage#ifSlot)  | [ifWearingFullSet](testpage#ifWearingFullSet)   |      |  [ifBlockType](testpage#ifBlockType)   | [ifThroughBlockType](testpage#ifThroughBlockType) |
+|   [ifGamemode](Handlers-and-Actions#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](Handlers-and-Actions#ifItemEnchants)     | [ifPlayerHasItem](Handlers-and-Actions#ifPlayerHasItem)   |
+| [ifTargetType](Handlers-and-Actions#ifTargetType)               | [ifNotTargetType](Handlers-and-Actions#ifNotTargetType)    |                              | [ifTargetDistance](Handlers-and-Actions#ifTargetDistance)   | [ifTargetHasItem](Handlers-and-Actions#ifTargetHasItem)   |
+| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  |
+| ifCrawling (Needs Section) | [ifFlying](Handlers-and-Actions#ifFlying) | [ifGliding](Handlers-and-Actions#ifGliding)  | [ifSneaking](Handlers-and-Actions#ifSneaking)   | [ifSwimming](Handlers-and-Actions#ifSwimming)   |
+| [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
+| [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
+| [ifHasPermission](Handlers-and-Actions#ifHasPermission)            | [ifHasPermissionRaw](Handlers-and-Actions#ifHasPermissionRaw) |                              | [ifNotHasPermission](Handlers-and-Actions#ifNotHasPermission) | [ifNotHasPermissionRaw](Handlers-and-Actions#ifNotHasPermissionRaw)         |
+| [ifWeather](Handlers-and-Actions#ifWeather)  | [ifWorldTime](Handlers-and-Actions#ifWorldTime) | [ifWorld](Handlers-and-Actions#ifWorld)  |                    |  |
+| [ifPlayerEXP](Handlers-and-Actions#ifPlayerEXP) |   [ifPlayerLevel](Handlers-and-Actions#ifPlayerLevel)     |      | [ifTargetEXP](Handlers-and-Actions#ifTargetEXP) | [ifTargetLevel](Handlers-and-Actions#ifTargetLevel)                 |
+| [ifPlayerHealth](Handlers-and-Actions#ifPlayerHealth)             | [ifPlayerFoodLevel](Handlers-and-Actions#ifPlayerFoodLevel)  |                              | [ifTargetHealth](Handlers-and-Actions#ifTargetHealth)     | [ifTargetFoodLevel](Handlers-and-Actions#ifTargetFoodLevel)             |
+| [ifPlayerX](Handlers-and-Actions#ifPlayerX)   | [ifPlayerY](Handlers-and-Actions#ifPlayerY)         | [ifPlayerZ](Handlers-and-Actions#ifPlayerZ)                   | [ifPlayerYaw](Handlers-and-Actions#ifPlayerYaw)         | [ifPlayerPitch](Handlers-and-Actions#ifPlayerPitch)                |
+| [ifTargetX](Handlers-and-Actions#ifTargetX)                  | [ifTargetY](Handlers-and-Actions#ifTargetY)           | [ifTargetZ](Handlers-and-Actions#ifTargetZ)  | [ifTargetYaw](Handlers-and-Actions#ifTargetYaw)  | [ifTargetPitch](Handlers-and-Actions#ifTargetPitch)    |
+| [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
+|     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |      |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
 
 ```
 ```
@@ -90,27 +88,27 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 
 | Actions             | Player Actions             | Target Actions             | Special Actions |
 |---------------------|----------------------------|----------------------------|-----------------|
-| [sendMessage](testpage#sendMessage)         | [givePlayerItem](testpage#givePlayerItem)             | [giveTargetItem](testpage#giveTargetItem)             | [runActions](testpage#runActions)      |
-| [playerRunCommand](testpage#playerRunCommand)    | [playerRemoveItem](testpage#playerRemoveItem)           | [targetRemoveItem](testpage#targetRemoveItem)           | [runDrupi](testpage#runDrupi)        |
-| [consoleRunCommand](testpage#consoleRunCommand)   | [damagePlayer](testpage#damagePlayer)               |  [damageTarget](testpage#damageTarget)               | [runSkript](testpage#runSkript)       |
-| [destroyItemUsed](testpage#destroyItemUsed)     | [extinguishPlayer](testpage#extinguishPlayer)           | [extinguishTarget](testpage#extinguishTarget)           |  [print](testpage#println)           |
-| [damageItemUsed](testpage#damageItemUsed)     | [teleportPlayer](testpage#teleportPlayer)             | [teleportTarget](testpage#teleportTarget)             |                 |
-| [repairItemUsed](testpage#repairItemUsed)      |  [playerAddEffect](testpage#playerAddEffect)            | [targetAddEffect](testpage#targetAddEffect)            |                 |
-| [setItemDisplayName](testpage#setItemDisplayName)  | [playerRemoveEffects](testpage#playerRemoveEffects)        | [targetRemoveEffect](testpage#targetRemoveEffect)         |                 |
-| [setItemLore](testpage#setItemLore)         | [playerClearEffects](testpage#playerClearEffects)         | [targetClearEffects](testpage#targetClearEffects)          |                 |
-| [placeBlock](testpage#placeBlock)          | [addHealth](testpage#addHealth)                  | [targetAddHealth](testpage#targetAddHealth)            |                 |
-| [setBlockType](testpage#setBlockType)        | [setHealth](testpage#setHealth)                  | [targetSetHealth](testpage#targetSetHealth)            |                 |
-| [setThroughBlockType](testpage#setThroughBlockType) | [addFireTicks](testpage#addFireTicks)              | [targetAddFireTicks](testpage#targetAddFireTicks)         |                 |
-| [setDrops](testpage#setDrops)           |                            | [despawnTarget](testpage#despawnTarget)              |                 |
-| [cancel](testpage#cancel)              |                            | [killTarget](testpage#killTarget)                 |                 |
-| [uncancel](testpage#uncancel)            |                            |                            |                 |
-| [addFood](testpage#addFood)             | **Player Exp & Level Actions** | **Target Exp & Level Actions** |                 |
-| [setFood](testpage#setFood)             | [playerSetLevel](testpage#playerSetLevel)             | [targetSetLevel](testpage#targetSetLevel)             |                 |
-| [addSaturation](testpage#addSaturation)       | [playerAddLevels](testpage#playerAddLevels)            | [targetAddLevels](testpage#targetAddLevels)            |                 |
-| [setSaturation](testpage#setSaturation)       | [playerRemoveLevels](testpage#playerRemoveLevels)         | [targetRemoveLevels](testpage#targetRemoveLevels)         |                 |
-| [playerPlaySound](testpage#playerPlaySound)           | [playerSetEXP](testpage#playerSetEXP)               | [targetSetEXP](testpage#targetSetEXP)               |                 |
-| [none](testpage#none)                | [playerAddEXP](testpage#playerAddEXP)               | [targetAddEXP](testpage#targetAddEXP)               |                 |
-|                     | [playerRemoveEXP](testpage#playerRemoveEXP)            | [targetRemoveEXP](testpage#targetRemoveEXP)            |                 |
+| [sendMessage](Handlers-and-Actions#sendMessage)         | [givePlayerItem](Handlers-and-Actions#givePlayerItem)             | [giveTargetItem](Handlers-and-Actions#giveTargetItem)             | [runActions](Handlers-and-Actions#runActions)      |
+| [playerRunCommand](Handlers-and-Actions#playerRunCommand)    | [playerRemoveItem](Handlers-and-Actions#playerRemoveItem)           | [targetRemoveItem](Handlers-and-Actions#targetRemoveItem)           | [runDrupi](Handlers-and-Actions#runDrupi)        |
+| [consoleRunCommand](Handlers-and-Actions#consoleRunCommand)   | [damagePlayer](Handlers-and-Actions#damagePlayer)               |  [damageTarget](Handlers-and-Actions#damageTarget)               | [runSkript](Handlers-and-Actions#runSkript)       |
+| [destroyItemUsed](Handlers-and-Actions#destroyItemUsed)     | [extinguishPlayer](Handlers-and-Actions#extinguishPlayer)           | [extinguishTarget](Handlers-and-Actions#extinguishTarget)           |  [print](Handlers-and-Actions#println)           |
+| [damageItemUsed](Handlers-and-Actions#damageItemUsed)     | [teleportPlayer](Handlers-and-Actions#teleportPlayer)             | [teleportTarget](Handlers-and-Actions#teleportTarget)             |                 |
+| [repairItemUsed](Handlers-and-Actions#repairItemUsed)      |  [playerAddEffect](Handlers-and-Actions#playerAddEffect)            | [targetAddEffect](Handlers-and-Actions#targetAddEffect)            |                 |
+| [setItemDisplayName](Handlers-and-Actions#setItemDisplayName)  | [playerRemoveEffects](Handlers-and-Actions#playerRemoveEffects)        | [targetRemoveEffect](Handlers-and-Actions#targetRemoveEffect)         |                 |
+| [setItemLore](Handlers-and-Actions#setItemLore)         | [playerClearEffects](Handlers-and-Actions#playerClearEffects)         | [targetClearEffects](Handlers-and-Actions#targetClearEffects)          |                 |
+| [placeBlock](Handlers-and-Actions#placeBlock)          | [addHealth](Handlers-and-Actions#addHealth)                  | [targetAddHealth](Handlers-and-Actions#targetAddHealth)            |                 |
+| [setBlockType](Handlers-and-Actions#setBlockType)        | [setHealth](Handlers-and-Actions#setHealth)                  | [targetSetHealth](Handlers-and-Actions#targetSetHealth)            |                 |
+| [setThroughBlockType](Handlers-and-Actions#setThroughBlockType) | [addFireTicks](Handlers-and-Actions#addFireTicks)              | [targetAddFireTicks](Handlers-and-Actions#targetAddFireTicks)         |                 |
+| [setDrops](Handlers-and-Actions#setDrops)           |                            | [despawnTarget](Handlers-and-Actions#despawnTarget)              |                 |
+| [cancel](Handlers-and-Actions#cancel)              |                            | [killTarget](Handlers-and-Actions#killTarget)                 |                 |
+| [uncancel](Handlers-and-Actions#uncancel)            |                            |                            |                 |
+| [addFood](Handlers-and-Actions#addFood)             | **Player Exp & Level Actions** | **Target Exp & Level Actions** |                 |
+| [setFood](Handlers-and-Actions#setFood)             | [playerSetLevel](Handlers-and-Actions#playerSetLevel)             | [targetSetLevel](Handlers-and-Actions#targetSetLevel)             |                 |
+| [addSaturation](Handlers-and-Actions#addSaturation)       | [playerAddLevels](Handlers-and-Actions#playerAddLevels)            | [targetAddLevels](Handlers-and-Actions#targetAddLevels)            |                 |
+| [setSaturation](Handlers-and-Actions#setSaturation)       | [playerRemoveLevels](Handlers-and-Actions#playerRemoveLevels)         | [targetRemoveLevels](Handlers-and-Actions#targetRemoveLevels)         |                 |
+| [playerPlaySound](Handlers-and-Actions#playerPlaySound)           | [playerSetEXP](Handlers-and-Actions#playerSetEXP)               | [targetSetEXP](Handlers-and-Actions#targetSetEXP)               |                 |
+| [none](Handlers-and-Actions#none)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
+|                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            |                 |
 |                     |                            |                            |                 |
 ```
 ```
@@ -139,7 +137,7 @@ handlers:
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -148,7 +146,7 @@ When a player right-clicks air or a block with this item. The actions in this ha
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player right-clicks air with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -157,7 +155,7 @@ When a player right-clicks air with this item
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player right-clicks a block with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -166,7 +164,7 @@ When a player right-clicks a block with this item
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -175,7 +173,7 @@ When a player left-clicks air or a block with this item. The actions in this han
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player hits air with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -184,7 +182,7 @@ When a player hits air with this item
 <details>
   <summary><b><b>Click for explanation</summary>
 When a player hits a block with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -212,7 +210,7 @@ handlers:
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
 </details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -239,7 +237,7 @@ handlers:
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
 </details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -269,7 +267,7 @@ handlers:
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
 </details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -278,7 +276,7 @@ If you want, you can check the slot the item is in using the [ifSlot](https://gi
 <details>
   <summary><b>Click for explanation</summary>
 When this item is dropped by a player
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -287,7 +285,7 @@ When this item is dropped by a player
 <details>
   <summary><b>Click for explanation</summary>
 When this item is picked up by a player
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -296,7 +294,7 @@ When this item is picked up by a player
 <details>
   <summary><b>Click for explanation</summary>
 When this item breaks after all durability is gone
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -305,7 +303,7 @@ When this item breaks after all durability is gone
 <details>
   <summary><b>Click for explanation</summary>
 When this item is damaged by being used
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -314,7 +312,7 @@ When this item is damaged by being used
 <details>
   <summary><b>Click for explanation</summary>
 When a player hits a mob with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -325,7 +323,7 @@ When a player hits a mob with this item
   
 **Alias: rightClickEntity** <p>
 When a player right clicks a mob with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -335,7 +333,7 @@ When a player right clicks a mob with this item
 <details>
   <summary><b>Click for explanation</summary>
 When a player hits another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -344,7 +342,7 @@ When a player hits another player with this item
 <details>
   <summary><b>Click for explanation</summary>
 When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -353,7 +351,7 @@ When a player right clicks another player with this item
 <details>
   <summary><b>Click for explanation</summary>
 When a player mines a block with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -362,7 +360,7 @@ When a player mines a block with this item
 <details>
   <summary><b>Click for explanation</summary>
 When a player shoots this projectile
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -371,7 +369,7 @@ When a player shoots this projectile
 <details>
   <summary><b>Click for explanation</summary>
 When this projectile hits a mob
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -380,7 +378,7 @@ When this projectile hits a mob
 <details>
   <summary><b>Click for explanation</summary>
 When this projectile hits a player
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -389,7 +387,7 @@ When this projectile hits a player
 <details>
   <summary><b>Click for explanation</summary>
 When this projectile hits a block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -398,7 +396,7 @@ When this projectile hits a block
 <details>
   <summary><b>Click for explanation</summary>
 When a player eats this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -407,7 +405,7 @@ When a player eats this item
 <details>
   <summary><b>Click for explanation</summary>
 When a player shoots this bow
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -416,7 +414,7 @@ When a player shoots this bow
 <details>
   <summary><b>Click for explanation</summary>
 When a player breaks this block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -425,7 +423,7 @@ When a player breaks this block
 <details>
   <summary><b>Click for explanation</summary>
 When a player places this block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -434,7 +432,7 @@ When a player places this block
 <details>
   <summary><b>Click for explanation</summary>
 When a player hits this block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -443,7 +441,7 @@ When a player hits this block
 <details>
   <summary><b>Click for explanation</summary>
 When a player interacts with this block (right-clicks it)
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -452,7 +450,7 @@ When a player interacts with this block (right-clicks it)
 <details>
   <summary><b>Click for explanation</summary>
 When a player steps onto this block (called only when they switch to a new block)
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|testpage#list-of-handlers]]</u><<<<<<<<<<<<
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
 ------
@@ -1229,7 +1227,7 @@ formatted like "actions", run if either the probability or relativeProbability i
 # Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced.
 
-**{player}** is replaced with the player's name
+**{player}** OR **{player.name}** is replaced with the player's name
 
 **{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{player.health / 2} hearts" would turn into "10 hearts"
 
@@ -1242,6 +1240,12 @@ In messages and commands, the following things are placeholders that are automat
 **{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
 
 **{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
+
+**{player.food}** is replaced with the players food
+
+**{target.name}** is replaced with the targets name
+
+**{target.type}** is replaced with the targets type
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
