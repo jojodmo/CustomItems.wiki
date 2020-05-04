@@ -1,5 +1,3 @@
-
-
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -21,8 +19,20 @@ You can read more about how you format Handlers, Actions, and Conditions in your
 **Make sure you read the examples below to get a good grasp of how to write your own handlers, actions, and conditions!**
 
 # Getting started
+<details>
+  <summary><b><b>Click to view getting started</summary>
+<p>This page has three main sections  
+<ul>
+<li>Handlers</li>
+<li>Conditions</li>
+<li>Actions</li>
+</ul>
+<p>It also has other sections
+<ul>
+<li><a href="https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders">{placeholders}</a> for use in messages and commands.</li>
+<li><a href="https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters">Special action parameters</a> for things like delays or probability.</li>
+</ul>
 
-This page has three sections — [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers), [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions), and [Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters). It also has a section on [{placeholders} in messages and commands](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders). For info about some special action parameters (like delays or probability), check out [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters)
 
 For more info about the operators you can use in conditions, check out [Operators in Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions)
 
@@ -30,22 +40,80 @@ For more info about variables, check out the [Variables](https://github.com/jojo
 
 If you want to reference an item (to drop an item, give a player an item, etc.) that isn't a default Minecraft material or CustomItem, just install [ItemBridge](https://polymart.org/resource/4) on your server!
 
+</details>
+
+```
+```
+
 ### List of handlers
-[rightClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClick) • [rightClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickAir) • [rightClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickBlock) • [leftClick](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClick) • [leftClickAir](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickAir) • [leftClickBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#leftClickBlock) • [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) • [inOffHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inOffHand) • [wearing](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#wearing) • [drop](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#drop) • [itemPickup](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemPickup) • [itemBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemBreak) • [itemDamage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#itemDamage) • [hitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitMob) • [rightClickMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickMob) • [hitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#hitPlayer) • [rightClickPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#rightClickPlayer) • [mine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#mine) • [projectileShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileShoot) • [projectileHitMob](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitMob) • [projectileHitPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitPlayer) • [projectileHitBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#projectileHitBlock) • [consume](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consume) • [bowShoot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#bowShoot) • [blockBreak](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockBreak) • [blockPlace](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockPlace) • [blockHit](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockHit) • [blockInteract](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockInteract) • [blockStep](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#blockStep)
+
+
+
+|                 |                  |                     |                    |              |                |
+|-----------------|------------------|---------------------|--------------------|--------------|----------------|
+| [rightClick](Handlers-and-Actions#rightClick)      | [rightClickAir](Handlers-and-Actions#rightClickAir)    | [rightClickBlock](Handlers-and-Actions#rightClickBlock)     | [leftClick](Handlers-and-Actions#leftClick)          | [leftClickAir](Handlers-and-Actions#leftClickAir) | [leftClickBlock](Handlers-and-Actions#leftClickBlock) |
+| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | inInventory (WIP)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
+| [itemBreak](Handlers-and-Actions#itemBreak)       | [itemDamage](Handlers-and-Actions#itemDamage)       | [mine](Handlers-and-Actions#mine)                | [consume](Handlers-and-Actions#consume)            |              |                |
+| [hitMob](Handlers-and-Actions#hitMob)          | [rightClickMob](Handlers-and-Actions#rightClickMob)    | [hitPlayer](Handlers-and-Actions#hitPlayer)           | [rightClickPlayer](Handlers-and-Actions#rightClickPlayer)   |              |                |
+| [projectileShoot](Handlers-and-Actions#projectileShoot) | [projectileHitMob](Handlers-and-Actions#projectileHitMob) | [projectileHitPlayer](Handlers-and-Actions#projectileHitPlayer) | [projectileHitBlock](Handlers-and-Actions#projectileHitBlock) | [bowShoot](Handlers-and-Actions#bowShoot)     |                |
+| [blockBreak](Handlers-and-Actions#blockBreak)      | [blockPlace](Handlers-and-Actions#blockPlace)       | [blockHit](Handlers-and-Actions#blockHit)           | [blockInteract](Handlers-and-Actions#blockInteract)      | [blockStep](Handlers-and-Actions#blockStep)    |                |
+```
+```
+
 
 ### List of conditions
 
-[ifBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifBlockType) • [ifThroughBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifThroughBlockType) • [ifHasPermission](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifHasPermission) • [ifNotHasPermission](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotHasPermission) • [ifHasPermissionRaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifHasPermissionRaw) • [ifNotHasPermissionRaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotHasPermissionRaw) • [ifItemInHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifItemInHand) • [ifItemInOffHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifItemInOffHand) • [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) • [ifWearingFullSet](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWearingFullSet) • [ifPlayerHeadIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerHeadIs) • [ifPlayerChestIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerChestIs) • [ifPlayerLegsAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerLegsAre) • [ifPlayerFeetAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerFeetAre) • [ifItemEnchants](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifItemEnchants) • [ifTargetDistance](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetDistance) • [ifPlayerHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerHealth) • [ifPlayerFoodLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerFoodLevel) • [ifTargetHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetHealth) • [ifTargetFoodLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetFoodLevel) • [ifPlayerHasItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerHasItem) • [ifTargetHasItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetHasItem) • [ifTargetHeadIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetHeadIs) • [ifTargetChestIs](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetChestIs) • [ifPlayerEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerEXP) • [ifTargetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetEXP) • [ifPlayerLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerLevel) • [ifTargetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetLevel)• [ifTargetLegsAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetLegsAre) • [ifTargetFeetAre](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetFeetAre) • [ifTargetType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetType) • [ifNotTargetType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotTargetType) • [ifSneaking](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSneaking) • [ifSwimming](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSwimming) • [ifGliding](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifGliding) • [ifFlying](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifFlying) • [ifGamemode](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifGamemode) • [ifWeather](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWeather) • [ifWorldTime](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWorldTime) • [ifWorld](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifWorld) • [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX) • [ifPlayerY](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerY) • [ifPlayerZ](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerZ) • [ifPlayerPitch](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerPitch) • [ifPlayerYaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerYaw) • [ifTargetX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetX) • [ifTargetY](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetY) • [ifTargetZ](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetZ) • [ifTargetPitch](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetPitch) • [ifTargetYaw](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifTargetYaw) • [ifInRegion](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifInRegion) • [ifNotInRegion](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifNotInRegion) • [ifStatementCombine](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifStatementCombine) • [invertIfResult](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#invertIfResult)
+
+|                            |                    |                              |                    |                               |
+|----------------------------|--------------------|------------------------------|--------------------|-------------------------------|
+|   [ifGamemode](Handlers-and-Actions#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](Handlers-and-Actions#ifItemEnchants)     | [ifPlayerHasItem](Handlers-and-Actions#ifPlayerHasItem)   |
+| [ifTargetType](Handlers-and-Actions#ifTargetType)               | [ifNotTargetType](Handlers-and-Actions#ifNotTargetType)    |                              | [ifTargetDistance](Handlers-and-Actions#ifTargetDistance)   | [ifTargetHasItem](Handlers-and-Actions#ifTargetHasItem)   |
+| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  |
+| ifCrawling (Needs Section) | [ifFlying](Handlers-and-Actions#ifFlying) | [ifGliding](Handlers-and-Actions#ifGliding)  | [ifSneaking](Handlers-and-Actions#ifSneaking)   | [ifSwimming](Handlers-and-Actions#ifSwimming)   |
+| [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
+| [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
+| [ifHasPermission](Handlers-and-Actions#ifHasPermission)            | [ifHasPermissionRaw](Handlers-and-Actions#ifHasPermissionRaw) |                              | [ifNotHasPermission](Handlers-and-Actions#ifNotHasPermission) | [ifNotHasPermissionRaw](Handlers-and-Actions#ifNotHasPermissionRaw)         |
+| [ifWeather](Handlers-and-Actions#ifWeather)  | [ifWorldTime](Handlers-and-Actions#ifWorldTime) | [ifWorld](Handlers-and-Actions#ifWorld)  |                    |  |
+| [ifPlayerEXP](Handlers-and-Actions#ifPlayerEXP) |   [ifPlayerLevel](Handlers-and-Actions#ifPlayerLevel)     |      | [ifTargetEXP](Handlers-and-Actions#ifTargetEXP) | [ifTargetLevel](Handlers-and-Actions#ifTargetLevel)                 |
+| [ifPlayerHealth](Handlers-and-Actions#ifPlayerHealth)             | [ifPlayerFoodLevel](Handlers-and-Actions#ifPlayerFoodLevel)  |                              | [ifTargetHealth](Handlers-and-Actions#ifTargetHealth)     | [ifTargetFoodLevel](Handlers-and-Actions#ifTargetFoodLevel)             |
+| [ifPlayerX](Handlers-and-Actions#ifPlayerX)   | [ifPlayerY](Handlers-and-Actions#ifPlayerY)         | [ifPlayerZ](Handlers-and-Actions#ifPlayerZ)                   | [ifPlayerYaw](Handlers-and-Actions#ifPlayerYaw)         | [ifPlayerPitch](Handlers-and-Actions#ifPlayerPitch)                |
+| [ifTargetX](Handlers-and-Actions#ifTargetX)                  | [ifTargetY](Handlers-and-Actions#ifTargetY)           | [ifTargetZ](Handlers-and-Actions#ifTargetZ)  | [ifTargetYaw](Handlers-and-Actions#ifTargetYaw)  | [ifTargetPitch](Handlers-and-Actions#ifTargetPitch)    |
+| [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
+|     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |      |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
+
+```
+```
 
 ### List of actions
 
-[sendMessage](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#sendMessage) • [playerRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRunCommand) • [consoleRunCommand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#consoleRunCommand) • [destroyItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#destroyItemUsed) • [damageItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageItemUsed) • [repairItemUsed](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#repairItemUsed) • [setItemDisplayName](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setItemDisplayName) • [setItemLore](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setItemLore) • [placeBlock](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#placeBlock) • [setBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setBlockType) • [setThroughBlockType](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setThroughBlockType) • [setDrops](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setDrops) • [givePlayerItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#givePlayerItem) • [playerRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveItem) • [giveTargetItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#giveTargetItem) • [targetRemoveItem](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveItem) • [cancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#cancel) • [uncancel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#uncancel) • [addFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFood) • [setFood](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFood) • [addSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addSaturation) • [setSaturation](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setSaturation) • [addHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addHealth) • [setHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setHealth) • [damagePlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damagePlayer) • [addFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#addFireTicks) • [setFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#setFireTicks) • [extinguishPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishPlayer) • [teleportPlayer](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#teleportPlayer) • [playerAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEffect) • [playerRemoveEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEffects) • [playerClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerClearEffects) • [targetAddHealth](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddHealth) • [damageTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#damageTarget) • [killTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#killTarget) • [targetSetFireTicks](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetFireTicks) • [extinguishTarget](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#extinguishTarget) • [targetAddEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEffect) • [targetRemoveEffect](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEffect) • [targetClearEffects](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetClearEffects) • [none](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#none)<br>
-(Experience & Level Actions)<br>
-[playerSetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetLevel) • [playerAddLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddLevels) • [playerRemoveLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveLevels) • [targetSetLevel](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetLevel) • [targetAddLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddLevels) • [targetRemoveLevels](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveLevels) • [playerSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerSetEXP) • [playerAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerAddEXP) • [playerRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#playerRemoveEXP) • [targetSetEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetSetEXP) • [targetAddEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetAddEXP) • [targetRemoveEXP](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#targetRemoveEXP)<br>
-(Special Actions)<br>
-[runActions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runActions) • [runDrupi](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runDrupi) • [runSkript](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runSkript) • [print](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#println)
-
+| Actions             | Player Actions             | Target Actions             | Special Actions |
+|---------------------|----------------------------|----------------------------|-----------------|
+| [sendMessage](Handlers-and-Actions#sendMessage)         | [givePlayerItem](Handlers-and-Actions#givePlayerItem)             | [giveTargetItem](Handlers-and-Actions#giveTargetItem)             | [runActions](Handlers-and-Actions#runActions)      |
+| [playerRunCommand](Handlers-and-Actions#playerRunCommand)    | [playerRemoveItem](Handlers-and-Actions#playerRemoveItem)           | [targetRemoveItem](Handlers-and-Actions#targetRemoveItem)           | [runDrupi](Handlers-and-Actions#runDrupi)        |
+| [consoleRunCommand](Handlers-and-Actions#consoleRunCommand)   | [damagePlayer](Handlers-and-Actions#damagePlayer)               |  [damageTarget](Handlers-and-Actions#damageTarget)               | [runSkript](Handlers-and-Actions#runSkript)       |
+| [destroyItemUsed](Handlers-and-Actions#destroyItemUsed)     | [extinguishPlayer](Handlers-and-Actions#extinguishPlayer)           | [extinguishTarget](Handlers-and-Actions#extinguishTarget)           |  [print](Handlers-and-Actions#println)           |
+| [damageItemUsed](Handlers-and-Actions#damageItemUsed)     | [teleportPlayer](Handlers-and-Actions#teleportPlayer)             | [teleportTarget](Handlers-and-Actions#teleportTarget)             |                 |
+| [repairItemUsed](Handlers-and-Actions#repairItemUsed)      |  [playerAddEffect](Handlers-and-Actions#playerAddEffect)            | [targetAddEffect](Handlers-and-Actions#targetAddEffect)            |                 |
+| [setItemDisplayName](Handlers-and-Actions#setItemDisplayName)  | [playerRemoveEffects](Handlers-and-Actions#playerRemoveEffects)        | [targetRemoveEffect](Handlers-and-Actions#targetRemoveEffect)         |                 |
+| [setItemLore](Handlers-and-Actions#setItemLore)         | [playerClearEffects](Handlers-and-Actions#playerClearEffects)         | [targetClearEffects](Handlers-and-Actions#targetClearEffects)          |                 |
+| [placeBlock](Handlers-and-Actions#placeBlock)          | [addHealth](Handlers-and-Actions#addHealth)                  | [targetAddHealth](Handlers-and-Actions#targetAddHealth)            |                 |
+| [setBlockType](Handlers-and-Actions#setBlockType)        | [setHealth](Handlers-and-Actions#setHealth)                  | [targetSetHealth](Handlers-and-Actions#targetSetHealth)            |                 |
+| [setThroughBlockType](Handlers-and-Actions#setThroughBlockType) | [addFireTicks](Handlers-and-Actions#addFireTicks)              | [targetAddFireTicks](Handlers-and-Actions#targetAddFireTicks)         |                 |
+| [setDrops](Handlers-and-Actions#setDrops)           |                            | [despawnTarget](Handlers-and-Actions#despawnTarget)              |                 |
+| [cancel](Handlers-and-Actions#cancel)              |                            | [killTarget](Handlers-and-Actions#killTarget)                 |                 |
+| [uncancel](Handlers-and-Actions#uncancel)            |                            |                            |                 |
+| [addFood](Handlers-and-Actions#addFood)             | **Player Exp & Level Actions** | **Target Exp & Level Actions** |                 |
+| [setFood](Handlers-and-Actions#setFood)             | [playerSetLevel](Handlers-and-Actions#playerSetLevel)             | [targetSetLevel](Handlers-and-Actions#targetSetLevel)             |                 |
+| [addSaturation](Handlers-and-Actions#addSaturation)       | [playerAddLevels](Handlers-and-Actions#playerAddLevels)            | [targetAddLevels](Handlers-and-Actions#targetAddLevels)            |                 |
+| [setSaturation](Handlers-and-Actions#setSaturation)       | [playerRemoveLevels](Handlers-and-Actions#playerRemoveLevels)         | [targetRemoveLevels](Handlers-and-Actions#targetRemoveLevels)         |                 |
+| [playerPlaySound](Handlers-and-Actions#playerPlaySound)           | [playerSetEXP](Handlers-and-Actions#playerSetEXP)               | [targetSetEXP](Handlers-and-Actions#targetSetEXP)               |                 |
+| [none](Handlers-and-Actions#none)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
+|                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            |                 |
+|                     |                            |                            |                 |
+```
+```
 ### Variables
+
 
 Conditions and actions related to variables aren't listed here. For more info about the actions, conditions, and placeholders related to **variables**, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
@@ -66,26 +134,68 @@ handlers:
 ```
 
 ### rightClick
+<details>
+  <summary><b><b>Click for explanation</summary>
 When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### rightClickAir
+<details>
+  <summary><b><b>Click for explanation</summary>
 When a player right-clicks air with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### rightClickBlock
+<details>
+  <summary><b><b>Click for explanation</summary>
 When a player right-clicks a block with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### leftClick
+<details>
+  <summary><b><b>Click for explanation</summary>
 When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### leftClickAir
+<details>
+  <summary><b><b>Click for explanation</summary>
 When a player hits air with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### leftClickBlock
+<details>
+  <summary><b><b>Click for explanation</summary>
 When a player hits a block with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 
 ### inMainHand
-Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions!
+<details>
+  <summary><b>Click for explanation</summary>
+Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary><u><b>Click for example formatting</summary>
+
 ```yaml
 handlers:
   inHand:
@@ -99,78 +209,252 @@ handlers:
         action: sendMessage
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
+</details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### inOffHand
-Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this
+<details>
+  <summary><b>Click for explanation</summary>
+Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary><u><b>Click for example formatting</summary>
+
+```yaml
+handlers:
+  inOffHand:
+    interval:  20 #run once every 20 ticks (every second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: sendMessage
+        message:  "You'll get this message every half second!"
+      -
+        interval:  5  # run this action every 5th time the handler runs (on every 5th handler interval, or 10 * 5 = 50 ticks = 2.5 seconds
+        action: sendMessage
+        message:  "&cYou'll get this message every 2.5 seconds!"
+```
+</details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### wearing
-Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. Check out the [inMainHand](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#inMainHand) handler above for more info on formatting this.
+<details>
+  <summary><b>Click for explanation</summary>
+Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary><u><b>Click for example formatting</summary>
+
+```yaml
+handlers:
+  inOffHand:
+    interval:  400 #run once every 400 ticks (every 20 seconds second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: playerAddEffects
+        effects:
+          -
+           type: "NIGHT_VISION"
+           time: 20 # 20 seconds
+           strength: 1
+           particles: false
+```
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
+</details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### drop
-When a player drops this item
+<details>
+  <summary><b>Click for explanation</summary>
+When this item is dropped by a player
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### itemPickup
-When a player picks up this item
+<details>
+  <summary><b>Click for explanation</summary>
+When this item is picked up by a player
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### itemBreak
-When this item breaks after after used
+<details>
+  <summary><b>Click for explanation</summary>
+When this item breaks after all durability is gone
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### itemDamage
+<details>
+  <summary><b>Click for explanation</summary>
 When this item is damaged by being used
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### hitMob
+<details>
+  <summary><b>Click for explanation</summary>
 When a player hits a mob with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### rightClickMob
-You can also use "rightClickEntity"
-
+<details>
+  <summary><b>Click for explanation</summary>
+  
+**Alias: rightClickEntity** <p>
 When a player right clicks a mob with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
 
 ### hitPlayer
-When a player hits a player with this item
+<details>
+  <summary><b>Click for explanation</summary>
+When a player hits another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### rightClickPlayer
+<details>
+  <summary><b>Click for explanation</summary>
 When a player right clicks another player with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### mine
+<details>
+  <summary><b>Click for explanation</summary>
 When a player mines a block with this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileShoot
+<details>
+  <summary><b>Click for explanation</summary>
 When a player shoots this projectile
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileHitMob
+<details>
+  <summary><b>Click for explanation</summary>
 When this projectile hits a mob
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileHitPlayer
+<details>
+  <summary><b>Click for explanation</summary>
 When this projectile hits a player
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### projectileHitBlock
+<details>
+  <summary><b>Click for explanation</summary>
 When this projectile hits a block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### consume
+<details>
+  <summary><b>Click for explanation</summary>
 When a player eats this item
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### bowShoot
-When this bow is shot
+<details>
+  <summary><b>Click for explanation</summary>
+When a player shoots this bow
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
 
-
+------
 
 ### blockBreak
+<details>
+  <summary><b>Click for explanation</summary>
 When a player breaks this block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockPlace
+<details>
+  <summary><b>Click for explanation</summary>
 When a player places this block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockHit
+<details>
+  <summary><b>Click for explanation</summary>
 When a player hits this block
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockInteract
+<details>
+  <summary><b>Click for explanation</summary>
 When a player interacts with this block (right-clicks it)
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
 
 ### blockStep
+<details>
+  <summary><b>Click for explanation</summary>
 When a player steps onto this block (called only when they switch to a new block)
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
 
 # Conditions
 
