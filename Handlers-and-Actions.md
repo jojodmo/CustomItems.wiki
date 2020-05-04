@@ -1227,7 +1227,7 @@ formatted like "actions", run if either the probability or relativeProbability i
 # Message and Command Placeholders
 In messages and commands, the following things are placeholders that are automatically replaced.
 
-**{player}** is replaced with the player's name
+**{player}** OR **{player.name}** is replaced with the player's name
 
 **{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{player.health / 2} hearts" would turn into "10 hearts"
 
@@ -1240,6 +1240,12 @@ In messages and commands, the following things are placeholders that are automat
 **{block.type}** is replaced with the block's type, or the custom item ID if the block is a custom block
 
 **{player.location.world}, {player.location.x}, {player.location.y}, {player.location.z}** are respectively replaced with the world, x component, y component, and z component of the player's location
+
+**{player.food}** is replaced with the players food
+
+**{target.name}** is replaced with the targets name
+
+**{target.type}** is replaced with the targets type
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
