@@ -946,17 +946,37 @@ __amount__ — integer
 ### addHealth
 Adds health to the player in half-hearts. 
 
-__amount__ — integer
+__amount__ — integer **(Make sure you use whole numbers, not decimals or it won't work)**
+
+
+Example:
+```yaml
+action: addHealth
+amount: 1 #this is half heart
+```
 
 ### setHealth
 Sets the health of the player in half-hearts
 
-__amount__ — integer
+__amount__ — integer **(Make sure you use whole numbers, not decimals or it won't work)**
+
+
+Example:
+```yaml
+action: setHealth
+amount: 1 #this is half heart
+```
 
 ### damagePlayer
 Damages the player in half-hearts. 
 
-__amount__ — integer
+__amount__ — integer **(Make sure you use whole numbers, not decimals or it won't work)**
+
+
+Example:
+```yaml
+action: damagePlayer
+amount: 1 #this is half heart
 
 ### addFireTicks
 Adds to the number of ticks the player is on fire
