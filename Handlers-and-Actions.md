@@ -977,6 +977,7 @@ Example:
 ```yaml
 action: damagePlayer
 amount: 1 #this is half heart
+```
 
 ### addFireTicks
 Adds to the number of ticks the player is on fire
