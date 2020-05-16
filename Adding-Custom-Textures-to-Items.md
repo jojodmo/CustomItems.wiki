@@ -177,4 +177,6 @@ For the item above, in Minecraft 1.14 or above, the item's custom_model_data wil
 
 In Minecraft 1.13 or below, the tool's damage will be *1560/1562*
 
+[1.12 and below texture pack template](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack_1.12.zip)
+
 It's a little to complicated to include a tutorial on creating a custom resource pack here, but you can find a lot of good YouTube videos online. If you're using Minecraft 1.13 or below, you may find this site helpful, if you already know how to create a resource pack: https://geenium.github.io/damage-value-generator/
