@@ -52,7 +52,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |                 |                  |                     |                    |              |                |
 |-----------------|------------------|---------------------|--------------------|--------------|----------------|
 | [rightClick](Handlers-and-Actions#rightClick)      | [rightClickAir](Handlers-and-Actions#rightClickAir)    | [rightClickBlock](Handlers-and-Actions#rightClickBlock)     | [leftClick](Handlers-and-Actions#leftClick)          | [leftClickAir](Handlers-and-Actions#leftClickAir) | [leftClickBlock](Handlers-and-Actions#leftClickBlock) |
-| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | inInventory (WIP)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
+| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | [inInventory](Handlers-and-Actions#inInventory)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
 | [itemBreak](Handlers-and-Actions#itemBreak)       | [itemDamage](Handlers-and-Actions#itemDamage)       | [mine](Handlers-and-Actions#mine)                | [consume](Handlers-and-Actions#consume)            |              |                |
 | [hitMob](Handlers-and-Actions#hitMob)          | [rightClickMob](Handlers-and-Actions#rightClickMob)    | [hitPlayer](Handlers-and-Actions#hitPlayer)           | [rightClickPlayer](Handlers-and-Actions#rightClickPlayer)   |              |                |
 | [projectileShoot](Handlers-and-Actions#projectileShoot) | [projectileHitMob](Handlers-and-Actions#projectileHitMob) | [projectileHitPlayer](Handlers-and-Actions#projectileHitPlayer) | [projectileHitBlock](Handlers-and-Actions#projectileHitBlock) | [bowShoot](Handlers-and-Actions#bowShoot)     |                |
@@ -240,7 +240,36 @@ handlers:
 <p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
-------
+--—--
+
+### inInventory
+<details>
+  <summary><b>Click for explanation</summary>
+Actions under this trigger will happen every tick while this item in the player's inventory (in their hotbar or in their storage contents). If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary><u><b>Click for example formatting</summary>
+
+```yaml
+handlers:
+  inInventory:
+    interval:  400 # run once every 400 ticks (every 20 seconds second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: playerAddEffects
+        effects:
+          -
+           type: "NIGHT_VISION"
+           time: 20 # 20 seconds
+           strength: 1
+           particles: false
+```
+
+</details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+--—--
 
 ### wearing
 <details>
