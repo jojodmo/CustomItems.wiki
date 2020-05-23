@@ -332,6 +332,12 @@ armor:
 
 *blastResistance* stacks with strength when the user is damaged by an explosion. So strength 25 and blastResistance 75 makes the user invincible to explosions
 
+**Explanation of strength & blastResistance**
+
+strength decreases the damage you take by that percentage, and it stacks for each item you have. So, strength of 20 decreases all damage you take by 20%
+
+blastResistance stacks on top of strength to decrease the damage more
+
 # (attributes)
 
 Attributes are a way that Minecraft adds buffs/debuffs to items. You can learn more about them on the [Minecraft Wiki](https://minecraft.gamepedia.com/Attribute) The attributes key should go under the "item" key.
