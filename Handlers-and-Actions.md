@@ -113,6 +113,14 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 ```
 ```
 
+### Special Action Parameters
+|                 |                  |                     |                    |              |                |
+|-----------------|------------------|---------------------|--------------------|--------------|----------------|
+| [elseActions](Handlers-and-Actions#elseActions)      | [relativeProbability](Handlers-and-Actions#relativeProbability)    | [probability](Handlers-and-Actions#probability)     | [notProbabilityActions](Handlers-and-Actions#notProbabilityActions)          | [delay](Handlers-and-Actions#delay) | [runInterval](Handlers-and-Actions#runInterval) |
+| [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | | |
+```
+```
+
 ### Variables
 
 
