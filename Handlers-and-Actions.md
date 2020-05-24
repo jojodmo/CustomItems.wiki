@@ -1283,7 +1283,7 @@ number (default 0)
 <br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
 ### notCooldownActions
-formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the run interval isn't met
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the cooldown hasn't happened yet
 
 
 ### Notes
