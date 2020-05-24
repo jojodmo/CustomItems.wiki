@@ -1194,9 +1194,20 @@ __message__ - string or string list
 runs no action. (no parameter)
 
 ### runActions
-Special action that runs more actions. 
+Special action that runs more actions. This is useful when used in combination with conditions.
 
 __actions__ — action list
+
+Example:
+```yaml
+action: runActions
+actions:
+  -
+    action: sendMessage
+    message: "Here's a diamond"
+  -
+    action: givePlayerItem
+    type: "minecraft:DIAMOND"
 
 ### runDrupi
 Special action that calls a Drupi event with the specified ID.
@@ -1211,6 +1222,9 @@ __actionID__ — string or string list — the id(s) of the actions to run in th
 
 ## Special Action Parameters
 **Valid for every action**
+
+### elseActions
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the conditions (the "if..." conditions) aren't met
 
 ### probability
 **decimal between 0 and 1 (default 1.0)**
@@ -1250,6 +1264,9 @@ On the other hand, if you had used `probability` in this instance, a player woul
 
 The `relativeProbability`s don't have to add up to exactly 100 — the plugin accounts for whatever you set them to. So, if you set one `relativeProbability` to 109 and another `relativeProbability` to 12, then one of the actions will run 109 in 109 + 12 = 121 times, and the other will run 12 in 121 times
 
+### notProbabilityActions
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if either the probability or relativeProbability isn't met
+
 ### delay
 **number (default 0)**
 <br>the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
@@ -1258,18 +1275,16 @@ The `relativeProbability`s don't have to add up to exactly 100 — the plugin ac
 number (default 1)
 <br>number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
 
+### notRunIntervalActions
+formatted like "actions", and run if the run interval isn't met
+
 ### cooldown
 number (default 0)
 <br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
-### elseActions
-formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+### notCooldownActions
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the run interval isn't met
 
-### notRunIntervalActions
-formatted like "actions", run if the run interval isn't met
-
-### notProbabilityActions
-formatted like "actions", run if either the probability or relativeProbability isn't met
 
 ### Notes
 - **runInterval** is evaluated AFTER **probability** and **relativeProbability**. Also, the current interval resets on server restarts (for now)
