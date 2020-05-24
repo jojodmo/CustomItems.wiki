@@ -112,6 +112,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |                     |                            |                            |                 |
 ```
 ```
+
 ### Variables
 
 
@@ -1208,6 +1209,7 @@ actions:
   -
     action: givePlayerItem
     type: "minecraft:DIAMOND"
+```
 
 ### runDrupi
 Special action that calls a Drupi event with the specified ID.
