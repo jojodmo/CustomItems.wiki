@@ -216,6 +216,7 @@ handlers:
 
 ------
 
+
 ### inOffHand
 <details>
   <summary><b>Click for explanation</summary>
@@ -241,7 +242,8 @@ handlers:
 <p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
---—--
+------
+
 
 ### inInventory
 <details>
@@ -270,7 +272,8 @@ handlers:
 <p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
---—--
+------
+
 
 ### wearing
 <details>
