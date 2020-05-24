@@ -42,8 +42,6 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 
 </details>
 
-```
-```
 
 ### List of handlers
 
@@ -57,8 +55,6 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [hitMob](Handlers-and-Actions#hitMob)          | [rightClickMob](Handlers-and-Actions#rightClickMob)    | [hitPlayer](Handlers-and-Actions#hitPlayer)           | [rightClickPlayer](Handlers-and-Actions#rightClickPlayer)   |              |                |
 | [projectileShoot](Handlers-and-Actions#projectileShoot) | [projectileHitMob](Handlers-and-Actions#projectileHitMob) | [projectileHitPlayer](Handlers-and-Actions#projectileHitPlayer) | [projectileHitBlock](Handlers-and-Actions#projectileHitBlock) | [bowShoot](Handlers-and-Actions#bowShoot)     |                |
 | [blockBreak](Handlers-and-Actions#blockBreak)      | [blockPlace](Handlers-and-Actions#blockPlace)       | [blockHit](Handlers-and-Actions#blockHit)           | [blockInteract](Handlers-and-Actions#blockInteract)      | [blockStep](Handlers-and-Actions#blockStep)    |                |
-```
-```
 
 
 ### List of conditions
@@ -81,8 +77,6 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
 |     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |      |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
 
-```
-```
 
 ### List of actions
 
@@ -110,16 +104,14 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [none](Handlers-and-Actions#none)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
 |                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            |                 |
 |                     |                            |                            |                 |
-```
-```
+
 
 ### Special Action Parameters
 |                 |                  |                     |                    |              |                |
 |-----------------|------------------|---------------------|--------------------|--------------|----------------|
 | [elseActions](Handlers-and-Actions#elseActions)      | [relativeProbability](Handlers-and-Actions#relativeProbability)    | [probability](Handlers-and-Actions#probability)     | [notProbabilityActions](Handlers-and-Actions#notProbabilityActions)          | [delay](Handlers-and-Actions#delay) | [runInterval](Handlers-and-Actions#runInterval) |
 | [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | | |
-```
-```
+
 
 ### Variables
 
