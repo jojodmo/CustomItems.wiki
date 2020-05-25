@@ -64,7 +64,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |----------------------------|--------------------|------------------------------|--------------------|-------------------------------|
 |   [ifGamemode](Handlers-and-Actions#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](Handlers-and-Actions#ifItemEnchants)     | [ifPlayerHasItem](Handlers-and-Actions#ifPlayerHasItem)   |
 | [ifTargetType](Handlers-and-Actions#ifTargetType)               | [ifNotTargetType](Handlers-and-Actions#ifNotTargetType)    |                              | [ifTargetDistance](Handlers-and-Actions#ifTargetDistance)   | [ifTargetHasItem](Handlers-and-Actions#ifTargetHasItem)   |
-| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  |
+| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | | | [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  | [ifMemberOfRegion](Handlers-and-Actions#ifMemberOfRegion) | [ifOwnerOfRegion](Handlers-and-Actions#ifOwnerOfRegion) |
 | ifCrawling (Needs Section) | [ifFlying](Handlers-and-Actions#ifFlying) | [ifGliding](Handlers-and-Actions#ifGliding)  | [ifSneaking](Handlers-and-Actions#ifSneaking)   | [ifSwimming](Handlers-and-Actions#ifSwimming)   |
 | [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
 | [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
@@ -744,11 +744,24 @@ ifPlayerZ: "< {variable.MY_VARIABLE}" # if the player's current Z position is le
 
 ### ifInRegion
 **Alias: ifInRegions**<br>
-**string or string list** — if the player is currently in (one of) the World Guard Regions
+**string or string list** — if the player is currently in (one of) the World Guard Regions.
+If the player interacted with a block, this will check at the block's location, and not the player's location
 
 ### ifNotInRegion
 **Alias: ifNotInRegion**<br>
 **string or string list** — if the player is not currently in (one of) the World Guard Regions
+If the player interacted with a block, this will check at the block's location, and not the player's location
+
+### ifMemberOfRegion
+**Alias: ifRegionMember**<br>
+**true/false** — if the player is a member of all of the WorldGuard regions that they are currently in. Use `true` to check if the player IS a member, and `false` to check if the player is NOT a member.
+If the player interacted with a block, this will check at the block's location, and not the player's location
+
+### ifOwnerOfRegion
+**Coming Soon**<br><br>
+**Alias: ifRegionOwner**<br>
+**true/false** — if the player is the owner of all of the WorldGuard regions that they are currently in. Use `true` to check if the player IS the owner, and `false` to check if the player is NOT the owner.
+If the player interacted with a block, this will check at the block's location, and not the player's location
 
 ## Special Conditions
 
