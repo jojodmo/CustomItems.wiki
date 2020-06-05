@@ -1,5 +1,5 @@
 
-### Please note on 1.15+ Currently Armor textures don't work.
+### Please note on 1.15+ Currently Armor textures only work in OptiFine 1.15.2 HD U G1 pre20 and up.
 
 Start by heading into you texturepack/assets/minecraft
 Create a folder called optifine inside that folder create a folder called cit inside that folder create a folder called custom eytras inside that folder create a folder called bugtracker
