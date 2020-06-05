@@ -1,51 +1,185 @@
 
 ### Please note on 1.15+ Currently Armor textures only work in OptiFine 1.15.2 HD U G1 pre20 and up.
 
-Start by heading into you texturepack/assets/minecraft
-Create a folder called optifine inside that folder create a folder called cit inside that folder create a folder called custom eytras inside that folder create a folder called bugtracker
-This file (texturepackassets\minecraft\optifine\cit\custom elytras\bugtracker) is where will be doing our first example. For our example, we will be doing a custom elytra named bugtracker_wings
+Start by heading into you your resource pack file then resourcePackName\assets\minecraft
+Create a folder in there called optifine inside the optifine folder create another folder called cit inside the cit folder create a folder called custom armor inside that folder create a folder called ice **You can have as many files inside files as you want providing there all in the cit folder**
+
+This file (resourcePackName\assets\minecraft\optifine\cit\custom armor\ice) is where will be doing our first example. For our example, we will be doing a custom chainmail armor with CustomModelData of 1
  (Due to add more examples soon)
 
 # Remember you item .properties files and your texture relating to that item needs to be in the same file
 
-For each item you want to change to a custom texture you need to define certain details, use the template below and create a .properties file in the "optifine\cit\custom elytras\bugtracker" folder of your texture pack. 
+For each item you want to change to a custom texture you need to define certain details, 
+**For armor you have to define each armor piece and proved the 2 texture layers that armor requires also if your going to add the icons to the armor you need them**
+Use the template below and create a .properties file in the "optifine\cit\custom armor\ice" folder of your resource pack.
  
-**inside bugtracker_wings.properties**
+**inside ice_helmet.properties**
 
-    type=elytra
-    items=elytra
-    texture=bugtracker_wings
-    nbt.display.Name=ipattern:Bugtracker Wings
+    type=armor
+    matchItems=minecraft:chainmail_helmet
+    texture.chainmail_layer_1=ice_boots.png
+    nbt.CustomModelData=1
+    
+   **inside ice_chestplate.properties**
 
+    type=armor
+    matchItems=minecraft:chainmail_chestplate
+    texture.chainmail_layer_1=ice_boots.png
+    nbt.CustomModelData=1
+    
+   **inside ice_leggings.properties**
+
+    type=armor
+    matchItems=minecraft:chainmail_leggings
+    texture.chainmail_layer_2=ice_leggings.png
+    nbt.CustomModelData=1
+    
+   **inside ice_boots.properties**
+
+    type=armor
+    matchItems=minecraft:chainmail_boots
+    texture.chainmail_layer_1=ice_boots.png
+    nbt.CustomModelData=1
+    
 **Note: Properties files can be organized into subfolders of any depth, as long as everything is within the top-level optifine/cit folder.**
 
-Each properties file specifies a list of matching item IDs or names, a replacement texture, and an optional set of rules specifying damage, stack size, or NBT tags.
+Each properties file specifies a list of matching item IDs or names **In this case chainmail note: your material "match items and texture" has to match from these files to your custom armor files or the textures wont show**, a replacement texture, and an optional set of rules specifying damage, stack size, or NBT tags.
+
+ **Explination of .properties file**
+ 
+    type= **the type of item in exmaple armor**
+    matchItems=minecraft: **the material of item for optifine to match**
+    texture.chainmail_layer_1=ice_boots.png  **the texture replacment**
+    nbt.CustomModelData=1 **model data directly related to what you put in your customarmor.yml**
 
 All property names are case-sensitive. All paths are relative to assets/minecraft unless otherwise stated.
 
-Next, we are going to define the icon so create a file called bugtracker_wings_icon.properties
+Next, we are going to define the icons **this is what is shown when its on the players inventory or item frame** so create the 4 icon files below to cover all the armor
 
-**inside bugtracker_wings_icon.properties**
+**inside ice_helmet_icon.properties**
 
     type=item
-    items=elytra
-    texture.elytra=bugtracker_wings_icon
-    texture.broken_elytra=bugtracker_wings_broken_icon
-    nbt.display.Name=ipattern:Bugtracker Wings
+    items=chainmail_helmet
+    texture.chainmail_helmet=ice_helmet_icon
+    nbt.CustomModelData=1
 
-Next we are going to grab the 3 textures we defined in the two files above
+**inside ice_chestplate_icon.properties**
 
-![bugtracker_wings](https://i.imgur.com/Nkc70Aq.png) When saving Name (bugtracker_wings.png)
+    type=item
+    items=chainmail_chesplate
+    texture.chainmail_chestplate=ice_chestplate_icon
+    nbt.CustomModelData=1
 
-![bugtracker_wings_icon](https://i.imgur.com/QHFJDwT.png) When saving Name (bugtracker_wings_icon.png)
+**inside ice_leggings_icon.properties**
 
-![bugtracker_wings_broken_icon](https://i.imgur.com/ChXB8hb.png) When saving Name (bugtracker_wings_broken_icon.png)
+    type=item
+    items=chainmail_helmet
+    texture.chainmail_leggings=ice_leggings_icon
+    nbt.CustomModelData=1
 
-Now load your pack grab an eytra and rename it Bugtracker Wings and your good to go
+**inside ice_boots_icon.properties**
 
-### In order to assign this texture to your custom item its easy just name your custom item Bugtracker Wings
+    type=item
+    items=chainmail_helmet
+    texture.chainmail_boots=ice_boots_icon
+    nbt.CustomModelData=1
 
-There is this example and a shield example (called wooden shield) in the texture pack below
+Next you are going to grab the zip download below whitch has all the 8 textures you need
+
+[The Ice Armor Textures](http://www.mediafire.com/file/r0h529ay5p13npj/ice.zip/file)
+
+### In order to assign this texture to your custom item its easy below is the 4 armor pieces whitch go with this example
+ 
+**inside ice_helmet.yml**
+```yml
+name: ice_helmet
+
+item:
+  material: CHAINMAIL_HELMET
+  textureID: 1
+  displayName: '&7Ice Boots'
+  attributes:
+    armor:
+     slots:
+       - feet
+     amount: 3
+  durability: 234
+  damageable: true
+canBeUsedGenerically: false
+canBePlaced: false
+enchantable: false
+glows: false
+consumable: false
+```
+**inside ice_chestplate.yml**
+```yml
+name: ice_chestplate
+
+item:
+  material: CHAINMAIL_CHEESTPLATE
+  textureID: 1
+  displayName: '&7Ice Chestplate'
+  attributes:
+    armor:
+     slots:
+       - chest
+     amount: 3
+  durability: 234
+  damageable: true
+canBeUsedGenerically: false
+canBePlaced: false
+enchantable: false
+glows: false
+consumable: false
+```
+
+**inside ice_leggings.yml**
+```yml
+name: ice_leggings
+
+item:
+  material: CHAINMAIL_LEGGINGS
+  textureID: 1
+  displayName: '&7Ice Leggings'
+  attributes:
+    armor:
+     slots:
+       - legs
+     amount: 3
+  durability: 234
+  damageable: true
+canBeUsedGenerically: false
+canBePlaced: false
+enchantable: false
+glows: false
+consumable: false
+```
+
+**inside ice_boots.yml**
+```yml
+name: ice_boots
+
+item:
+  material: CHAINMAIL_BOOTS
+  textureID: 1
+  displayName: '&7Ice Boots'
+  attributes:
+    armor:
+     slots:
+       - feet
+     amount: 3
+  durability: 234
+  damageable: true
+canBeUsedGenerically: false
+canBePlaced: false
+enchantable: false
+glows: false
+consumable: false
+```
+
+
+# bit out of date links below
+There is this example and a shield example (called wooden shield) in the texture pack below 
 1.15: [Download 1.15 pack](https://drive.google.com/file/d/1vtocM1eELvcjgfkCnnDxsRuLyPebMg20/view?usp=sharing)
 1.14: [Download 1.14 pack](https://drive.google.com/file/d/1PoshzjZjc10-MuP4HJY4G2KcQL81Rmz8/view?usp=sharing)
 
@@ -53,9 +187,8 @@ Note the packs are basically exactly the same - just have different version numb
 
 # This subject on the wiki is still work on progress
 
-
-# optifines spec sheet "All the info if you fancy a read"
-
+<details>
+  <summary><b><b>click for optifines spec sheet "All the info if you fancy a read"  lists everyting</summary>
 General properties used by all types:
 
 
@@ -467,6 +600,4 @@ weight=<integer>
  Two additional textures (non-splash only) can also be provided:
    optifine/cit/potion/normal/water.png - plain water bottle (item 373:0)
    optifine/cit/potion/normal/empty.png - empty bottle (item 374)
-
-
-
+</details>
