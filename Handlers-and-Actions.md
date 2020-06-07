@@ -1,3 +1,4 @@
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -43,18 +44,35 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 </details>
 
 
-### List of handlers
+## List of handlers
+### The handler is what should happen for your actions to run.
+
+| Handler Name | Handler Description |  | Handler Name | Handler Description |
+|-|-|-|-|-|
+| rightClick | When a player right-clicks air or block with this item.<br>**Actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock** |  | leftClick | When a player hits air or block with this item.<br>**Actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock** |
+| rightClickAir | When a player right-clicks air with this item |  | leftClickAir | When a player hits air with this item |
+| rightClickBlock | When a player right-clicks a block with this item |  | leftClickBlock | When a player hits a block with this item |
+| rightClickMob | When a player right-clicks a mob with this item |  | hitMob | When a player hits a mob with this item |
+| rightClickPlayer | When a player right-clicks another player with this item |  | hitPlayer | When a player hits another player with this item |
+|  |  |  |  |  |
+| [inMainHand](Handlers-and-Actions#inMainHand) | While item is in a player's main hand |  | [inOffHand](Handlers-and-Actions#inOffHand) | While item is in a player's off hand (Shield slot) |
+| [inInventory](Handlers-and-Actions#inInventory) | While item is in a player's inventory |  | [wearing](Handlers-and-Actions#wearing) | While a player is wearing this item |
+| drop | When a player drops this item |  | itemPickup | When a player picks up this item |
+| itemDamage | When this item is damaged by being used |  | itemBreak | When this item breaks after all durability is gone |
+| mine | When a player mines a block with this item |  | consume | When a player eats this item |
+| bowShoot | When a player shoots this bow |  |  |  |
+|  |  |  |  |  |
+| **Projectiles - (Arrows)** |  |  | **Custom Block Actions (For blocks not items)** |  |
+| projectileShoot | When a player shoots this projectile |  | blockPlace | When a player places this block |
+| projectileHitMob | When this projectile hits a mob |  | blockBreak | When a player breaks this block |
+| projectileHitPlayer | When this projectile hits a player |  | blockHit | When a player hits this block |
+| projectileHitBlock | When this projectile hits a block |  | blockInteract | When a player interacts with this block (right-clicks it) |
+|  |  |  | blockStep | When a player steps onto this block (called only when they switch to a new block) |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |  
 
 
-
-|                 |                  |                     |                    |              |                |
-|-----------------|------------------|---------------------|--------------------|--------------|----------------|
-| [rightClick](Handlers-and-Actions#rightClick)      | [rightClickAir](Handlers-and-Actions#rightClickAir)    | [rightClickBlock](Handlers-and-Actions#rightClickBlock)     | [leftClick](Handlers-and-Actions#leftClick)          | [leftClickAir](Handlers-and-Actions#leftClickAir) | [leftClickBlock](Handlers-and-Actions#leftClickBlock) |
-| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | [inInventory](Handlers-and-Actions#inInventory)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
-| [itemBreak](Handlers-and-Actions#itemBreak)       | [itemDamage](Handlers-and-Actions#itemDamage)       | [mine](Handlers-and-Actions#mine)                | [consume](Handlers-and-Actions#consume)            |              |                |
-| [hitMob](Handlers-and-Actions#hitMob)          | [rightClickMob](Handlers-and-Actions#rightClickMob)    | [hitPlayer](Handlers-and-Actions#hitPlayer)           | [rightClickPlayer](Handlers-and-Actions#rightClickPlayer)   |              |                |
-| [projectileShoot](Handlers-and-Actions#projectileShoot) | [projectileHitMob](Handlers-and-Actions#projectileHitMob) | [projectileHitPlayer](Handlers-and-Actions#projectileHitPlayer) | [projectileHitBlock](Handlers-and-Actions#projectileHitBlock) | [bowShoot](Handlers-and-Actions#bowShoot)     |                |
-| [blockBreak](Handlers-and-Actions#blockBreak)      | [blockPlace](Handlers-and-Actions#blockPlace)       | [blockHit](Handlers-and-Actions#blockHit)           | [blockInteract](Handlers-and-Actions#blockInteract)      | [blockStep](Handlers-and-Actions#blockStep)    |                |
 
 
 ### List of conditions
@@ -134,60 +152,6 @@ handlers:
         action: # ...
         # the rest of action 2 ...
 ```
-
-### rightClick
-<details>
-  <summary><b><b>Click for explanation</summary>
-When a player right-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in rightClickAir and rightClickBlock
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickAir
-<details>
-  <summary><b><b>Click for explanation</summary>
-When a player right-clicks air with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickBlock
-<details>
-  <summary><b><b>Click for explanation</summary>
-When a player right-clicks a block with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### leftClick
-<details>
-  <summary><b><b>Click for explanation</summary>
-When a player left-clicks air or a block with this item. The actions in this handler will happen BEFORE the actions in leftClickAir and leftClickBlock
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### leftClickAir
-<details>
-  <summary><b><b>Click for explanation</summary>
-When a player hits air with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### leftClickBlock
-<details>
-  <summary><b><b>Click for explanation</summary>
-When a player hits a block with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
 
 
 ### inMainHand
@@ -301,189 +265,6 @@ handlers:
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
 </details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### drop
-<details>
-  <summary><b>Click for explanation</summary>
-When this item is dropped by a player
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### itemPickup
-<details>
-  <summary><b>Click for explanation</summary>
-When this item is picked up by a player
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### itemBreak
-<details>
-  <summary><b>Click for explanation</summary>
-When this item breaks after all durability is gone
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### itemDamage
-<details>
-  <summary><b>Click for explanation</summary>
-When this item is damaged by being used
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### hitMob
-<details>
-  <summary><b>Click for explanation</summary>
-When a player hits a mob with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickMob
-<details>
-  <summary><b>Click for explanation</summary>
-  
-**Alias: rightClickEntity** <p>
-When a player right clicks a mob with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-
-### hitPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player hits another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### rightClickPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When a player right clicks another player with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### mine
-<details>
-  <summary><b>Click for explanation</summary>
-When a player mines a block with this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### projectileShoot
-<details>
-  <summary><b>Click for explanation</summary>
-When a player shoots this projectile
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### projectileHitMob
-<details>
-  <summary><b>Click for explanation</summary>
-When this projectile hits a mob
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### projectileHitPlayer
-<details>
-  <summary><b>Click for explanation</summary>
-When this projectile hits a player
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### projectileHitBlock
-<details>
-  <summary><b>Click for explanation</summary>
-When this projectile hits a block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### consume
-<details>
-  <summary><b>Click for explanation</summary>
-When a player eats this item
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### bowShoot
-<details>
-  <summary><b>Click for explanation</summary>
-When a player shoots this bow
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### blockBreak
-<details>
-  <summary><b>Click for explanation</summary>
-When a player breaks this block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### blockPlace
-<details>
-  <summary><b>Click for explanation</summary>
-When a player places this block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### blockHit
-<details>
-  <summary><b>Click for explanation</summary>
-When a player hits this block
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### blockInteract
-<details>
-  <summary><b>Click for explanation</summary>
-When a player interacts with this block (right-clicks it)
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
-------
-
-### blockStep
-<details>
-  <summary><b>Click for explanation</summary>
-When a player steps onto this block (called only when they switch to a new block)
 <p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
 </details>
 
