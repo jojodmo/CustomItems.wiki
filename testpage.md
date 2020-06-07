@@ -45,6 +45,15 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 ```
 ```
 
+| Handler Name                                            | Handler Description                             |   | Handler Name                                          | Handler Description                            |
+|---------------------------------------------------------|-------------------------------------------------|---|-------------------------------------------------------|------------------------------------------------|
+| [rightClick](Handlers-and-Actions#rightClick)           | When player right-clicks air or block with item |   | [leftClick](Handlers-and-Actions#leftClick)           | When player left-clicks air or block with item |
+| [rightClickAir](Handlers-and-Actions#rightClickAir)     | When player right-clicks air with item          |   | [leftClickAir](Handlers-and-Actions#leftClickAir)     | 12                                             |
+| [rightClickBlock](Handlers-and-Actions#rightClickBlock) | Emerald Shovel                                  |   | [leftClickBlock](Handlers-and-Actions#leftClickBlock) | 1                                              |
+| Custom                                                  | Emerald Sword                                   |   | 1.6                                                   | 9                                              |
+| Custom                                                  | Emerald Hoe                                     |   | 1                                                     | 6                                              |
+| Custom                                                  | Emerald Helmet                                  |   |                                                       |                                                |
+
 ### List of handlers
 
 
