@@ -1,4 +1,5 @@
 
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -133,7 +134,7 @@ handlers:
 
 ### inMainHand
 <details>
-  <summary><b>Click for explanation</summary>
+  <summary><b>Click for explanation And Example</summary>
 Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
@@ -141,7 +142,7 @@ Actions under this trigger will happen every tick while the player has the item 
 
 ```yaml
 handlers:
-  inHand:
+  inMainHand:
     interval:  10 #run once every 10 ticks (every ½ of a second). This is 1 tick (1/20 of a second) by default
     actions: # run these actions 
       - # make sure everything is indented correctly!
@@ -161,7 +162,7 @@ handlers:
 
 ### inOffHand
 <details>
-  <summary><b>Click for explanation</summary>
+  <summary><b>Click for explanation And Example</summary>
 Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
@@ -189,7 +190,7 @@ handlers:
 
 ### inInventory
 <details>
-  <summary><b>Click for explanation</summary>
+  <summary><b>Click for explanation And Example</summary>
 Actions under this trigger will happen every tick while this item in the player's inventory (in their hotbar or in their storage contents). If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
@@ -219,7 +220,7 @@ handlers:
 
 ### wearing
 <details>
-  <summary><b>Click for explanation</summary>
+  <summary><b>Click for explanation And Example</summary>
 Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
 
 <details>
@@ -227,7 +228,7 @@ Actions under this trigger will happen every tick while the player is wearing th
 
 ```yaml
 handlers:
-  inOffHand:
+  wearing:
     interval:  400 #run once every 400 ticks (every 20 seconds second). This is 1 tick (1/20 of a second) by default
     actions: # run these actions 
       - # make sure everything is indented correctly!
