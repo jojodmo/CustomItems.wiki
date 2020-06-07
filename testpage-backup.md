@@ -1,3 +1,5 @@
+### This page is out of date but it used as a backup
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -42,17 +44,6 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 
 </details>
 
-```
-```
-
-| Handler Name                                            | Handler Description                             |   | Handler Name                                          | Handler Description                            |
-|---------------------------------------------------------|-------------------------------------------------|---|-------------------------------------------------------|------------------------------------------------|
-| [rightClick](Handlers-and-Actions#rightClick)           | When player right-clicks air or block with item |   | [leftClick](Handlers-and-Actions#leftClick)           | When player left-clicks air or block with item |
-| [rightClickAir](Handlers-and-Actions#rightClickAir)     | When player right-clicks air with item          |   | [leftClickAir](Handlers-and-Actions#leftClickAir)     | 12                                             |
-| [rightClickBlock](Handlers-and-Actions#rightClickBlock) | Emerald Shovel                                  |   | [leftClickBlock](Handlers-and-Actions#leftClickBlock) | 1                                              |
-| Custom                                                  | Emerald Sword                                   |   | 1.6                                                   | 9                                              |
-| Custom                                                  | Emerald Hoe                                     |   | 1                                                     | 6                                              |
-| Custom                                                  | Emerald Helmet                                  |   |                                                       |                                                |
 
 ### List of handlers
 
@@ -61,13 +52,11 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |                 |                  |                     |                    |              |                |
 |-----------------|------------------|---------------------|--------------------|--------------|----------------|
 | [rightClick](Handlers-and-Actions#rightClick)      | [rightClickAir](Handlers-and-Actions#rightClickAir)    | [rightClickBlock](Handlers-and-Actions#rightClickBlock)     | [leftClick](Handlers-and-Actions#leftClick)          | [leftClickAir](Handlers-and-Actions#leftClickAir) | [leftClickBlock](Handlers-and-Actions#leftClickBlock) |
-| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | inInventory (WIP)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
+| [inMainHand](Handlers-and-Actions#inMainHand)      | [inOffHand](Handlers-and-Actions#inOffHand)        | [inInventory](Handlers-and-Actions#inInventory)   | [wearing](Handlers-and-Actions#wearing)            | [drop](Handlers-and-Actions#drop)         | [itemPickup](Handlers-and-Actions#itemPickup)     |
 | [itemBreak](Handlers-and-Actions#itemBreak)       | [itemDamage](Handlers-and-Actions#itemDamage)       | [mine](Handlers-and-Actions#mine)                | [consume](Handlers-and-Actions#consume)            |              |                |
 | [hitMob](Handlers-and-Actions#hitMob)          | [rightClickMob](Handlers-and-Actions#rightClickMob)    | [hitPlayer](Handlers-and-Actions#hitPlayer)           | [rightClickPlayer](Handlers-and-Actions#rightClickPlayer)   |              |                |
 | [projectileShoot](Handlers-and-Actions#projectileShoot) | [projectileHitMob](Handlers-and-Actions#projectileHitMob) | [projectileHitPlayer](Handlers-and-Actions#projectileHitPlayer) | [projectileHitBlock](Handlers-and-Actions#projectileHitBlock) | [bowShoot](Handlers-and-Actions#bowShoot)     |                |
 | [blockBreak](Handlers-and-Actions#blockBreak)      | [blockPlace](Handlers-and-Actions#blockPlace)       | [blockHit](Handlers-and-Actions#blockHit)           | [blockInteract](Handlers-and-Actions#blockInteract)      | [blockStep](Handlers-and-Actions#blockStep)    |                |
-```
-```
 
 
 ### List of conditions
@@ -77,7 +66,8 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |----------------------------|--------------------|------------------------------|--------------------|-------------------------------|
 |   [ifGamemode](Handlers-and-Actions#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](Handlers-and-Actions#ifItemEnchants)     | [ifPlayerHasItem](Handlers-and-Actions#ifPlayerHasItem)   |
 | [ifTargetType](Handlers-and-Actions#ifTargetType)               | [ifNotTargetType](Handlers-and-Actions#ifNotTargetType)    |                              | [ifTargetDistance](Handlers-and-Actions#ifTargetDistance)   | [ifTargetHasItem](Handlers-and-Actions#ifTargetHasItem)   |
-| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  |
+| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | | |
+| [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  | [ifMemberOfRegion](Handlers-and-Actions#ifMemberOfRegion) | [ifOwnerOfRegion](Handlers-and-Actions#ifOwnerOfRegion) | | |
 | ifCrawling (Needs Section) | [ifFlying](Handlers-and-Actions#ifFlying) | [ifGliding](Handlers-and-Actions#ifGliding)  | [ifSneaking](Handlers-and-Actions#ifSneaking)   | [ifSwimming](Handlers-and-Actions#ifSwimming)   |
 | [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
 | [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
@@ -90,8 +80,6 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
 |     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |      |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
 
-```
-```
 
 ### List of actions
 
@@ -119,8 +107,15 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [none](Handlers-and-Actions#none)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
 |                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            |                 |
 |                     |                            |                            |                 |
-```
-```
+
+
+### Special Action Parameters
+|                 |                  |                     |                    |              |                |
+|-----------------|------------------|---------------------|--------------------|--------------|----------------|
+| [elseActions](Handlers-and-Actions#elseActions)      | [relativeProbability](Handlers-and-Actions#relativeProbability)    | [probability](Handlers-and-Actions#probability)     | [notProbabilityActions](Handlers-and-Actions#notProbabilityActions)          | [delay](Handlers-and-Actions#delay) | [runInterval](Handlers-and-Actions#runInterval) |
+| [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | | |
+
+
 ### Variables
 
 
@@ -224,6 +219,7 @@ handlers:
 
 ------
 
+
 ### inOffHand
 <details>
   <summary><b>Click for explanation</summary>
@@ -250,6 +246,37 @@ handlers:
 </details>
 
 ------
+
+
+### inInventory
+<details>
+  <summary><b>Click for explanation</summary>
+Actions under this trigger will happen every tick while this item in the player's inventory (in their hotbar or in their storage contents). If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
+
+<details>
+  <summary><u><b>Click for example formatting</summary>
+
+```yaml
+handlers:
+  inInventory:
+    interval:  400 # run once every 400 ticks (every 20 seconds second). This is 1 tick (1/20 of a second) by default
+    actions: # run these actions 
+      - # make sure everything is indented correctly!
+        action: playerAddEffects
+        effects:
+          -
+           type: "NIGHT_VISION"
+           time: 20 # 20 seconds
+           strength: 1
+           particles: false
+```
+
+</details>
+<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
+</details>
+
+------
+
 
 ### wearing
 <details>
@@ -720,11 +747,24 @@ ifPlayerZ: "< {variable.MY_VARIABLE}" # if the player's current Z position is le
 
 ### ifInRegion
 **Alias: ifInRegions**<br>
-**string or string list** — if the player is currently in (one of) the World Guard Regions
+**string or string list** — if the player is currently in (one of) the World Guard Regions.
+If the player interacted with a block, this will check at the block's location, and not the player's location
 
 ### ifNotInRegion
 **Alias: ifNotInRegion**<br>
 **string or string list** — if the player is not currently in (one of) the World Guard Regions
+If the player interacted with a block, this will check at the block's location, and not the player's location
+
+### ifMemberOfRegion
+**Alias: ifRegionMember**<br>
+**true/false** — if the player is a member of all of the WorldGuard regions that they are currently in. Use `true` to check if the player IS a member, and `false` to check if the player is NOT a member.
+If the player interacted with a block, this will check at the block's location, and not the player's location
+
+### ifOwnerOfRegion
+**Coming Soon**<br><br>
+**Alias: ifRegionOwner**<br>
+**true/false** — if the player is the owner of all of the WorldGuard regions that they are currently in. Use `true` to check if the player IS the owner, and `false` to check if the player is NOT the owner.
+If the player interacted with a block, this will check at the block's location, and not the player's location
 
 ## Special Conditions
 
@@ -955,17 +995,38 @@ __amount__ — integer
 ### addHealth
 Adds health to the player in half-hearts. 
 
-__amount__ — integer
+__amount__ — integer **(Make sure you use whole numbers, not decimals or it won't work)**
+
+
+Example:
+```yaml
+action: addHealth
+amount: 1 #this is half heart
+```
 
 ### setHealth
 Sets the health of the player in half-hearts
 
-__amount__ — integer
+__amount__ — integer **(Make sure you use whole numbers, not decimals or it won't work)**
+
+
+Example:
+```yaml
+action: setHealth
+amount: 1 #this is half heart
+```
 
 ### damagePlayer
 Damages the player in half-hearts. 
 
-__amount__ — integer
+__amount__ — integer **(Make sure you use whole numbers, not decimals or it won't work)**
+
+
+Example:
+```yaml
+action: damagePlayer
+amount: 1 #this is half heart
+```
 
 ### addFireTicks
 Adds to the number of ticks the player is on fire
@@ -1153,9 +1214,21 @@ __message__ - string or string list
 runs no action. (no parameter)
 
 ### runActions
-Special action that runs more actions. 
+Special action that runs more actions. This is useful when used in combination with conditions.
 
 __actions__ — action list
+
+Example:
+```yaml
+action: runActions
+actions:
+  -
+    action: sendMessage
+    message: "Here's a diamond"
+  -
+    action: givePlayerItem
+    type: "minecraft:DIAMOND"
+```
 
 ### runDrupi
 Special action that calls a Drupi event with the specified ID.
@@ -1170,6 +1243,9 @@ __actionID__ — string or string list — the id(s) of the actions to run in th
 
 ## Special Action Parameters
 **Valid for every action**
+
+### elseActions
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the conditions (the "if..." conditions) aren't met
 
 ### probability
 **decimal between 0 and 1 (default 1.0)**
@@ -1209,6 +1285,9 @@ On the other hand, if you had used `probability` in this instance, a player woul
 
 The `relativeProbability`s don't have to add up to exactly 100 — the plugin accounts for whatever you set them to. So, if you set one `relativeProbability` to 109 and another `relativeProbability` to 12, then one of the actions will run 109 in 109 + 12 = 121 times, and the other will run 12 in 121 times
 
+### notProbabilityActions
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if either the probability or relativeProbability isn't met
+
 ### delay
 **number (default 0)**
 <br>the number of ticks the to wait before running the action (there are 20 ticks in one second). For example, set this to 10 to make the action wait half a second before running.
@@ -1217,18 +1296,16 @@ The `relativeProbability`s don't have to add up to exactly 100 — the plugin ac
 number (default 1)
 <br>number of times to do nothing before running this action. For example, set this to 2 to make the action run every other time, and set it to 10 to make the action run every 10th time.
 
+### notRunIntervalActions
+formatted like "actions", and run if the run interval isn't met
+
 ### cooldown
 number (default 0)
 <br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
-### elseActions
-formatted like "actions", run if the conditions (the "if..." conditions) aren't met
+### notCooldownActions
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the cooldown hasn't happened yet
 
-### notRunIntervalActions
-formatted like "actions", run if the run interval isn't met
-
-### notProbabilityActions
-formatted like "actions", run if either the probability or relativeProbability isn't met
 
 ### Notes
 - **runInterval** is evaluated AFTER **probability** and **relativeProbability**. Also, the current interval resets on server restarts (for now)
