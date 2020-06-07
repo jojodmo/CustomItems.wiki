@@ -17,32 +17,9 @@ Lastly, you can use [Variables](https://github.com/jojodmo/CustomItems/wiki/Vari
 
 You can read more about how you format Handlers, Actions, and Conditions in your item yml files by reading below! There's also a long list of all of the possible handlers, actions, and conditions you can use, which you can scan through to find what you're looking for!
 
+If you want to reference an item (to drop an item, give a player an item, etc.) that isn't a default Minecraft material or CustomItem, just install [ItemBridge](https://www.spigotmc.org/resources/itembridge-save-items-and-use-them-wherever-you-want-including-other-plugins.77080/) on your server!
+
 **Make sure you read the examples below to get a good grasp of how to write your own handlers, actions, and conditions!**
-
-# Getting started
-<details>
-  <summary><b><b>Click to view getting started</summary>
-<p>This page has three main sections  
-<ul>
-<li>Handlers</li>
-<li>Conditions</li>
-<li>Actions</li>
-</ul>
-<p>It also has other sections
-<ul>
-<li><a href="https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders">{placeholders}</a> for use in messages and commands.</li>
-<li><a href="https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters">Special action parameters</a> for things like delays or probability.</li>
-</ul>
-
-
-For more info about the operators you can use in conditions, check out [Operators in Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions)
-
-For more info about variables, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
-
-If you want to reference an item (to drop an item, give a player an item, etc.) that isn't a default Minecraft material or CustomItem, just install [ItemBridge](https://polymart.org/resource/4) on your server!
-
-</details>
-
 
 ## List of handlers
 ### The handler is what should happen for your actions to run.
