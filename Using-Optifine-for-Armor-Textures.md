@@ -17,14 +17,14 @@ Use the template below and create a .properties file in the "optifine\cit\custom
 
     type=armor
     matchItems=minecraft:chainmail_helmet
-    texture.chainmail_layer_1=ice_boots.png
+    texture.chainmail_layer_1=ice_helmet.png
     nbt.CustomModelData=1
     
    **inside ice_chestplate.properties**
 
     type=armor
     matchItems=minecraft:chainmail_chestplate
-    texture.chainmail_layer_1=ice_boots.png
+    texture.chainmail_layer_1=ice_chestplate.png
     nbt.CustomModelData=1
     
    **inside ice_leggings.properties**
@@ -66,21 +66,21 @@ Next, we are going to define the icons **this is what is shown when its on the p
 **inside ice_chestplate_icon.properties**
 
     type=item
-    items=chainmail_chesplate
+    items=chainmail_chestplate
     texture.chainmail_chestplate=ice_chestplate_icon
     nbt.CustomModelData=1
 
 **inside ice_leggings_icon.properties**
 
     type=item
-    items=chainmail_helmet
+    items=chainmail_leggings
     texture.chainmail_leggings=ice_leggings_icon
     nbt.CustomModelData=1
 
 **inside ice_boots_icon.properties**
 
     type=item
-    items=chainmail_helmet
+    items=chainmail_boots
     texture.chainmail_boots=ice_boots_icon
     nbt.CustomModelData=1
 
@@ -116,7 +116,7 @@ consumable: false
 name: ice_chestplate
 
 item:
-  material: CHAINMAIL_CHEESTPLATE
+  material: CHAINMAIL_CHESTPLATE
   textureID: 1
   displayName: '&7Ice Chestplate'
   attributes:
