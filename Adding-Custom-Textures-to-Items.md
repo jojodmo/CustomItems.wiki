@@ -1,6 +1,4 @@
-# Custom Item Textures
-
-## We recommend that you use CustomItems to automatically generate your resource pack for you. For more information [check out the wiki page about automatic resource pack generation](https://github.com/jojodmo/CustomItems/wiki/Automatic-Resource-Pack-Generation)
+# We recommend that you use CustomItems to automatically generate your resource pack for you. For more information [check out the wiki page about automatic resource pack generation](https://github.com/jojodmo/CustomItems/wiki/Automatic-Resource-Pack-Generation)
 
 ### This is only possible for Minecraft versions 1.9 and above. If you're using Minecraft 1.14 or above, you can download some example files [here](http://www.mediafire.com/file/s6maukyqvws50e7/CustomItemsExampleFiles.zip/file)
 
