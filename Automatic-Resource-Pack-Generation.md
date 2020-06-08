@@ -1,4 +1,4 @@
-(This is an up-coming feature in CustomItems version 3.0)
+## (This is an up-coming feature in CustomItems version 3.0)
 
 In Minecraft 1.14 and above, you can use the `/cui resourcepack generate` command (or `/cui rp gen`) to generate a resource pack with all of your custom item and block textures! There's a few things you have to do first, though
 
