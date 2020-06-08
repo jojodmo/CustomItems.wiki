@@ -71,6 +71,8 @@ forceUpdate: (true/false | default: false)
 
 item: [item - see below]
 
+texture: (texture - see below)
+
 armor: (armor - see below)
 
 block: (block - see below)
@@ -94,7 +96,7 @@ enchantable: (true/false | default: true, or canBeUsedGenerically if set)
 handlers: (handlers - see below)
 ```
 
-See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
+See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(texture)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#texture) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
 
 ### Native
 
@@ -306,6 +308,19 @@ If you set `permission` to "magicStick", for example, the player will be require
 If you'd like to make it so that the permissions are NOT prefixed, set `prefixPermissions` to `false`. If `prefixPermissions` is `false` AND `permission` is set to "myPermission.magicStick", the player will be required to have the permission "myPermission.magicStick". If `prefixPermissions` is not set or `true`, they will need the permission "customitems.recipe.myPermission.magicStick"
 
 For more info, see https://github.com/jojodmo/CustomItems/wiki/Example-Configurations
+
+# (texture)
+
+This is used for automatic resource pack generation. For more info, check out [Automatic Resource Pack Generation](https://github.com/jojodmo/CustomItems/wiki/Automatic-Resource-Pack-Generation)
+
+```yml
+texture:
+  type: [either "item" or "block"]
+  item:
+    id: [unique number greater than 1]
+  block: (optional)
+    id: [unique number between 1 and 160]
+```
 
 # (armor)
 
