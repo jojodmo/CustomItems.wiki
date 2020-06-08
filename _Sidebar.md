@@ -12,6 +12,7 @@
 **[Adding handlers and actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)**<br>
 
 ### Custom Textures<br>
+**[Automatic Resource Pack Generation](https://github.com/jojodmo/CustomItems/wiki/Automatic-Resource-Pack-Generation)**<br><br>
 **[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)**<br>
 **[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)**<br><br>
 [Armor/Shield Textures using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures)
