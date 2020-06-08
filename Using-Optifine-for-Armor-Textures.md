@@ -9,8 +9,8 @@ This file (resourcePackName\assets\minecraft\optifine\cit\custom armor\ice) is w
 
 # Remember you item .properties files and your texture relating to that item needs to be in the same file
 
-For each item you want to change to a custom texture you need to define certain details, 
-**For armor you have to define each armor piece and proved the 2 texture layers that armor requires also if your going to add the icons to the armor you need them**
+For each item, you want to change to a custom texture you need to define certain details, 
+**For armor you have to define each armor piece and proved the 2 texture layers that armor requires also if you're going to add the icons to the armor you need them**
 Use the template below and create a .properties file in the "optifine\cit\custom armor\ice" folder of your resource pack.
  
 **inside ice_helmet.properties**
@@ -43,9 +43,9 @@ Use the template below and create a .properties file in the "optifine\cit\custom
     
 **Note: Properties files can be organized into subfolders of any depth, as long as everything is within the top-level optifine/cit folder.**
 
-Each properties file specifies a list of matching item IDs or names **In this case chainmail note: your material "match items and texture" has to match from these files to your custom armor files or the textures wont show**, a replacement texture, and an optional set of rules specifying damage, stack size, or NBT tags.
+Each properties file specifies a list of matching item IDs or names **In this case, chainmail note: your material "match items and texture" has to match from these files to your custom armor files or the textures won't show**, a replacement texture, and an optional set of rules specifying damage, stack size, or NBT tags.
 
- **Explination of .properties file**
+ **Explanation of .properties file**
  
     type= **the type of item in exmaple armor**
     matchItems=minecraft: **the material of item for optifine to match**
@@ -54,7 +54,7 @@ Each properties file specifies a list of matching item IDs or names **In this ca
 
 All property names are case-sensitive. All paths are relative to assets/minecraft unless otherwise stated.
 
-Next, we are going to define the icons **this is what is shown when its on the players inventory or item frame** so create the 4 icon files below to cover all the armor
+Next, we are going to define the icons **this is what is shown when it's on the player's inventory or item frame** so create the 4 icon files below to cover all the armor
 
 **inside ice_helmet_icon.properties**
 
@@ -84,11 +84,11 @@ Next, we are going to define the icons **this is what is shown when its on the p
     texture.chainmail_boots=ice_boots_icon
     nbt.CustomModelData=1
 
-Next you are going to grab the zip download below whitch has all the 8 textures you need
+Next, you are going to grab the zip download below which has all the 8 textures you need
 
 [The Ice Armor Textures](http://www.mediafire.com/file/r0h529ay5p13npj/ice.zip/file)
 
-### In order to assign this texture to your custom item its easy below is the 4 armor pieces whitch go with this example
+### To assign this texture to your custom item its easy below is the 4 armor pieces which go with this example
  
 **inside ice_helmet.yml**
 ```yml
