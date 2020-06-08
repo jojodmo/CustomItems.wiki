@@ -97,11 +97,11 @@ name: ice_helmet
 item:
   material: CHAINMAIL_HELMET
   textureID: 1
-  displayName: '&7Ice Boots'
+  displayName: '&7Ice Helmet'
   attributes:
     armor:
      slots:
-       - feet
+       - head
      amount: 3
   durability: 234
   damageable: true
