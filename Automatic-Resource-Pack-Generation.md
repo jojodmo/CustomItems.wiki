@@ -41,6 +41,7 @@ texture:
     id: 1 # or some other number
     # this ID can be the same as the item id (or it could be different),
     # but can't be used for any other CustomItem
+```
 
 **IMPORTANT** Make sure that the you only use each item ID once, and that you only use each block ID once.
 
