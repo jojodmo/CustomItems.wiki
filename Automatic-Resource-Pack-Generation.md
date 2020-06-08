@@ -43,7 +43,7 @@ texture:
     # but can't be used for any other CustomItem
 ```
 
-**IMPORTANT** Make sure that the you only use each item ID once, and that you only use each block ID once.
+**IMPORTANT** Make sure that the you only use each item ID once, and that you only use each block ID once. **After you've set the ID for an item/block, don't change it! Doing this could seriously mess up the the textures on your server**
 
 3. That's it! After you've set up your item yml files, make sure to restart your server, and then type `/cui resourcepack generate` or `/cui rp gen` to generate the resource pack. 
 
