@@ -1,4 +1,4 @@
-**Download Custom Items for 10% off on Polymart: https://polymart.org/resource/1/r146** Use the coupon code **POLYMART** to get 10% off!<br><br>
+**Download Custom Items for 10% off on Polymart: [https://polymart.org/resource/custom-items.1](https://polymart.org/resource/1/r146)** Use the coupon code **POLYMART** to get 10% off!<br><br>
 Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 Download Custom Items on MC-Market: https://www.mc-market.org/resources/10728/
 
