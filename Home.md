@@ -1,4 +1,4 @@
-**Download Custom Items for 10% off on Polymart: https://polymart.org/resource/1/CustomItems** Use the coupon code **POLYMART** to get 10% off!<br><br>
+**Download Custom Items for 10% off on Polymart: https://polymart.org/resource/1/r146** Use the coupon code **POLYMART** to get 10% off!<br><br>
 Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 Download Custom Items on MC-Market: https://www.mc-market.org/resources/10728/
 
@@ -13,7 +13,7 @@ You can also edit files directly using yml files, which is more complex but is m
 
 Some really amazing **tutorial videos** by @Brickgard (if you don't want to use the GUI): https://www.youtube.com/playlist?list=PLlfRkPeBRr31l0tjwgNbrjVq5b0CR5OtI. They go in-depth about how to directly edit item .yml files!
 
-Also Some intresting **tutorial videos** by @Nathan (if you do or dont want to use the GUI): https://www.youtube.com/playlist?list=PLrIVdw3Zc45neCLJ0iLKguF5SrqaIXx0b.
+Also Some interesting **tutorial videos** by @Nathan (if you do or don't want to use the GUI): https://www.youtube.com/playlist?list=PLrIVdw3Zc45neCLJ0iLKguF5SrqaIXx0b.
 
 ## Discord
 
@@ -61,7 +61,7 @@ These examples files are for Minecraft 1.14 and above **ONLY**  https://s3.amazo
 
 # Support Custom Items
 
-Support Custom Items by using our referral links when you sign up for things online (you'll never be charged more, and in some cases you could even get a discount when you use our links)
+Support Custom Items by using our referral links when you sign up for things online (you'll never be charged more, and in some cases, you could even get a discount when you use our links)
 
 **amazon.com** — every time you want to go to Amazon to buy something, use the link http://bit.ly/minecraft-amazon
 
