@@ -107,7 +107,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |                 |                  |                     |                    |              |                |
 |-----------------|------------------|---------------------|--------------------|--------------|----------------|
 | [elseActions](Handlers-and-Actions#elseActions)      | [relativeProbability](Handlers-and-Actions#relativeProbability)    | [probability](Handlers-and-Actions#probability)     | [notProbabilityActions](Handlers-and-Actions#notProbabilityActions)          | [delay](Handlers-and-Actions#delay) | [runInterval](Handlers-and-Actions#runInterval) |
-| [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | | |
+| [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | [targetMaxDistance](Handlers-and-Actions#targetMaxDistance) | |
 
 
 ### Variables
@@ -1001,8 +1001,24 @@ __actionID__ — string or string list — the id(s) of the actions to run in th
 ## Special Action Parameters
 **Valid for every action**
 
+### targetMaxDistance
+The maximum distance (in blocks) that CustomItems will search for a target for any "target" actions. This can be set as high as 60. If you set this too high and use it too often, it may be hard on your server. If you don't need to use this, you shouldn't.
+
+When a player right-clicks air, this will try to find a target within 20 blocks of them, and then give the target a diamond. If there's no target, nothing will happen.
+
+```yaml
+handlers:
+  rightClickAir:
+    actions:
+      -
+        action: "giveTargetItem"
+        type: "minecraft:DIAMOND"
+        targetMaxDistance: 20
+```
+
+
 ### elseActions
-formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the conditions (the "if..." conditions) aren't met
+Formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the conditions (the "if..." conditions) aren't met
 
 ### probability
 **decimal between 0 and 1 (default 1.0)**
