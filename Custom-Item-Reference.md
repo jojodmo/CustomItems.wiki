@@ -16,9 +16,9 @@ myList:
 
 ### Reference Lists
 [Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
-[Minecraft Entity Type List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)<br>
+[Minecraft Entity Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)<br>
 [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)<br>
-[Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)<br>
+[Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)<br>
 [Minecraft Biome List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
 
 ### Referencing Items
@@ -40,7 +40,7 @@ enchantments:
   "minecraft:THORNS": 2
 ```
 
-See [Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) for the names of the Minecraft enchantments
+See [Minecraft Enchantment List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html) for the names of the Minecraft enchantments
 
 ### Referencing Potions
 To reference just the effect (for string parameters), use the potion's Minecraft name (you can find a list of names in the reference list above)
