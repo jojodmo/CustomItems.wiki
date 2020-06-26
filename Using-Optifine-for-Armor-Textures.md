@@ -1,6 +1,6 @@
 
 ### Please note on 1.15+ Currently Armor textures only work in OptiFine 1.15.2 HD U G1 pre20 and up.
-
+### Please note on due to the way the optifine code is written the examples only work in 1.14+
 Start by heading into you your resource pack file then resourcePackName\assets\minecraft
 Create a folder in there called optifine inside the optifine folder create another folder called cit inside the cit folder create a folder called custom armor inside that folder create a folder called ice **You can have as many files inside files as you want providing there all in the cit folder**
 
