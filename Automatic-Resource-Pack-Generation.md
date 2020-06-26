@@ -27,6 +27,23 @@ texture:
   item:
     id: 42 # or some other number
 ```
+Example : 
+```yaml
+name: misc_ingot
+item:
+  material: GOLD_ingot
+  displayName: "misc Ingot"
+canBeUsedGenerically: false
+canBePlaced: true
+enchantable: false
+glows: false
+consumable: false
+
+texture:
+  type: item
+  item:
+    id: 1
+```
 
 And, for a block, you'd write something like this
 
@@ -40,7 +57,25 @@ texture:
     # this ID can be the same as the item id (or it could be different),
     # but can't be used for any other CustomItem
 ```
+Example : 
+```yaml
+name: misc_block
+item:
+  material: GOLD_BLOCK
+  displayName: "misc Block"
+canBeUsedGenerically: false
+canBePlaced: true
+enchantable: false
+glows: false
+consumable: false
 
+texture:
+  type: block
+  item:
+    id: 1
+  block:
+    id: 1
+```
 **IMPORTANT** Make sure that the you only use each item ID once, and that you only use each block ID once. **After you've set the ID for an item/block, don't change it! Doing this could seriously mess up the the textures on your server**
 
 3. That's it! After you've set up your item yml files, make sure to restart your server, and then type `/cui resourcepack generate` to generate the resource pack. 
