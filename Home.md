@@ -72,4 +72,5 @@ Support Custom Items by using our referral links when you sign up for things onl
 
 ### Wiki Contributors
 [MSWS](https://www.spigotmc.org/members/267270/) for being the first one to add a lot of the information to this wiki.
+
 [Nathan] for adding a lot of information and making the wiki a bit neater.
