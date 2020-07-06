@@ -188,8 +188,7 @@ item:
 #in myCustomItem.yml
 item:
   material: PLAYER_HEAD
-  nbt:
-    SkullOwner: 'I_mundercover'
+  headOwner: 'I_mundercover'
 ```
 
 **1.13 and below**
@@ -198,38 +197,34 @@ item:
 item:
   material: SKULL
   dataValue: 3
-  nbt:
-    SkullOwner: 'I_mundercover'
+  headOwner: 'I_mundercover'
 ```
 
 **More custom heads**
-If you would like to use a head that dosent belong to a skin like from this site [https://minecraft-heads.com/custom-heads](https://minecraft-heads.com/custom-heads "https://minecraft-heads.com/custom-heads") It would be diffrent
-First you would find the head you like then you would grab the give command no matter the verions you on use the Minecraft 1.8 - 1.12 as its the easyest to get the info you need
+If you would like to use a head that doesn't belong to a skin (for example, a head from [https://minecraft-heads.com/custom-heads](https://minecraft-heads.com/custom-heads)), you will need to convert the "custom data" from the /give command, and put it into your item yml file under `nbt` under `item`. For example, with the give command:
+
 ```
-/give @p skull 1 3 {display:{Name:"Nether Wart Minion XI"},
+/give @p skull 1 3 {,
 SkullOwner:{Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",
 Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}
 ```
-Then we need extract the skullOwner & Textures to setup the file like so
 
-**1.14 and above**
+We would use:
+
 ```yml
 #in myCustomItem.yml
 item:
   material: PLAYER_HEAD
   nbt: 
-     SkullOwner: 'Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}'
+     SkullOwner:
+       Id: "dddcc92a-e6d8-4b00-9043-3881966741b7"
+       Properties:
+         textures:        
+           -
+             Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="
 ```
 
-**1.13 and below**
-```yml
-#in myCustomItem.yml
-item:
-  material: SKULL
-  dataValue: 3
-  nbt: 
-     SkullOwner: 'Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}'
-```
+For those experienced, what we need to do is convert the JSON from the give command into YML, and put it under `item.nbt`.
 
 # (recipe list)
 
