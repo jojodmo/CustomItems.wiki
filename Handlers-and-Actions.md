@@ -1016,9 +1016,28 @@ handlers:
         targetMaxDistance: 20
 ```
 
+### overridePermissions
+A list of permissions that should be overridden for this action. This is useful if you want to force the player to run a command that they normally don't have access to. This shouldn't interfere with any other plugins, but just be aware that this works by giving the player the permission, running the command, and then quickly removing the permission again.
+
+```yaml
+action: playerRunCommand
+command: "fireball"
+overridePermissions:
+  - essentials.fireball.fireball
+```
 
 ### elseActions
 Formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the conditions (the "if..." conditions) aren't met
+
+```yaml
+ifHasPermission: "myPermission"
+action: giveItem
+type: "DIAMOND"
+elseActions:
+  -
+    action: sendMessage
+    message: "You don't have the permission customitems.action.myPermission, so NO DIAMONDS FOR YOU"
+```
 
 ### probability
 **decimal between 0 and 1 (default 1.0)**
