@@ -201,13 +201,27 @@ item:
 ```
 
 **More custom heads**
-If you would like to use a head that doesn't belong to a skin (for example, a head from [https://minecraft-heads.com/custom-heads](https://minecraft-heads.com/custom-heads)), you will need to take the data from the `/give` command and put it into your item yml file under `nbt` under `item`. For example, with the give command:
+If you would like to use a head that doesn't belong to a skin (for example, a head from [https://minecraft-heads.com/custom-heads](https://minecraft-heads.com/custom-heads)), you will need to take the data from the `/give` command and put it into your item yml file under `nbt` under `item`. Check out the **nbt** section below for more info on how to do this.
+
+### nbt
+
+There are two ways of setting `nbt`. The first way to do it is by simply setting keys and values, like this:
+
+```yaml
+item:
+  nbt:
+    myFirstNBTKey: "myFirstValue"
+    mySecondNBTKey: 2
+    myThirdNBTKey: "three"
+```
+
+You can also set `nbt` to the special data from a `/give` command (the JSON data from the command). For example, for the command
 
 ```
-/give @p skull 1 3 {SkullOwner:{Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}
+/give @p minecraft:player_head{SkullOwner:{Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}
 ```
 
-We would use:
+You would use
 
 ```yml
 #in myCustomItem.yml
