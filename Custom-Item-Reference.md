@@ -201,12 +201,10 @@ item:
 ```
 
 **More custom heads**
-If you would like to use a head that doesn't belong to a skin (for example, a head from [https://minecraft-heads.com/custom-heads](https://minecraft-heads.com/custom-heads)), you will need to convert the "custom data" from the /give command, and put it into your item yml file under `nbt` under `item`. For example, with the give command:
+If you would like to use a head that doesn't belong to a skin (for example, a head from [https://minecraft-heads.com/custom-heads](https://minecraft-heads.com/custom-heads)), you will need to take the data from the `/give` command and put it into your item yml file under `nbt` under `item`. For example, with the give command:
 
 ```
-/give @p skull 1 3 {,
-SkullOwner:{Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",
-Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}
+/give @p skull 1 3 {SkullOwner:{Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}
 ```
 
 We would use:
@@ -215,16 +213,8 @@ We would use:
 #in myCustomItem.yml
 item:
   material: PLAYER_HEAD
-  nbt: 
-     SkullOwner:
-       Id: "dddcc92a-e6d8-4b00-9043-3881966741b7"
-       Properties:
-         textures:        
-           -
-             Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="
+  nbt: '{SkullOwner:{Id:"dddcc92a-e6d8-4b00-9043-3881966741b7",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJjMjlkNTIyOThjMzM5NjdhOTFiOTdiODZkNjQ5Y2VkMTY5ZWNmMzRmMzFkMjk1ZGM0MGQwNDAyNmY1MzJlZiJ9fX0="}]}}}'
 ```
-
-For those experienced, what we need to do is convert the JSON from the give command into YML, and put it under `item.nbt`.
 
 # (recipe list)
 
