@@ -1095,6 +1095,8 @@ formatted like "actions", and run if the run interval isn't met
 number (default 0)
 <br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
+Cooldowns are per-player-per-action. In other words, cooldowns prevent an action from running too quickly for a given player.
+
 ### notCooldownActions
 formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the cooldown hasn't happened yet
 
@@ -1127,11 +1129,17 @@ In messages and commands, the following things are placeholders that are automat
 
 **{target.location.world}, {target.location.x}, {target.location.y}, {target.location.z}** are respectively replaced with the world, x component, y component, and z component of the target's location
 
-**{target.exp}** replaced with the total number of **experience points** the target has (This doesn't reset on level up or down)
+**{target.exp}** is replaced with the total number of **experience points** the target has (This doesn't reset on level up or down)
 
-**{target.level}** replaced with the total number of **Levels** the target has
+**{target.level}** is replaced with the total number of **Levels** the target has
 
 **{random.number from X to Y}** is replaced with a random integer number between X and Y. For example, {random.number from 0 to 64} will automatically be replaced with some random number between 0 and 64, inclusive. Keep in mind that this number will be randomly chosen every time.
+
+**{cooldown.remaining}** is replaced with the TICKS remaining for the cooldown. Minecraft servers run at 20 ticks per second without lag, so you can change this into seconds by using **{cooldown.remaining / 20}**, and round it to have no decimal points by using **{{cooldown.remaining / 20} round 0}**
+
+**{cooldown.elapsed}** is replaced with the total TICKS elapsed since the start of the cooldown.
+
+**{cooldown.total}** is replaced with the total TICKS required for the action to cool down.
 
 [**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
 
