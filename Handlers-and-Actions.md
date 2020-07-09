@@ -1018,13 +1018,13 @@ handlers:
 
 ### overridePermissions
 A list of permissions that should be overridden for this action. This is useful if you want to force the player to run a command that they normally don't have access to. This shouldn't interfere with any other plugins, but just be aware that this works by giving the player the permission, running the command, and then quickly removing the permission again.
-
 ```yaml
 action: playerRunCommand
 command: "fireball"
 overridePermissions:
   - essentials.fireball.fireball
 ```
+##### If you are having issues with this it may be becouse of your permission plugin so the best thing to do would be to have three actions > The first one gives the permission with consoleRunCommand, the second one runs the player command, and the third one removes the permission.
 
 ### elseActions
 Formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the conditions (the "if..." conditions) aren't met
