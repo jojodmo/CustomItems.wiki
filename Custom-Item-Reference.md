@@ -92,6 +92,7 @@ canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block,
 consumable: (true/false | default: canBeUsedGenerically)
 shootable: (true/false | default: canBeUsedGenerically)
 enchantable: (true/false | default: true, or canBeUsedGenerically if set)
+repairable: (true/false | default: true, or canBeUsedGenerically if set)
 
 handlers: (handlers - see below)
 ```
