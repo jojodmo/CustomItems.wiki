@@ -93,11 +93,12 @@ consumable: (true/false | default: canBeUsedGenerically)
 shootable: (true/false | default: canBeUsedGenerically)
 enchantable: (true/false | default: true, or canBeUsedGenerically if set)
 repairable: (true/false | default: true, or canBeUsedGenerically if set)
+anvilRepairItems: (repair items — see below)
 
 handlers: (handlers - see below)
 ```
 
-See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(texture)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#texture) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
+See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(texture)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#texture) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(anvilRepairItems)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#anvilRepairItems) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
 
 ### Native
 
@@ -447,6 +448,29 @@ Attribute Modifiers: http://minecraft.gamepedia.com/Attribute#Modifiers<br>
 Item Attributes: http://minecraft.gamepedia.com/Player.dat_format#Attribute_Modifiers
 
 If you would like to see each of these formats in action, check out the [Custom Item Reference Example](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example) below.
+
+# (anvilRepairItems)
+
+If this is a damageable and repairable item, use this to specify what this item can be combined with to repair it in an anvil. You must have `repairable` and `damageable` set to true for this to work.
+
+Put each repairing item under `anvilRepairItems`, and then set `repairAmount` inside of that.
+
+```yaml
+damageable: true
+repairable: true
+anvilRepairItems:
+  # combining with a diamond will repair the item by 10 durability points
+  "minecraft:DIAMOND":
+    repairAmount: 10
+
+  # combining with a diamond block will repair the item by 90 durability points
+  "minecraft:DIAMOND_BLOCK":
+    repairAmount: 90
+
+  # combining with the CustomItem "myCoolCustomItem" will repair the item by 25 durability points
+  "myCoolCustomItem":
+    repairAmount: 25
+```
 
 # (block)
 
