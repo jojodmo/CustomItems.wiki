@@ -909,17 +909,17 @@ If you're using Minecraft 1.9 or newer, You can find a [list of valid particle n
 
 __particles__ - either a single particle, or a list of particles. For each particle, you can use the following parameters:
 
-**FOR EACH PARTICLE**:
+**FOR EACH PARTICLE**:<br>
 __name__ - string | the name of the particle
 
 amount — number | default: 1 — how many particles to spawn
 
-xSpread — decimal | default: 0 — how much the particles should spread in the x direction
-yRadius — decimal | default: 0 — how much the particles should spread in the y direction 
+xSpread — decimal | default: 0 — how much the particles should spread in the x direction<br>
+yRadius — decimal | default: 0 — how much the particles should spread in the y direction<br>
 zRadius — decimal | default: 0 — how much the particles should spread in the z direction 
 
-xOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the x direction)
-yOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the y direction)
+xOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the x direction)<br>
+yOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the y direction)<br>
 zOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the z direction)
 
 color — string | default: "777777" — for particles that support this parameter, what color the particle should be, in hex color code format — google "hex color picker". This is for particles that take Particle.DustOptions as a parameter. As of writing this (MC 1.16), only "REDSTONE" supports this.
