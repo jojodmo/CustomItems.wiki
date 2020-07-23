@@ -929,7 +929,7 @@ size — number | default: 1 — for particles that support this parameter, what
 itemType — string | default: "wooden_planks" — for particles that support this parameter, what item the particle should be based off of. This is for particles that take ItemStack or MaterialData as a parameter. As of writing this (MC 1.16), supported particles are: "ITEM_CRACK", "LEGACY_BLOCK_CRACK", "LEGACY_BLOCK_DUST", "LEGACY_FALLING_DUST"
 
 ```yaml
-action: playerPlayParticles
+action: playerSpawnParticles
 particles:
   -  # show a huge explosion at the player's location
     name: "EXPLOSION_HUGE"
