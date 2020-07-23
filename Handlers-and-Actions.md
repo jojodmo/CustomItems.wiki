@@ -98,8 +98,8 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [addSaturation](Handlers-and-Actions#addSaturation)       | [playerAddLevels](Handlers-and-Actions#playerAddLevels)            | [targetAddLevels](Handlers-and-Actions#targetAddLevels)            |                 |
 | [setSaturation](Handlers-and-Actions#setSaturation)       | [playerRemoveLevels](Handlers-and-Actions#playerRemoveLevels)         | [targetRemoveLevels](Handlers-and-Actions#targetRemoveLevels)         |                 |
 | [playerPlaySound](Handlers-and-Actions#playerPlaySound)           | [playerSetEXP](Handlers-and-Actions#playerSetEXP)               | [targetSetEXP](Handlers-and-Actions#targetSetEXP)               |                 |
-| [none](Handlers-and-Actions#none)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
-|                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            |                 |
+| [playerSpawnParticle](Handlers-and-Actions#playerSpawnParticle)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
+|                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            | [none](Handlers-and-Actions#none) |
 |                     |                            |                            |                 |
 
 
@@ -902,6 +902,64 @@ Play a sound effect to the player
 
 __sound__ - string or string list
 
+### playerSpawnParticle
+Spawn particle effects at the player's location. This action has full {placeholder} support for every parameter!
+
+If you're using Minecraft 1.9 or newer, You can find a [list of valid particle names here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). Note that if you're using Minecraft 1.8, particles are handled differently, so you must use [this list instead](https://helpch.at/docs/1.8/index.html?org/bukkit/Effect.html)
+
+__particles__ - either a single particle, or a list of particles. For each particle, you can use the following parameters:
+
+**FOR EACH PARTICLE**:
+__name__ - string | the name of the particle
+
+amount — number | default: 1 — how many particles to spawn
+
+xSpread — decimal | default: 0 — how much the particles should spread in the x direction
+yRadius — decimal | default: 0 — how much the particles should spread in the y direction 
+zRadius — decimal | default: 0 — how much the particles should spread in the z direction 
+
+xOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the x direction)
+yOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the y direction)
+zOffset — decimal | default: 0 — how much the particles should be offset from the player's location (in the z direction)
+
+color — string | default: "777777" — for particles that support this parameter, what color the particle should be, in hex color code format — google "hex color picker". This is for particles that take Particle.DustOptions as a parameter. As of writing this (MC 1.16), only "REDSTONE" supports this.
+
+size — number | default: 1 — for particles that support this parameter, what color the particle should be. If this is too high or too low, the particle simply won't show. This is for particles that take Particle.DustOptions as a parameter. As of writing this (MC 1.16), only "REDSTONE" supports this.
+
+itemType — string | default: "wooden_planks" — for particles that support this parameter, what item the particle should be based off of. This is for particles that take ItemStack or MaterialData as a parameter. As of writing this (MC 1.16), supported particles are: "ITEM_CRACK", "LEGACY_BLOCK_CRACK", "LEGACY_BLOCK_DUST", "LEGACY_FALLING_DUST"
+
+```yaml
+action: playerPlayParticles
+particles:
+  -  # show a huge explosion at the player's location
+    name: "EXPLOSION_HUGE"
+
+  -  # show smoke, spread out around the player
+    name: "SMOKE_NORMAL"
+
+    # spawn 20 smoke particles in total...
+    amount: 20
+
+    # ... and spread them out 4 blocks in every direction
+    xSpread: 4
+    ySpread: 4
+    zSpread: 4
+
+  - # show blue dust at the bottom of the explosion
+    name: "REDSTONE" # use REDSTONE, so we can change the color
+    amount: 30 # spawn 30 redstone particles in total...
+
+    # ... spread them out 10 blocks horizontally, but don't spread them in the y direction ...
+    xSpread: 10 
+    ySpread: 0
+    zSpread: 10
+    
+    # ... make them bigger than normal redstone particles, and...
+    size: 4
+
+    # ... make them aqua blue
+    color: "0077ff"
+```
 
 ### targetAddHealth
 Adds health to the target in half-hearts. 
