@@ -18,7 +18,7 @@ Lastly, you can use [Variables](https://github.com/jojodmo/CustomItems/wiki/Vari
 
 You can read more about how you format Handlers, Actions, and Conditions in your item yml files by reading below! There's also a long list of all of the possible handlers, actions, and conditions you can use, which you can scan through to find what you're looking for!
 
-If you want to reference an item (to drop an item, give a player an item, etc.) that isn't a default Minecraft material or CustomItem, just install [ItemBridge](https://www.spigotmc.org/resources/itembridge-save-items-and-use-them-wherever-you-want-including-other-plugins.77080/) on your server!
+If you want to reference an item (to drop an item, give a player an item, etc.) that isn't a default Minecraft material or CustomItem, just install [ItemBridge](https://polymart.org/resource/item-bridge.4) on your server!
 
 **Make sure you read the examples below to get a good grasp of how to write your own handlers, actions, and conditions!**
 
