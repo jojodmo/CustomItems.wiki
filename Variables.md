@@ -56,6 +56,8 @@ variable: "aVariableIDontWant"
 
 You can use {placeholders} for variables, too! Just use `{variable.myVariableName}`
 
+**{{variable.test} round 0} gets rid of any decimal point**
+
 # Checking the value of a variable
 
 You can check the value of a variable using the **ifVariables** condition. You can use {placeholders} and operations like `<=` and `>` here, too!
