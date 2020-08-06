@@ -33,9 +33,6 @@ name: misc_ingot
 item:
   material: GOLD_ingot
   displayName: "misc Ingot"
-canBeUsedGenerically: false
-canBePlaced: true
-enchantable: false
 glows: false
 consumable: false
 
@@ -65,9 +62,6 @@ item:
   displayName: "misc Block"
 canBeUsedGenerically: false
 canBePlaced: true
-enchantable: false
-glows: false
-consumable: false
 
 texture:
   type: block
