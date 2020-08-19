@@ -392,11 +392,23 @@ ifPlayerFoodLevel: "< 20" # less than 20 half-hunger (anything less than the nor
 
 ### ifPlayerHasItem
 **Alias: ifPlayerHasItems**<br>
-**string or string list** — if the player has (one of these) this items in their inventory
+**string or string list** — if the player has (one of these) this item(s) in their inventory. You can also use [operators](#operators) here!
+
+```yaml
+ifPlayerHasItem: "minecraft:DIAMOND" # if the player has at least 1 diamond
+```
+
+```yaml
+ifPlayerHasItem:
+  "minecraft:DIAMOND": ">= 3" # if the player has at least 3 diamond
+  "minecraft:GOLD_INGOT": "< 2" # if the player has LESS THAN 2 gold ingots
+  "myCustomItem": 9, # interpreted as ">= 9". If the player has at least 9 of "myCustomItem"
+  "anotherCustomItem": "between 3 and 4"  # if the player has between 3 and 4 of anotherCustomItem
+```
 
 ### ifTargetHasItem
 **Alias: ifTargetHasItems**<br>
-**string or string list** — if the target has (one of these) this items in their inventory
+**string or string list** — if the target has (one of these) this item(s) in their inventory. The formatting is exactly like **ifPlayerHasItem**, and you can use operators here, too!
 
 
 ### ifTargetHeadIs
