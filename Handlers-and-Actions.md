@@ -392,7 +392,7 @@ ifPlayerFoodLevel: "< 20" # less than 20 half-hunger (anything less than the nor
 
 ### ifPlayerHasItem
 **Alias: ifPlayerHasItems**<br>
-**string or string list** — if the player has (one of these) this item(s) in their inventory. You can also use [operators](#operators) here!
+**string or string list** — if the player has (one of these) this item(s) in their inventory. You can also use [operators](#operators-in-conditions) here!
 
 ```yaml
 ifPlayerHasItem: "minecraft:DIAMOND" # if the player has at least 1 diamond
