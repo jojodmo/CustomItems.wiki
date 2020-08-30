@@ -1,3 +1,4 @@
+
 # General Info
 
 Everything in **[brackets] is required**. Everything in *(parentheses) is optional*.
@@ -63,6 +64,7 @@ See [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bu
 ```yml
 #in myCustomItem.yml:
 name: [string]
+soulbound: (true/false | default: false | read below for more info)
 category: (string | default: "miscellaneous")
 native: (true/false | default: false | read below for more info)
 
@@ -99,6 +101,15 @@ handlers: (handlers - see below)
 ```
 
 See: [[item]](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#item) [(recipe list)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list) [(texture)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#texture) [(armor)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#armor) [(block)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#block) [(anvilRepairItems)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#anvilRepairItems) [(handlers)](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#handlers)
+
+### Soulbound items
+
+Set this to `true` if you want your item to be soulbond "kept on death"
+
+Then, give the player permissions. To give them permission for a specific item, give them the permission customitems.soulbound.[myCustomItemIDHere]. To give them permission for an entire category, give them the permission customitems.soulbound.category.[myCustomItemCategoryHere].  
+  
+Check out the permissions on wiki for more info:
+[[Permissions Soulbound]](https://github.com/jojodmo/CustomItems/wiki/Permissions#customitemssoulbounditem)
 
 ### Native
 
