@@ -59,29 +59,29 @@ Next, we are going to define the icons **this is what is shown when it's on the 
 **inside ice_helmet_icon.properties**
 
     type=item
-    items=chainmail_helmet
-    texture.chainmail_helmet=ice_helmet_icon
+    matchItems=chainmail_helmet
+    texture=ice_helmet_icon
     nbt.CustomModelData=1
 
 **inside ice_chestplate_icon.properties**
 
     type=item
-    items=chainmail_chestplate
-    texture.chainmail_chestplate=ice_chestplate_icon
+    matchItems=chainmail_chestplate
+    texture=ice_chestplate_icon
     nbt.CustomModelData=1
 
 **inside ice_leggings_icon.properties**
 
     type=item
-    items=chainmail_leggings
-    texture.chainmail_leggings=ice_leggings_icon
+    matchItems=chainmail_leggings
+    texture=ice_leggings_icon
     nbt.CustomModelData=1
 
 **inside ice_boots_icon.properties**
 
     type=item
-    items=chainmail_boots
-    texture.chainmail_boots=ice_boots_icon
+    matchItems=chainmail_boots
+    texture=ice_boots_icon
     nbt.CustomModelData=1
 
 Next, you are going to grab the zip download below which has all the 8 textures you need
