@@ -5,12 +5,12 @@ Coming soon...
 [0 through 3] 0xD0 0xC0 0xC0 0xC0<br>
 [4] Major version<br>
 [5] Minor Version<br>
-[6 through 7] Reserved
+[6 through 9] Reserved
 
-[8 to 12] Length of constant pool in bytes, L<br>
-[13 to 12 + L] Constant Pool<br>
-[13 + L through 15 + L] Reserved<br>
-[16 + L through end] Blocks
+[10 through 13] Length of constant pool in bytes, L<br>
+[14 through 14 + L] Constant Pool<br>
+[14 + L through 17 + L] Reserved<br>
+[18 + L through end] Blocks
 
 ## Constant Pool
 
@@ -27,5 +27,5 @@ For each block:
 
 [0 through 3] Location in region<br>
 [4 through 6] ID from the Constant Pool<br>
-[7 through 8] Length of extra data in bytes (extra data doesn't exist yet, so this is always 0x00, 0x00)
+[7 through 10] Length of extra data in bytes (extra data doesn't exist yet, so this is always 0x00, 0x00, 0x00, 0x00)
 
