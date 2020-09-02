@@ -26,6 +26,6 @@ For each item in the constant pool:
 For each block:
 
 [0 through 3] Location in region<br>
-[4 through 6] ID from the Constant Pool<br>
-[7 through 10] Length of extra data in bytes (extra data doesn't exist yet, so this is always 0x00, 0x00, 0x00, 0x00)
+[4 through 5] ID from the Constant Pool<br>
+[6 through 9] Length of extra data in bytes (extra data doesn't exist yet, so this is always 0x00, 0x00, 0x00, 0x00)
 
