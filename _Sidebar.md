@@ -19,7 +19,7 @@
 
 
 ### Other Custom Item/Block Options<br>
-**[Variables](https://github.com/jojodmo/CustomItems/wiki/Variables)**<br>
+**[Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-Globals)**<br>
 **[Skript Integration](https://github.com/jojodmo/CustomItems/wiki/Skript-Integration)**<br>
 
 ### Reference Lists<br>
