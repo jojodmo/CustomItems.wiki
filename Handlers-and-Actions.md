@@ -14,7 +14,7 @@ You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handler
 
 There's also [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters) that let you do things like give actions a certain chance of running (like, make this action run 10% of the time, and make this one run 90% of the time), or giving actions a cooldown (like, only let this action happen every 10 minutes).
 
-Lastly, you can use [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) to store information on items. For example, you could store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond!
+Lastly, you can use [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables) to store information on items. For example, you could store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond!
 
 You can read more about how you format Handlers, Actions, and Conditions in your item yml files by reading below! There's also a long list of all of the possible handlers, actions, and conditions you can use, which you can scan through to find what you're looking for!
 
@@ -110,10 +110,10 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | [targetMaxDistance](Handlers-and-Actions#targetMaxDistance) | |
 
 
-### Variables
+### Variables and Globals
 
 
-Conditions and actions related to variables aren't listed here. For more info about the actions, conditions, and placeholders related to **variables**, check out the [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
+Conditions and actions related to variables and globals aren't listed here. For more info about the actions, conditions, and placeholders related to **variables and globals**, check out the [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
 
 # Handlers
 
@@ -1212,6 +1212,8 @@ In messages and commands, the following things are placeholders that are automat
 **{cooldown.total}** is replaced with the total TICKS required for the action to cool down.
 
 [**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
+
+[**{global.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** global](https://github.com/jojodmo/CustomItems/wiki/Variables#globals) is set to
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
