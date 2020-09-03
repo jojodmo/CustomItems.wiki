@@ -2,25 +2,25 @@ Variables allow you to store information, like a number or text, on items. Varia
 
 If you want to store variables globally, so that all actions by any player will affect the value, you can use [Globals](https://github.com/jojodmo/CustomItems/wiki/Variables#globals). You can also use placeholders like {player.uuid} in the name of globals to make variables be tied to players, but not items.
 
-Not sure what type of variable to use? Read [Which type of variable should I use](#Which-type-of-variable-should-I-use) below.
+Not sure what type of variable to use? Read [Should I use Variables or Globals](#Should-I-use-Variables-or-Globals) below.
 
-As of right now, most of what you do with variables is done within triggers and actions:
+As of right now, most of what you do with variables and globals is done within triggers and actions:
 
 ```yaml
 handlers:
   rightClick:
     actions:
       -
-        action: addToVariable
-        variable: "myCustomVariable"
+        action: addToGlobal
+        name: "myGlobalVariable"
         amount: 10
       -
         action: setVariable
-        variable: "myCustomVariableDoubled"
+        name: "myCustomVariableDoubled"
         value: "{{variable.myCustomVariable} * 2}"   
 ```
 
-# Which type of variable should I use?
+# Should I use Variables or Globals?
 
 ### Store values on items
 
