@@ -28,6 +28,8 @@ Use normal variables
 
 Use this if you want to make something like an item that "stores" certain things that can later be retrieved (like a stick that stores diamond blocks when right-clicked, and places them when left-clicked).
 
+**BE CAREFUL**: variables apply to **ALL ITEMS** in a stack. So, a player could take a single action with a stack of 64 items, and it would be as if they had taken that same action on 64 individual items. 
+
 If a player drops an item with certain variables on it, and another player picks up the item, that item will still have the same variables on it!
 
 ```yaml
@@ -49,6 +51,9 @@ action: setGlobal
 name: "myPlayerVariable_{player.uuid}"
 value: "{2 * {global.myPlayerVariable_{player.uuid}}}"
 ```
+
+Because each player has a different UUID, the global will be named something different for each player, and each player will get their own individual global!
+
 
 ### Store values per world
 
@@ -93,49 +98,48 @@ handlers:
         message: "You've slayed a total of {global.{target.type}_slays_by_{player.uuid}_in_{player.location.world}} mobs of the type {target.type} in the world {player.location.world}. Good job!"
 ```
 
-# Formatting variables
+# Formatting names
 
-Variables (and globals) should only contain letters, numbers, dashes and underscores. For example, "myVariable_number-1" is a valid variable name, but "my first variable.name" is not valid! Invalid variable names will simply be ignored
+Variables and globals should only contain letters, numbers, dashes and underscores. For example, "myVariable_number-1" is a valid variable name, but "my first variable.name" is not valid! Invalid variable and global names will simply be ignored
 
+# Modifying variables and globals
 
-# Modifying variable on an item
-
-To set a variable to something on an item, you can use the **setVariable** action:
+To set a variable on an item, you can use the **setVariable** action, and to set a global, use **setGlobal**:
 
 ```yaml
 # set myVariableName to whatever `value` is
-action: setVariable
-variable: "myVariableName"
+action: setVariable # use "setGlobal" to set a global rather than per-item variable
+name: "myVariableOrGlobalName"
 
-# You can use placeholders like {player.location.x} or {variable.anotherVariable} here
+# You can use placeholders like {player.location.x}, {variable.anotherVariable}, or {global.anotherGlobal} here
 value: [some value — either a number or "text"]
 ```
 
-You can also use the actions **addToVariable** and **subtractFromVariable** to add or subtract a certain amount from a number variable. This will only work if the variable is a number:
+You can also use the actions **addToVariable** and **subtractFromVariable** to add or subtract a certain amount from a number variable (and similarly, **addToGlobal** and **subtractFromGlobal** for globals). This will only work if the variable/global is a number:
 
 ```yaml
 # add 10 to the variable myNumberVariable
-action: addToVariable
-variable: "myNumberVariable"
+action: addToVariable # use addToGlobal to add to a global
+name: "myNumberVariableOrGlobal"
 amount: 10
 ```
 
-Lastly, you can use the action **deleteVariable** to delete a variable
+Lastly, you can use the action **deleteVariable** to delete a variable, and **deleteGlobal** to delete a global
 
 ```yaml
-action: deleteVariable
-variable: "aVariableIDontWant"
+action: deleteVariable # you can also use deleteGlobal
+name: "aVariableOrGlobalIDontWant"
 ```
 
 # Placeholders
 
-You can use {placeholders} for variables, too! Just use `{variable.myVariableName}`. For a global variable, the placeholder is `{global.myGlobalVariableName}`
+You can use {placeholders} for variables and globals, too! Just use `{variable.myVariableName}`. For a global, the placeholder is `{global.myGlobalName}`
 
 **{{variable.test} round 0} gets rid of any decimal point**
 
-# Checking the value of a variable
+# Checking the value of a variable or global
 
-You can check the value of a variable using the **ifVariables** condition. You can use {placeholders} and operations like `<=` and `>` here, too!
+You can check the value of a variable using the **ifVariables** condition, and globals using **ifGlobals**. You can use {placeholders} and operations like `<=` and `>` here, too!
 
 ```yaml
 ifVariables:
@@ -154,39 +158,60 @@ ifVariables:
   # if myLastVariable is greater than myThirdVariable + myFourthVariable
   "myLastVariable": "> {{variable.myThirdVariable} + {variable.myFourthVariable}}"
 
+ifGlobals:
+  # if the global "myFirstGlobal" is greater than 20
+  "myFirstGlobal": "> 20"
+
 action: sendMessage
 message: "This message will only be sent if all of my variable conditions were met!"
 elseActions:
   -
     action: sendMessage
-    message: "One or more of my variable conditions wasn't met!"
+    message: "One or more of my variable or global conditions wasn't met!"
 ```
 
-# Globals
+# Variables vs Globals
 
-In addition to setting variables on specific items, you can also store global variables! To make the variable global, just replace "variable" with "global" for any action, handler, or placeholder. For example:
+This example illustrates the difference between variables and globals. If you're having trouble, try using these handlers on an item and playing around!
 
 ```yaml
 handlers:
   rightClick:
     actions:
       -
-        ifGlobal:
-          "playerRightClicks_{player.uuid}": "> 1"
-        action: setGlobal
-        variable: "totalNumberOfRightClicksOnServer"
-        value: "{global.totalNumberOfRightClicksOnServer + 1}"
+        action: addToGlobal
+        name: "totalNumberOfRightClicksOnServer"
+        value: 1
+     -
+        action: addToGlobal
+        name: "totalNumberOfRightClicksIn_{player.location.world}"
+        value: 1
       -
         action: addToGlobal
-        variable: "playerRightClicks_{player.uuid}"
-        value: 1    
+        name: "totalNumberOfRightClicksBy_{player.uuid}"
+        value: 1
+      -
+        action: addToGlobal
+        name: "totalNumberOfRightClicksBy_{player.uuid}_in_{player.location.world}"
+        value: 1
+      -
+        action: addToVariable
+        name: "numberOfRightClicksWithThisItem"
+        variable: 1
+      -
+        action: sendMessage
+        messages:
+          - "Total Server Right Clicks: {global.totalNumberOfRightClicksOnServer}"
+          - "Total Right Clicks in {player.location.world}: {totalNumberOfRightClicksIn_{player.location.world}}"
+          - "Total Right Clicks by {player.uuid}: {global.totalNumberOfRightClicksBy_{player.uuid}}"
+          - "Total Right Clicks by {player.uuid} in {player.location.world}: {global.totalNumberOfRightClicksBy_{player.uuid}_in_{player.location.world}}"
+          - "Number of Right-Clicks on this item": "{variable.numberOfRightClicksWithThisItem}"
 ```
 
 ### Per-player globals
 
 You can use {placeholders} in the names of global variables! 
 
-So, if you want to set a global variable for a certain player, you can use something like "{player.uuid}_myVariableName" as the name of the variable (check out the example above). Because each player has a different UUID, the global variable will be named something different for each player, and each player will get their own individual global variable!
 
 # Example
 
@@ -201,7 +226,7 @@ Lastly, the item also uses global variables to count the total number of times e
 
 name: "diamondBlockStoringStick"
 item:
-  material: "minecraft:STICK"
+  material: "minecraft:DIAMOND_HOE"
   displayName: "&bDiamond Block Storing Stick"
   lore:
     - "Right-click a diamond block to store it"
