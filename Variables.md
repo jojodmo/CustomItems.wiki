@@ -1,6 +1,8 @@
 Variables allow you to store information, like a number or text, on items. Variables are unique to each item, so a player could have several of the same CustomItems, each with different variables with different values!
 
-If a player drops an item with certain variables on it, and another player picks up the item, that item will still have the same variables on it!
+If you want to store variables globally, so that all actions by any player will affect the value, you can use [Globals](https://github.com/jojodmo/CustomItems/wiki/Variables#globals). You can also use placeholders like {player.uuid} in the name of globals to make variables be tied to players, but not items.
+
+Not sure what type of variable to use? Read [Which type of variable should I use](#Which-type-of-variable-should-I-use) below.
 
 As of right now, most of what you do with variables is done within triggers and actions:
 
@@ -16,6 +18,79 @@ handlers:
         action: setVariable
         variable: "myCustomVariableDoubled"
         value: "{{variable.myCustomVariable} * 2}"   
+```
+
+# Which type of variable should I use?
+
+### Store values on items
+
+Use normal variables
+
+Use this if you want to make something like an item that "stores" certain things that can later be retrieved (like a stick that stores diamond blocks when right-clicked, and places them when left-clicked).
+
+If a player drops an item with certain variables on it, and another player picks up the item, that item will still have the same variables on it!
+
+```yaml
+ifVariable:
+  "myVariable": ">= 0"
+action: setVariable
+variable: "myVariableName"
+value: "{variable.myVariableName * 2}"
+```
+
+### Store values on players
+
+Use global variables with `{player.uuid}` somewhere in the name
+
+```yaml
+ifGlobal:
+  "myPlayerVariable_{player.uuid}": ">= 0"
+action: setGlobal
+name: "myPlayerVariable_{player.uuid}"
+value: "{2 * {global.myPlayerVariable_{player.uuid}}}"
+```
+
+### Store values per world
+
+Use global variables with `{player.location.world}` somewhere in the name
+
+```yaml
+ifGlobal:
+  "myWorldVariable_{player.location.world}": ">= 0"
+action: setGlobal
+name: "myWorldVariable_{player.location.world}"
+value: "{2 + {global.myWorldVariable_{player.location.world}}}"
+```
+
+### Store values globally
+
+Use a unique global variable name
+
+```yaml
+ifGlobal:
+  "myGlobalValue": ">= 0"
+action: setGlobal
+name: "myGlobalValue"
+value: "{global.myGlobalValue + 2}"
+```
+
+### Combinations
+
+You can add as many placeholders as you want in global variable names! So, for example, if you wanted to store something on each player for the number of times they did something with a certain target mod type in a certain world, you should use `{player.uuid}`, `{target.type}`, and `{player.location.world}` in the name of the variable.
+
+For example, to store the number of times a certain player
+
+```yaml
+handlers:
+  slayMob:
+    actions:
+      -
+        action: addToGlobal
+        name: "{target.type}_slays_by_{player.uuid}_in_{player.location.world}"
+        value: 1
+      -
+        action: sendMessage
+        message: "You've slayed a total of {global.{target.type}_slays_by_{player.uuid}_in_{player.location.world}} mobs of the type {target.type} in the world {player.location.world}. Good job!"
 ```
 
 # Formatting variables
