@@ -14,7 +14,7 @@ You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handler
 
 There's also [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters) that let you do things like give actions a certain chance of running (like, make this action run 10% of the time, and make this one run 90% of the time), or giving actions a cooldown (like, only let this action happen every 10 minutes).
 
-Lastly, you can use [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) to store information on items. For example, you could store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond!
+Lastly, you can use [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) to store information on items (or globally). For example, you could use variables to store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond! You could use globals to make a quest book that gives players a gold ingot for every 10 wood they mine with your custom pickaxe.
 
 You can read more about how you format Handlers, Actions, and Conditions in your item yml files by reading below! There's also a long list of all of the possible handlers, actions, and conditions you can use, which you can scan through to find what you're looking for!
 
