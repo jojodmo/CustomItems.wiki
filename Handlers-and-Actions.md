@@ -14,7 +14,7 @@ You can use [{placeholders}](https://github.com/jojodmo/CustomItems/wiki/Handler
 
 There's also [Special action parameters](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#special-action-parameters) that let you do things like give actions a certain chance of running (like, make this action run 10% of the time, and make this one run 90% of the time), or giving actions a cooldown (like, only let this action happen every 10 minutes).
 
-Lastly, you can use [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables) to store information on items. For example, you could store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond!
+Lastly, you can use [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) to store information on items. For example, you could store how many times the player has hit a creeper with your custom sword, and then reward them once they've hit 100 creepers by running an action that gives them a diamond!
 
 You can read more about how you format Handlers, Actions, and Conditions in your item yml files by reading below! There's also a long list of all of the possible handlers, actions, and conditions you can use, which you can scan through to find what you're looking for!
 
@@ -113,7 +113,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 ### Variables and Globals
 
 
-Conditions and actions related to variables and globals aren't listed here. For more info about the actions, conditions, and placeholders related to **variables and globals**, check out the [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables) page!
+Conditions and actions related to variables and globals aren't listed here. For more info about the actions, conditions, and placeholders related to **variables and globals**, check out the [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) page!
 
 # Handlers
 
@@ -1179,6 +1179,8 @@ In messages and commands, the following things are placeholders that are automat
 
 **{player}** OR **{player.name}** is replaced with the player's name
 
+**{player.uuid}** is replaced with the player's UUID
+
 **{player.health}** is replaced with the player's health. On the normal health scale, this will be "20.0" at its max. With full health, "{player.health / 2} hearts" would turn into "10 hearts"
 
 **{player.exp}** replaced with the total number of **experience points** the player has (This doesn't reset on level up or down)
@@ -1193,7 +1195,9 @@ In messages and commands, the following things are placeholders that are automat
 
 **{player.food}** is replaced with the players food
 
-**{target.name}** is replaced with the targets name
+**{target.name}** is replaced with the target's name
+
+**{target.uuid}** is replaced with the target's UUID
 
 **{target.type}** is replaced with the targets type
 
@@ -1211,9 +1215,9 @@ In messages and commands, the following things are placeholders that are automat
 
 **{cooldown.total}** is replaced with the total TICKS required for the action to cool down.
 
-[**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
+[**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
 
-[**{global.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** global](https://github.com/jojodmo/CustomItems/wiki/Variables#globals) is set to
+[**{global.GLOBAL_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**GLOBAL_NAME** global](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
