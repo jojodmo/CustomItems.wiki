@@ -15,13 +15,13 @@ handlers:
       -
         action: setVariable
         variable: "myCustomVariableDoubled"
-        value: "{{variable.myCustomVariable} * 2}"
-      
+        value: "{{variable.myCustomVariable} * 2}"   
 ```
 
 # Formatting variables
 
-Variables should only contain letters, numbers, dashes and underscores. For example, "myVariable_number-1" is a valid variable name, but "my first variable.name" is not valid! Invalid variable names will simply be ignored
+Variables (and globals) should only contain letters, numbers, dashes and underscores. For example, "myVariable_number-1" is a valid variable name, but "my first variable.name" is not valid! Invalid variable names will simply be ignored
+
 
 # Modifying variable on an item
 
@@ -54,7 +54,7 @@ variable: "aVariableIDontWant"
 
 # Placeholders
 
-You can use {placeholders} for variables, too! Just use `{variable.myVariableName}`
+You can use {placeholders} for variables, too! Just use `{variable.myVariableName}`. For a global variable, the placeholder is `{global.myGlobalVariableName}`
 
 **{{variable.test} round 0} gets rid of any decimal point**
 
@@ -87,11 +87,39 @@ elseActions:
     message: "One or more of my variable conditions wasn't met!"
 ```
 
+# Globals
+
+In addition to setting variables on specific items, you can also store global variables! To make the variable global, just replace "variable" with "global" for any action, handler, or placeholder. For example:
+
+```yaml
+handlers:
+  rightClick:
+    actions:
+      -
+        ifGlobal:
+          "playerRightClicks_{player.uuid}": "> 1"
+        action: setGlobal
+        variable: "totalNumberOfRightClicksOnServer"
+        value: "{global.totalNumberOfRightClicksOnServer + 1}"
+      -
+        action: addToGlobal
+        variable: "playerRightClicks_{player.uuid}"
+        value: 1    
+```
+
+### Per-player globals
+
+You can use {placeholders} in the names of global variables! 
+
+So, if you want to set a global variable for a certain player, you can use something like "{player.uuid}_myVariableName" as the name of the variable (check out the example above). Because each player has a different UUID, the global variable will be named something different for each player, and each player will get their own individual global variable!
+
 # Example
 
 Here's an example of a variable that allows a player to "store" a diamond blocks by right-clicking them, and then allows the player to "place" the diamond block by hitting a dirt block.
 
-In this example, every time a player hits a diamond block, it gets removed and the stick's variable "diamondBlocks" goes up by one. Then, when they hit a dirt block, if "diamondBlocks" is greater than zero, the dirt block turns into a diamondBlock. Otherwise, they get a message
+In this example, every time a player hits a diamond block, it gets removed and the stick's variable "diamondBlocks" goes up by one. Then, when they hit a dirt block, if "diamondBlocks" is greater than zero, the dirt block turns into a diamondBlock. Otherwise, they get a message.
+
+Lastly, the item also uses global variables to count the total number of times each player has used the diamondBlockStoringStick — the global variable "diamondBlockStoringStickTotalUses_{player.uuid}" goes up every time a player right-clicks a diamond block (but it never goes down)
 
 ```yaml
 # in items/diamondBlockStoringStick.yml
@@ -119,6 +147,13 @@ handlers:
             # add one to the variable "diamondBlocks"
             action: addToVariable
             variable: "diamondBlocks"
+            amount: 1
+          -
+            # add one to the global "diamondBlockStoringStickTotalUses" for the player
+            # because we want to store a different number for each player, we'll need to
+            # use the {player.uuid} placeholder in the variable name
+            action: addToVariable
+            variable: "diamondBlockStoringStickTotalUses_{player.uuid}"
             amount: 1
           -
             # set the clicked block to air
@@ -167,4 +202,10 @@ handlers:
                 # send the player a message!
                 action: sendMessage
                 message: "&eYou don't have any diamond blocks stored! &bright-click a diamond block with this stick to store it!"
-                
+  
+  # when the player right clicks air, tell them how many times they've used the diamond block storing stick in total
+  rightClickAir:
+    actions:
+      -
+        action: sendMessage
+        message: "You've used the diamond block storing stick a total of {global.diamondBlockStoringStickTotalUses_{player.uuid}} times"            
