@@ -52,7 +52,7 @@ These examples files are for Minecraft 1.14 and above **ONLY**  https://s3.amazo
 
 **Creating a Custom Item** [Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)<br>
 **Custom Item Reference** [Custom Item Reference](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference)<br>
-**Adding Variables to Items** [Variables](https://github.com/jojodmo/CustomItems/wiki/Variables)<br>
+**Adding Variables and Globals to Items** [Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-Globals)<br>
 **Creating a Custom Block** [Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)<br>
 **Custom Block Reference** [Custom Block Reference](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)<br>
 **Adding Custom Textures to Items** [Adding Custom Textures to Items](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)<br>
