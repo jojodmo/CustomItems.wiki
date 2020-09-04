@@ -1,10 +1,11 @@
-Variables allow you to store information, like a number or text, on items. Variables are unique to each item, so a player could have several of the same CustomItems, each with different variables with different values!
+**Variables** allow you to store information, like a number or text, on items. Variables are unique to each item, so a player could have several of the same CustomItems, each with different variables with different values!
 
-If you want to store variables globally, so that all actions by any player will affect the value, you can use [Globals](https://github.com/jojodmo/CustomItems/wiki/Variables#globals). You can also use placeholders like {player.uuid} in the name of globals to make variables be tied to players, but not items.
+[**Globals**] allow you to store information globally for the entire server. You can use placeholders like {player.uuid} in the name of global variables to make them only affect certain players, or {player.location.world} to make them only affect certain worlds.
 
-Not sure what type of variable to use? Read [Should I use Variables or Globals](#Should-I-use-Variables-or-Globals) below.
+Not sure whether you should use variables or globals? Read [Should I use Variables or Globals](#Should-I-use-Variables-or-Globals) below.
 
-As of right now, most of what you do with variables and globals is done within triggers and actions:
+As of right now, most of what you do with variables and globals is done within triggers and actions. You can store any number (including decimals) in globals and variables, as well as "strings of text"
+
 
 ```yaml
 handlers:
@@ -13,11 +14,19 @@ handlers:
       -
         action: addToGlobal
         name: "myGlobalVariable"
-        amount: 10
+        amount: 10.2
+      -
+        action: setGlobal
+        name: "myPerPlayerGlobal_{player.uuid}"
+        value: -3827.11
       -
         action: setVariable
         name: "myCustomVariableDoubled"
-        value: "{{variable.myCustomVariable} * 2}"   
+        value: "{{variable.myCustomVariable} * 2}"
+      -
+        action: setVariable
+        name: "lastUUIDUsed"
+        value: "{player.uuid}"
 ```
 
 # Should I use Variables or Globals?
