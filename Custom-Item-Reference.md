@@ -27,6 +27,8 @@ For custom items, use the custom item's unique id (yml file name). For Minecraft
 
 [Minecraft Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
+If you're using *Minecraft 1.13 and below*, you can sometimes use data values in the item name (for example, in crafting recipes). In this case, just add a colon after the item name, followed by the data value. For example, `ink_sack:7` or `minecraft:ink_sack:7`.
+
 ### Referencing Colors
 On any "color" attribute, you can provide a six-character hexadecimal color code like "00AAFF" or "E41517". Google "hex color code picker".
 
