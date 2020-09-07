@@ -214,7 +214,7 @@ handlers:
           - "Total Right Clicks in {player.location.world}: {totalNumberOfRightClicksIn_{player.location.world}}"
           - "Total Right Clicks by {player.uuid}: {global.totalNumberOfRightClicksBy_{player.uuid}}"
           - "Total Right Clicks by {player.uuid} in {player.location.world}: {global.totalNumberOfRightClicksBy_{player.uuid}_in_{player.location.world}}"
-          - "Number of Right-Clicks on this item": "{variable.numberOfRightClicksWithThisItem}"
+          - "Number of Right-Clicks on this item {variable.numberOfRightClicksWithThisItem}"
 ```
 
 ### Per-player globals
