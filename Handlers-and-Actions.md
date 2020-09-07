@@ -1,5 +1,6 @@
 
 
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -32,6 +33,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | rightClickBlock | When a player right-clicks a block with this item |  | leftClickBlock | When a player hits a block with this item |
 | rightClickMob | When a player right-clicks a mob with this item |  | hitMob | When a player hits a mob with this item |
 | rightClickPlayer | When a player right-clicks another player with this item |  | hitPlayer | When a player hits another player with this item |
+|  |  |  | slayMob | When a player kills a mob with this item |
 |  |  |  |  |  |
 | [inMainHand](Handlers-and-Actions#inMainHand) | While item is in a player's main hand |  | [inOffHand](Handlers-and-Actions#inOffHand) | While item is in a player's off hand (Shield slot) |
 | [inInventory](Handlers-and-Actions#inInventory) | While item is in a player's inventory |  | [wearing](Handlers-and-Actions#wearing) | While a player is wearing this item |
