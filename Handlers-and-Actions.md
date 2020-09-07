@@ -1217,9 +1217,9 @@ In messages and commands, the following things are placeholders that are automat
 
 **{cooldown.total}** is replaced with the total TICKS required for the action to cool down.
 
-[**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
+[**{variable.VARIABLE_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**VARIABLE_NAME** variable](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) is set to
 
-[**{global.GLOBAL_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**GLOBAL_NAME** global](https://github.com/jojodmo/CustomItems/wiki/Variables) is set to
+[**{global.GLOBAL_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**GLOBAL_NAME** global](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) is set to
 
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
