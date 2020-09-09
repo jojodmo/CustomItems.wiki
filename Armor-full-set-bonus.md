@@ -7,6 +7,7 @@ First head to the file below
 ### armor.yml
   <b>This file is found in your plugin folder inside CustomItems</b>
 Inside this file you will set the armor category ands the effect you would like it to give, you can give multiple effects in one like below. Is giving glowing and increase damage.
+See [Minecraft Potion Type List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) for the names of the Minecraft potion effects
 ```yaml
 categories:
   mygreatarmor:
