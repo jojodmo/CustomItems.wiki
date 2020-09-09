@@ -1,0 +1,82 @@
+
+
+
+# Armor full set bonus
+Whats a full set bonus?:
+Give the player the following potion effects while they are wearing the full set of armor
+
+First head to the file below
+
+### armor.yml
+  <b>This file is found in your plugin folder inside CustomItems</b>
+
+```yaml
+categories:
+  mygreatarmor:
+    # handlers for this armor category
+    handlers:
+      # if the player is wearing a full set of armor in this category, do this:
+      wearingFullSet:
+        # give the player the following potion effects while they are wearing the full set
+        # of armor
+        effects:
+          -
+            potion: "GLOWING"
+          -
+            potion: "INCREASE_DAMAGE"
+            strength: 2
+            particles: false
+            showIcon: true
+            
+  myOtherArmorCategory:
+    # this file can hold as many Categorys as you want
+
+```
+After you have added you Category in this exmaple its mygreatarmor - You then need to add the name of the category to all your armor pieces
+
+greatarmor_helmet.yml
+```yaml
+name: mygreatarmor_helmet
+item:
+  material: DIAMOND_HELMET
+  displayName: 'mygreatarmor Helmet'
+  lore:
+  - '&7&oDurability: 450 / 450'
+armor:
+  category: mygreatarmor
+```
+greatarmor_chestplate.yml
+```yaml
+name: mygreatarmor_chestplate
+item:
+  material: DIAMOND_CHESTPLATE
+  displayName: 'mygreatarmor Chestplate'
+  lore:
+  - '&7&oDurability: 450 / 450'
+armor:
+  category: mygreatarmor
+```
+greatarmor_leggings.yml
+```yaml
+name: mygreatarmor_leggings
+item:
+  material: DIAMOND_LEGGINGS
+  displayName: 'mygreatarmor Leggings'
+  lore:
+  - '&7&oDurability: 450 / 450'
+armor:
+  category: mygreatarmor
+```
+greatarmor_boots.yml
+```yaml
+name: mygreatarmor_boots
+item:
+  material: DIAMOND_BOOTS
+  displayName: 'mygreatarmor Boots'
+  lore:
+  - '&7&oDurability: 450 / 450'
+armor:
+  category: mygreatarmor
+```
+
+Then restart your server and your done
