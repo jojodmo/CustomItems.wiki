@@ -79,4 +79,4 @@ armor:
   category: mygreatarmor
 ```
 
-Then restart your server and your done
+Then restart your server and your done **Warning if you don't restart your server it will not work**
