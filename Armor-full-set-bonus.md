@@ -6,7 +6,7 @@ First head to the file below
 
 ### armor.yml
   <b>This file is found in your plugin folder inside CustomItems</b>
-
+Inside this file you will set the armor category ands the effect you would like it to give, you can give multiple effects in one like below. Is giving glowing and increase damage.
 ```yaml
 categories:
   mygreatarmor:
@@ -76,4 +76,4 @@ armor:
   category: mygreatarmor
 ```
 
-Then restart your server and you're done (if you don't restart your server it will not work)
+Then restart your server and your done
