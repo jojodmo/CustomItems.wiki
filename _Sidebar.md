@@ -9,13 +9,14 @@
 
 ### Setting up your Custom Items / Blocks
 **[Creating a Crafting/Smelting Recipe](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list)**<br>
-**[Adding handlers and actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)**<br>
+**[Adding handlers and actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)**<br><br>
+**[Armor fullset bonus](https://github.com/jojodmo/CustomItems/wiki/Armor-full-set-bonus#armor-full-set-bonus)**<br>
 
 ### Custom Textures<br>
 **[Automatic Resource Pack Generation](https://github.com/jojodmo/CustomItems/wiki/Automatic-Resource-Pack-Generation)**<br><br>
 **[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)**<br>
 **[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)**<br><br>
-[Armor/Shield Textures using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures)
+**[Armor/Shield Textures using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures)**
 
 
 ### Other Custom Item/Block Options<br>
