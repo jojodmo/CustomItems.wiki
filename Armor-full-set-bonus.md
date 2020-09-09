@@ -1,6 +1,3 @@
-
-
-
 # Armor full set bonus
 Whats a full set bonus?:
 Give the player the following potion effects while they are wearing the full set of armor
@@ -79,4 +76,4 @@ armor:
   category: mygreatarmor
 ```
 
-Then restart your server and your done
+Then restart your server and you're done (if you don't restart your server it will not work)
