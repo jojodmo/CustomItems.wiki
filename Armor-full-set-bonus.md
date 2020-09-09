@@ -21,15 +21,15 @@ categories:
         # of armor
         effects:
           -
-            potion: "GLOWING"
+            potion: "GLOWING" #effect one
           -
-            potion: "INCREASE_DAMAGE"
+            potion: "INCREASE_DAMAGE" #the second effect
             strength: 2
             particles: false
             showIcon: true
             
   myOtherArmorCategory:
-    # this file can hold as many Categorys as you want
+    # this file can hold as many Categorys as you want with as many effects as you want
 
 ```
 After you have added you Category in this exmaple its mygreatarmor - You then need to add the name of the category to all your armor pieces
