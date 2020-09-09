@@ -5,6 +5,10 @@ Note that this is non-functional, but when a server with Custom Items installed 
 ## ItemBridge
 If you just want to parse a String into an ItemStack, check out [ItemBridge](https://polymart.org/resource/4)! It's super simple to add to your plugin, and lets you parse strings into Minecraft items, CustomItem items, and items from other plugins, with ease!
 
+## Block Storage Format
+
+If you're interested in the way CustomItems stores blocks, see [CustomItems region storage format](https://github.com/jojodmo/CustomItems/wiki/CustomItems-region-storage-format)
+
 # API Documentation
 
 One way you can check if the server has Custom Items installed by using
