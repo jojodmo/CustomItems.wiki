@@ -24,7 +24,12 @@ nativeItemPermissionExclusions:
   - EMERALD
 
 
-# How custom blocks can be stored. Valid options are "sqlite", "mysql", and "yaml"
+# How custom blocks can be stored. Valid options are "CustomItems", "sqlite", "mysql", and "yaml"
+#
+# --
+# "CustomItems" will store all custom blocks in CustomItem's custom block storage. THIS IS WHAT YOU SHOULD BE USING.
+# THIS REQUIRES NO ADDITIONAL SETUP
+# --
 #
 # --
 # "yaml" will store all custom blocks in the file blocks.yml. THIS IS NOT RECOMMENDED.
@@ -34,15 +39,17 @@ nativeItemPermissionExclusions:
 #
 # --
 # "sqlite" will store all custom blocks in an SQLite database.
-# THIS IS MUCH
+# THIS IS MUCH BETTER THAN YAML, but you should use "CustomItems" instead
 # MEDIUM-SPEED OPTION
 # --
 #
 # --
 # "mysql" will store all custom blocks in a MySQL database. You
 # must provide the credentials for this database below under blockStorageMySQL
-# FASTEST OPTION, IF YOUR DATABASE IS SET UP WELL
-# IF YOUR DATABASE DOESN'T HAVE ENOUGH MEMORY (RAM), THIS COULD SLOW DOWN YOUR SERVER
+# ONLY USE THIS IF YOU NEED TO HAVE YOUR BLOCKS IN A MySQL DATABASE
+#
+# IF YOUR DATABASE DOESN'T HAVE ENOUGH MEMORY (RAM), OR A GOOD CONNECTION,
+# THIS CAN AND WILL SLOW DOWN YOUR SERVER, A LOT
 # --
 #
 # If you were previously using YAML storage and would like to switch to MySQL,
@@ -55,8 +62,8 @@ nativeItemPermissionExclusions:
 # Likewise, to migrate from YAML to SQLite, you can run "customitems blockstorage migrate YAML SQLite"
 # And from SQLite to MySQL you can use "customitems blockstorage migrate SQLite MySQL"
 #
-# default: sqlite
-blockStorageFormat: sqlite
+# default: CustomItems
+blockStorageFormat: CustomItems
 
 # Information about the SQLite database for storing blocks
 # This is only used when blockStorageFormat above is set to "sqlite"
@@ -88,9 +95,9 @@ blockStorageMySQL:
   maxReconnects: 4
 
 
-# Set to true if you want your server to crash if your items.yml file is invalid
+# Set to true if you want your server to crash if one of your item yml files is invalid
 # This is NOT RECOMMENDED, and should only be used when a custom item being
-# treated as a normal Minecraft item, or one of the custom items not working
+# treated as a normal Minecraft item, or one of the custom items not working,
 # would have dire consequences.
 #
 # default: false
@@ -100,14 +107,21 @@ forceCrashOnInvalidItem: false
 # Set to true if you want your server to crash if it can not connect to your MySQL server.
 # This is NOT RECOMMENDED, and should only be used when a custom block being
 # treated as a normal Minecraft block, or one of the custom blocks not working
-# would have dire consequences. If you're using yaml storage, your server will
-# never be forced to crash.
+# would have dire consequences.
 #
 # default: false
 forceCrashOnInvalidMySQL: false
 
+# Set to true if you want your server to crash if CustomItems can't load a block storage file
+# This is NOT RECOMMENDED, and should only be used when a custom block being
+# treated as a normal Minecraft block, or one of the custom blocks not working
+# would have dire consequences.
+#
+# default: false
+forceCrashOnInvalidBlockStorage: true
+
 # The language the plugin should use (some things may still be in english)
-# Valid languages as of now are "en" (english), "it" (italian), "cn" (chinese), "de" (german), and "cz" (czech)
+# Valid languages as of now are "en" (english), "cn" (chinese), "tk" (turkish), "fr" (french), "it" (italian), "de" (german), and "cz" (czech)
 #
 # default: en
 language: en
@@ -130,7 +144,7 @@ useOldResourcePackFormat: false
 # decline or your resource pack or the download fails.
 # Keep in mind that this may have an adverse effect on your playerbase.
 #
-# Players with the permission customitems.resourcePack.ignore will not
+# Players with the permission customitems.resourcepack.ignore will not
 # be kicked
 #
 # default: false
@@ -154,6 +168,14 @@ resourcePackDownloadFailedKickMessage: "The resource pack did not successfully d
 # Will see the fallback Minecraft texture for custom textured blocks
 #
 # You can set a block's fallback texture under "fallback" in the "texture" section of the "blocks" section in your item yml file
+# Like this:
+# # in myBlock.yml
+# item: #...
+# block:
+#  texture:
+#    textureID: 42
+#    fallback: "minecraft:COBBLESTONE"
+# end of myBlock.yml
 #
 # default: false
 doFallbackTextures: false
@@ -163,7 +185,7 @@ doFallbackTextures: false
 # If "doFallbackTextures" is "true", and a custom-textured block doesn't have a fallback texture,
 # players will see the block like this Minecraft block instead.
 #
-# You can ONLY set this to a Minecraft block (like "minecraft:GOLD_BLOCK" or "minecraft:COBBLESTONE") - can not be
+# You can ONLY set this to a Minecraft block (like "minecraft:GOLD_BLOCK" or "minecraft:COBBLESTONE") - it CAN NOT be
 # an non-placeable item.
 #
 # default: NULL
