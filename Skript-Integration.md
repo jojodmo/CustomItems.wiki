@@ -13,13 +13,17 @@ You can also use %player% to get the player, and %block% to get the block, if th
 Additionally, you can check if an item is a custom item using Skript. Just use `%item% is a custom item with the id "myCustomItemID"` or `%item% is not a custom item with the id "myCustomItemID"`. For example, you could run something only if the player's tool is a CustomItem with the id "myCustomItem"
 
 ```skript
+if %itemtype% is a Custom Item with the id "item id here"
+
 if the player's tool is a Custom Item with the id "magicStick":
 ```
 
 You could also check if a block is a custom block!
 
 ```skript
-if the block is a Custom Item with the id "myBlock":
+if %block% is a Custom Item block with the id "myBlock"
+
+if the block is a Custom Item block with the id "myBlock":
 ```
 
 
@@ -55,7 +59,7 @@ on CustomItems handle:
            broadcast "%player% is holding a magicStick!"
 
            # Only run this if the player hit a block with the id "myBlock"
-           if the block is a CustomItem with the id "myBlock":
+           if the block is a CustomItem block with the id "myBlock":
              broadcast "%player% just hit a custom myBlock with a magicStick!"
 ```
 
