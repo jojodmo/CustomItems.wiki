@@ -83,6 +83,9 @@ Does not allow the player to run `/customitems give @a`
 ### customitems.giveall<br>
 Allows the usage of `/customitems give @a <item>`, which gives all players `<item>`
 
+### customitems.take<br>
+Allows the usage of `/customitems take
+
 ### customitems.create<br>
 Allows usage of /customitems create and /customitems edit
 
