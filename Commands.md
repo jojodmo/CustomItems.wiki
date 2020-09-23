@@ -14,6 +14,7 @@ Arguments in <> are optional
 |scan|Prints internal information about the item in the player's hand — it's item ID and the variables on it| | Admin Command
 |give|Gives a player a number of a custom item | [Player] [Item] <Amount> | Default amount is 1
 |get|Gives yourself a number of a custom item | [Item] <Amount> | Default amount is 1
+|take|Takes <amount> of [item] from the player | [item] <amount> | default amount is 1
 |create|Opens a GUI to create a custom item|[ItemID]
 |edit|Opens a GUI to edit a custom item|[ItemID]
 |setblock|Sets the block at the specified location to the item ID provided|[ItemID] [world] [x-coord] [y-coord] [z-coord]
