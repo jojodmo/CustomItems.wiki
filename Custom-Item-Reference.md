@@ -386,11 +386,16 @@ item:
 
 The simplest way is to set a selection of attributes for a specified slot, or multiple slots (the "selection of attributes" method):
 
+
+    Valid options for the attribute name are
+    "armor" > "armorToughness" > "attackDamage"
+    "attackKnockback" > "attackSpeed" > "flyingSpeed"
+    "knockbackResistance" > "luck" > "maxHealth" > "speed"
+
 ```yml
 item:
   attributes:
     [slot 1 name]: (string — options: "mainHand", "offHand", "feet", "legs", "chest", and "head" | default: "mainHand" and "offHand")
-      # Valid options for attribute name are "maxHealth", "speed", "attackDamage", "armor", "armorToughness", "attackSpeed", "luck"
       [attribute 1 name]: [decimal]
       (attribute 2 name): [decimal]
       # For example,
