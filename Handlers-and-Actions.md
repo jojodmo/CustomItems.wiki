@@ -7,7 +7,7 @@ Handlers and actions are a way of telling your item to do something (_run an **a
 
 [Handlers](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#handlers) are things that are handled, or things that trigger actions to happen, like `rightClickAir` — when a player right clicks air with this item, or `drop` — when a player drops this item, and lots more!
 
-[Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters) are the things that happen when one of your handlers gets triggered. For example, `sendMessage` — send the player a message, `runConsoleCommand` — run a command from the console, or `damageItemUsed` — damage the item the player used, and many many more!
+[Actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#actions-and-parameters) are the things that happen when one of your handlers gets triggered. For example, `sendMessage` — send the player a message, `consoleRunCommand` — run a command from the console, or `damageItemUsed` — damage the item the player used, and many many more!
 
 [Conditions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#conditions) are ways of making sure certain conditions are met before an action runs. For example, `ifHasPermission` — if the player has the given permission, `ifSneaking` — if the player is sneaking, and so many more! You can even use [Operators](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#operators-in-conditions) in conditions
 
