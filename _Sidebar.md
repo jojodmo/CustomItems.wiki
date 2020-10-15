@@ -8,16 +8,15 @@
 **[Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)**<br>
 
 ### Setting up your Custom Items / Blocks
-**[Creating a Crafting/Smelting Recipe](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list)**<br>
+[Creating a Crafting/Smelting Recipe](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list)<br>
 **[Adding handlers and actions](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions)**<br>
-**[Variables and Globals](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals)**<br><br>
-**[Armor full-set bonus](https://github.com/jojodmo/CustomItems/wiki/Armor-full-set-bonus#armor-full-set-bonus)**<br>
+[Armor full-set bonus](https://github.com/jojodmo/CustomItems/wiki/Armor-full-set-bonus#armor-full-set-bonus)<br>
 
 ### Custom Textures<br>
 **[Automatic Resource Pack Generation](https://github.com/jojodmo/CustomItems/wiki/Automatic-Resource-Pack-Generation)**<br><br>
-**[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)**<br>
-**[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)**<br><br>
-**[Armor/Shield Textures using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures)**
+[Custom Item Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items)<br>
+[Custom Block Textures](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Blocks)<br><br>
+[Armor/Shield Textures using OptiFine](https://github.com/jojodmo/CustomItems/wiki/Using-Optifine-for-Armor-Textures)
 
 
 ### Other Custom Item/Block Options<br>
@@ -31,7 +30,7 @@
 ### Plugin Setup<br>
 **[Commands](https://github.com/jojodmo/CustomItems/wiki/Commands)**<br>
 **[Permissions](https://github.com/jojodmo/CustomItems/wiki/Permissions)**<br>
-**[Default Config Files](https://github.com/jojodmo/CustomItems/wiki/Default-Configuration-Files)**<br>
+[Default Config Files](https://github.com/jojodmo/CustomItems/wiki/Default-Configuration-Files)<br>
 
 ### Other<br>
 **[Developer API](https://github.com/jojodmo/CustomItems/wiki/Developer-API)**<br>
