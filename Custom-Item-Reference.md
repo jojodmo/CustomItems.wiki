@@ -371,6 +371,8 @@ blastResistance stacks on top of strength to decrease the damage more
 
 Attributes are a way that Minecraft adds buffs/debuffs to items. You can learn more about them on the [Minecraft Wiki](https://minecraft.gamepedia.com/Attribute) The attributes key should go under the "item" key.
 
+Valid options for the attribute name are "armor", "armorToughness", "attackDamage", "attackKnockback", "attackSpeed", "flyingSpeed", "knockbackResistance", "luck", "maxHealth", and "speed". You can read more about them on the [Minecraft Wiki](https://minecraft.gamepedia.com/Attribute)
+
 There are three ways to set attributes. If after you read one of them you would like to see an example, check out the [Custom Item Reference Example](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#custom-item-reference-example) below
 
 If you're looking for a quick way to add attributes to an item, you can use this method to apply the given attribute to the item when it's in the player's main hand or off hand *only*. If you want it to apply while the player is wearing it, for example, use one of the other methods below
@@ -385,12 +387,6 @@ item:
 ```
 
 The simplest way is to set a selection of attributes for a specified slot, or multiple slots (the "selection of attributes" method):
-
-
-    Valid options for the attribute name are
-    "armor" > "armorToughness" > "attackDamage"
-    "attackKnockback" > "attackSpeed" > "flyingSpeed"
-    "knockbackResistance" > "luck" > "maxHealth" > "speed"
 
 ```yml
 item:
