@@ -1254,6 +1254,17 @@ Additionally, you can round numbers using the `round <decimal points>` operator:
 
 If the player's x location were 712.572, then `{player.location.x round 0}` would be 713, `{player.location.x round 1}` would be 712.6, and `{player.location.x round 2}` would be 712.57
 
+## Using CustomItems with Placeholder API
+
+You can also use placeholders from Placeholder API (PAPI) in CustomItems! To do so, just wrap the placeholder with percent signs (NOT curly braces). For example, 
+
+```yaml
+action: sendMessages
+messages:
+  - "Using a CustomItems placeholder, you're in the world {player.location.world}"
+  - "Using a PAPI placeholder, you're in the world %player_world%" # notice how there's no curly braces around the PAPI placeholder
+```
+
 ## Nested Placeholders
 
 You can nest placeholders and do operations using multiple placeholders, too! However, you can only ever do an operation using two things at a time. **curly braces are like parentheses in math** — the things 'deeper' in curly braces get evaluated first:<br>
