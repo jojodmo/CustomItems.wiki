@@ -66,8 +66,6 @@ Support Custom Items by using our referral links when you sign up for things onl
 
 **amazon.com** — every time you want to go to Amazon to buy something, use the link http://bit.ly/minecraft-amazon
 
-**enjin.com** — server website/donation hosting — sign up using the link https://www.enjin.com/?ref=6494933
-
 **fiverr.com** — marketplace where you can order things like custom plugins, server videos, and more — sign up using the link https://track.fiverr.com/visit/?bta=66686&brand=fiverrcpa
 
 ### Wiki Contributors
