@@ -1172,7 +1172,7 @@ Cooldowns are per-player-per-action. In other words, cooldowns prevent an action
 ### notCooldownActions
 formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the cooldown hasn't happened yet.
 
-Here's an example using cooldown and notCooldownActions
+Here's an example using cooldown and notCooldownActions 
 
 ```yaml
 handlers:
@@ -1190,6 +1190,19 @@ handlers:
               - "You've waited a total of {cooldown.elapsed} of {cooldown.total} ticks"
 ```
 
+If you want to apply the same cooldown to multiple actions, you should apply it to a "runActions" action
+
+```yaml
+cooldown: 200
+action: runActions
+actions:
+  -
+    action: # your first action
+  -
+    action: # your second action
+  -
+    action: # your third action
+```
 
 ### Notes
 - **runInterval** is evaluated AFTER **probability** and **relativeProbability**. Also, the current interval resets on server restarts (for now)
