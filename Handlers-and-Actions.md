@@ -1167,10 +1167,28 @@ formatted like "actions", and run if the run interval isn't met
 number (default 0)
 <br>the number of ticks to wait before allowing the same player to run the action again. For example, set this to 10 to give the action a half a second cooldown. Set this to -1 to make it so the player can only run the action once per server restart.
 
-Cooldowns are per-player-per-action. In other words, cooldowns prevent an action from running too quickly for a given player.
+Cooldowns are per-player-per-action. In other words, cooldowns prevent an action from running too quickly for a given player. Check out notCooldownActions just below to see how to format this
 
 ### notCooldownActions
-formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the cooldown hasn't happened yet
+formatted like [`runActions`](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#runactions), and run if the cooldown hasn't happened yet.
+
+Here's an example using cooldown and notCooldownActions
+
+```yaml
+handlers:
+  rightClick:
+    actions:
+      -
+        cooldown: 200 # 200 ticks = 10 seconds
+        action: sendMessage
+        message: "You've cooled down!"
+        notCooldownActions:
+          - 
+            action: sendMessages
+            messages:
+              - "You need to wait {cooldown.remaining} ticks, or {{cooldown.remaining / 20} round 0} seconds, before doing this again!"
+              - "You've waited a total of {cooldown.elapsed} of {cooldown.total} ticks"
+```
 
 
 ### Notes
