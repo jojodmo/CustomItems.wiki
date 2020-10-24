@@ -917,6 +917,7 @@ Play a sound effect to the player
 __sound__ - string or string list
 
 ### playerSpawnParticle
+**Alias: playerSpawnParticles**<br>
 Spawn particle effects at the player's location. This action has full {placeholder} support for every parameter!
 
 If you're using Minecraft 1.9 or newer, You can find a [list of valid particle names here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). Note that if you're using Minecraft 1.8, particles are handled differently, so you must use [this list instead](https://helpch.at/docs/1.8/index.html?org/bukkit/Effect.html)
