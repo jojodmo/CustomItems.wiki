@@ -257,6 +257,7 @@ recipes:
       -
         item: [string - item reference - see above]
         amount: (number | default: 1)
+        allowDamaged: (true/false | default: false)
         key: [character - ONLY FOR SHAPED RECIPES - the character in the shape for this item]
       -
         item: [string - item reference 2 - see above]
@@ -276,6 +277,7 @@ recipes:
       -
         item: [string — item reference — see above]
         key: [character — the character in the shape for this item]
+        allowDamaged: (true/false | default: false)
         amount: (number | default: 1)
       -
         # ... etc
@@ -286,6 +288,7 @@ recipes:
     items: [required]
       -
         item: [string - item reference - see above]
+        allowDamaged: (true/false | default: false)
         amount: (number | default: 1)
       -
         # ... etc
@@ -316,6 +319,9 @@ items:
     item: "minecraft:STICK"
     key: 'b'
 ```
+
+Additionally, you can set `allowDamaged` for each item to specify whether or not damaged items should be allowed in the recipe. By default, it's "false", meaning the recipe won't work unless the item has full durability
+
 
 If you set `permission` to "magicStick", for example, the player will be required to have the permission `customitems.recipe.magicStick` to craft that recipe. 
 
