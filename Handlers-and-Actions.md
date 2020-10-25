@@ -617,6 +617,14 @@ Force the console to run command(s)
 
 __command__ — string or string list
 
+Prevent console output
+You can now prevent console output for the "consoleRunCommands" action by setting "silenceOutput" to true
+```yaml
+action: consoleRunCommands
+silenceOutput: true
+commands:
+  - "say Hello, world!"
+```
 Note: If you want to get something to not act like a placeholder, you need to escape it with backslashes. For example, \{not a placeholder\} will turn into {not a placeholder}. BE CAREFUL doing this in your item yml files! You may need to do \\{not a placeholder\\} if you're using double quotes like "\\{this\\}"
 
 ### destroyItemUsed
