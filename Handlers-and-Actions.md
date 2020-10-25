@@ -33,8 +33,8 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | rightClickBlock | When a player right-clicks a block with this item |  | leftClickBlock | When a player hits a block with this item |
 | rightClickMob | When a player right-clicks a mob with this item |  | hitMob | When a player hits a mob with this item |
 | rightClickPlayer | When a player right-clicks another player with this item |  | hitPlayer | When a player hits another player with this item |
-|  |  |  | slayMob | When a player kills a mob with this item |
-|  |  |  |  |  |
+|  |  |  | slayMob | When a player slays a mob using this item |
+|  |  |  | slayPlayer | When a player slays a player using this item  |
 | [inMainHand](Handlers-and-Actions#inMainHand) | While item is in a player's main hand |  | [inOffHand](Handlers-and-Actions#inOffHand) | While item is in a player's off hand (Shield slot) |
 | [inInventory](Handlers-and-Actions#inInventory) | While item is in a player's inventory |  | [wearing](Handlers-and-Actions#wearing) | While a player is wearing this item |
 | drop | When a player drops this item |  | itemPickup | When a player picks up this item |
