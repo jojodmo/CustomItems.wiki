@@ -19,32 +19,28 @@ If your item is a block, you should set `type` to block, and make sure to set bo
 
 If your item isn't a block, you should set `type` to item, and only set `item.id` — you don't need to include the `block` part.
 
+**IMPORTANT:** For Minecraft 1.14 and above, you can set `item.material` to whatever you want. **However**, If you're using Minecraft **1.13 or below** `item.material` MUST be some sort of damageable tool, like a diamond hoe. It's recommended that you just *don't set* `item.material` on Minecraft 1.13 or below, to avoid issues.
+
 For your `diamondStick`, you'd put something like this in your `diamondStick.yml` file:
 
 ```yaml
+item:
+  material: STICK
+  displayName: "&bDiamond Stick"
+
 texture:
   type: item
   item:
     id: 42 # or some other number
 ```
-Example : 
-```yaml
-name: misc_ingot
-item:
-  material: GOLD_ingot
-  displayName: "misc Ingot"
-glows: false
-consumable: false
-
-texture:
-  type: item
-  item:
-    id: 1
-```
 
 And, for a block, you'd write something like this
 
 ```yaml
+item:
+  material: DIAMOND_BLOCK
+  displayName: "&bMy Custom Block"
+
 texture:
   type: block
   item:
@@ -54,22 +50,7 @@ texture:
     # this ID can be the same as the item id (or it could be different),
     # but can't be used for any other CustomItem
 ```
-Example : 
-```yaml
-name: misc_block
-item:
-  material: GOLD_BLOCK
-  displayName: "misc Block"
-canBeUsedGenerically: false
-canBePlaced: true
 
-texture:
-  type: block
-  item:
-    id: 1
-  block:
-    id: 1
-```
 **IMPORTANT** Make sure that the you only use each item ID once, and that you only use each block ID once. **After you've set the ID for an item/block, don't change it! Doing this could seriously mess up the the textures on your server**
 
 3. That's it! After you've set up your item yml files, make sure to restart your server, and then type `/cui resourcepack generate` to generate the resource pack. 
