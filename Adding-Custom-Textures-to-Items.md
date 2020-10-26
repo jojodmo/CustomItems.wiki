@@ -177,6 +177,8 @@ For the item above, in Minecraft 1.14 or above, the item's custom_model_data wil
 In Minecraft 1.13 or below, the tool's damage will be *1560/1562*
 
 Please take a look in the template texture pack below
-[1.13 and below texture pack template](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack_1.12.zip)
+[1.13 and below texture pack template](https://s3.amazonaws.com/projects.store/spigot/CustomItemsExamplePack_1.12.zip). If you're using *only* this resource pack and you aren't using fallback textures, then any time you want to add a new texture, set `textureID` in the item yml file like shown above, and then put the texture in the resource pack. You should name it `texture<textureID>`, so, for example, if `textureID` is set to `42` in your item yml file, you should put your texture .png file at
+
+/assets/minecraft/textures/item/**custom/texture42.png**
 
 It's a little to complicated to include a tutorial on creating a custom resource pack here, but you can find a lot of good YouTube videos online. If you're using Minecraft 1.13 or below, you may find this site helpful, if you already know how to create a resource pack: https://geenium.github.io/damage-value-generator/
