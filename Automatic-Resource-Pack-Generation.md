@@ -1,4 +1,4 @@
-In Minecraft 1.14 and above, you can use the `/cui resourcepack generate` command (or `/cui rp gen`) to generate a resource pack with all of your custom item and block textures! There's a few things you have to do first, though
+You can use the `/cui resourcepack generate` command (or `/cui rp gen`) to generate a resource pack with all of your custom item and block textures! This is fully functional for MC 1.14 and above, and **still in beta** for Minecraft 1.13 and below. There's a few things you have to do first:
 
 1. Create your an item texture image for each of your items, and put them in the `CustomItems/textures` folder. The images should almost always be PNG files. 
 
