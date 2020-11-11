@@ -1,4 +1,4 @@
-In your custom block's item yml file, add the block key, and set canBePlaced to `true`.
+In your custom block's item yml file (NOT blocks.yml), add the block key, and set canBePlaced to `true`.
 
 Under `block` you can add the keys `drops`, `generation`, and `texture`. 
 
