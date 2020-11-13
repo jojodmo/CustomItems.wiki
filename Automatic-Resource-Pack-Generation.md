@@ -15,7 +15,7 @@ texture:
     id: [a unique number for this block, between 1 and 160]
 ```
 
-If your item is a block, you should set `type` to block, and make sure to set both `item.id` and `block.id` to unique numbers (they can be the same number). Make sure that the block ID is between 1 and 160
+If your item is a block, you should set `type` to block, and make sure to set `item.id` and `block.id` to unique numbers (they need to be unique across *all* of your items. Each item ID can only occur once, and each block ID can only occur once). Make sure that the block ID is between 1 and 160
 
 If your item isn't a block, you should set `type` to item, and only set `item.id` — you don't need to include the `block` part.
 
