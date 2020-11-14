@@ -50,7 +50,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 |  |  |  | blockStep | When a player steps onto this block (called only when they switch to a new block) |
 |  |  |  |  |  |
 |  |  |  |  |  |
-|  |  |  |  |  |  
+|  |  |  |  craft | When a player crafts this item  |  
 
 
 
