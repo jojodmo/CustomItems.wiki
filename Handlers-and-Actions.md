@@ -74,7 +74,7 @@ If you want to reference an item (to drop an item, give a player an item, etc.) 
 | [ifPlayerX](Handlers-and-Actions#ifPlayerX)   | [ifPlayerY](Handlers-and-Actions#ifPlayerY)         | [ifPlayerZ](Handlers-and-Actions#ifPlayerZ)                   | [ifPlayerYaw](Handlers-and-Actions#ifPlayerYaw)         | [ifPlayerPitch](Handlers-and-Actions#ifPlayerPitch)                |
 | [ifTargetX](Handlers-and-Actions#ifTargetX)                  | [ifTargetY](Handlers-and-Actions#ifTargetY)           | [ifTargetZ](Handlers-and-Actions#ifTargetZ)  | [ifTargetYaw](Handlers-and-Actions#ifTargetYaw)  | [ifTargetPitch](Handlers-and-Actions#ifTargetPitch)    |
 | [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
-|     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |      |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
+|     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |   [ifCropGrowth](Handlers-and-Actions#ifCropGrowth)   |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
 
 
 ### List of actions
@@ -277,6 +277,16 @@ handlers:
 ### ifBlockType
 **Alias: ifBlockTypes**<br>
 **string or string list** — if the block type is (one of)
+
+### ifCropGrowth
+This is completely ignored it the target block is not a crop
+**decimal between 0 and 1** — is the target block's crop growth is this. For example:
+
+```yaml
+ifCropGrowth: "> 0.5" % if the crop is more than 50% grown
+ifCropGrowth: "<= 0.1" % if the crop is less than or equal to 10% growh
+ifCropGrowth: "1" % if the crop is fully grown
+```
 
 ### ifThroughBlockType
 **Alias: ifThroughBlock**<br>
