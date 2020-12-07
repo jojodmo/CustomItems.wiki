@@ -38,6 +38,8 @@ Texture ID 99 corresponds to /assets/minecraft/textures/block/custom/block099.pn
 Texture ID 100 corresponds to /assets/minecraft/textures/block/custom/block100.png<br>
 Texture ID 160 corresponds to /assets/minecraft/textures/block/custom/block160.png
 
+If you want to create an advanced block model, you'll need to modify the block's model file, which is located in the /assets/minecraft/models/block/custom folder. Again, they will be titled with their texture ID, so if a block has the texture ID "42", it's model will be at `/assets/minecraft/models/block/custom/042.json`. **only modify the model files if you're sure you know what you're doing**. You probably won't permanently screw anything up, but you'll need to un-do your changes if the resource pack breaks.
+
 This method supports up to 160 textures. If you need more custom block textures, look into the advanced method below, which supports unlimited textures.
 
 # Fallback Textures
