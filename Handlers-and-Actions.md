@@ -279,7 +279,7 @@ handlers:
 **string or string list** — if the block type is (one of)
 
 ### ifCropGrowth
-This is completely ignored it the target block is not a crop
+This check will **always fail** if the target block is not a crop
 **decimal between 0 and 1** — is the target block's crop growth is this. For example:
 
 ```yaml
