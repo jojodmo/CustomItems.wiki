@@ -196,66 +196,6 @@ If you want, you can check the slot the item is in using the [ifSlot](https://gi
 </details>
 
 
-
-
-
-### List of conditions
-
-
-|                            |                    |                              |                    |                               |
-|----------------------------|--------------------|------------------------------|--------------------|-------------------------------|
-|   [ifGamemode](Handlers-and-Actions#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](Handlers-and-Actions#ifItemEnchants)     | [ifPlayerHasItem](Handlers-and-Actions#ifPlayerHasItem)   |
-| [ifTargetType](Handlers-and-Actions#ifTargetType)               | [ifNotTargetType](Handlers-and-Actions#ifNotTargetType)    |                              | [ifTargetDistance](Handlers-and-Actions#ifTargetDistance)   | [ifTargetHasItem](Handlers-and-Actions#ifTargetHasItem)   |
-| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | | |
-| [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  | [ifMemberOfRegion](Handlers-and-Actions#ifMemberOfRegion) | [ifOwnerOfRegion](Handlers-and-Actions#ifOwnerOfRegion) | | |
-| ifCrawling (Needs Section) | [ifFlying](Handlers-and-Actions#ifFlying) | [ifGliding](Handlers-and-Actions#ifGliding)  | [ifSneaking](Handlers-and-Actions#ifSneaking)   | [ifSwimming](Handlers-and-Actions#ifSwimming)   |
-| [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
-| [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
-| [ifHasPermission](Handlers-and-Actions#ifHasPermission)            | [ifHasPermissionRaw](Handlers-and-Actions#ifHasPermissionRaw) |                              | [ifNotHasPermission](Handlers-and-Actions#ifNotHasPermission) | [ifNotHasPermissionRaw](Handlers-and-Actions#ifNotHasPermissionRaw)         |
-| [ifWeather](Handlers-and-Actions#ifWeather)  | [ifWorldTime](Handlers-and-Actions#ifWorldTime) | [ifWorld](Handlers-and-Actions#ifWorld)  |                    |  |
-| [ifPlayerEXP](Handlers-and-Actions#ifPlayerEXP) |   [ifPlayerLevel](Handlers-and-Actions#ifPlayerLevel)     |      | [ifTargetEXP](Handlers-and-Actions#ifTargetEXP) | [ifTargetLevel](Handlers-and-Actions#ifTargetLevel)                 |
-| [ifPlayerHealth](Handlers-and-Actions#ifPlayerHealth)             | [ifPlayerFoodLevel](Handlers-and-Actions#ifPlayerFoodLevel)  |                              | [ifTargetHealth](Handlers-and-Actions#ifTargetHealth)     | [ifTargetFoodLevel](Handlers-and-Actions#ifTargetFoodLevel)             |
-| [ifPlayerX](Handlers-and-Actions#ifPlayerX)   | [ifPlayerY](Handlers-and-Actions#ifPlayerY)         | [ifPlayerZ](Handlers-and-Actions#ifPlayerZ)                   | [ifPlayerYaw](Handlers-and-Actions#ifPlayerYaw)         | [ifPlayerPitch](Handlers-and-Actions#ifPlayerPitch)                |
-| [ifTargetX](Handlers-and-Actions#ifTargetX)                  | [ifTargetY](Handlers-and-Actions#ifTargetY)           | [ifTargetZ](Handlers-and-Actions#ifTargetZ)  | [ifTargetYaw](Handlers-and-Actions#ifTargetYaw)  | [ifTargetPitch](Handlers-and-Actions#ifTargetPitch)    |
-| [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
-|     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |   [ifCropGrowth](Handlers-and-Actions#ifCropGrowth)   |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
-
-
-### List of actions
-
-| Actions             | Player Actions             | Target Actions             | Special Actions |
-|---------------------|----------------------------|----------------------------|-----------------|
-| [sendMessage](Handlers-and-Actions#sendMessage)         | [givePlayerItem](Handlers-and-Actions#givePlayerItem)             | [giveTargetItem](Handlers-and-Actions#giveTargetItem)             | [runActions](Handlers-and-Actions#runActions)      |
-| [playerRunCommand](Handlers-and-Actions#playerRunCommand)    | [playerRemoveItem](Handlers-and-Actions#playerRemoveItem)           | [targetRemoveItem](Handlers-and-Actions#targetRemoveItem)           | [runDrupi](Handlers-and-Actions#runDrupi)        |
-| [consoleRunCommand](Handlers-and-Actions#consoleRunCommand)   | [damagePlayer](Handlers-and-Actions#damagePlayer)               |  [damageTarget](Handlers-and-Actions#damageTarget)               | [runSkript](Handlers-and-Actions#runSkript)       |
-| [destroyItemUsed](Handlers-and-Actions#destroyItemUsed)     | [extinguishPlayer](Handlers-and-Actions#extinguishPlayer)           | [extinguishTarget](Handlers-and-Actions#extinguishTarget)           |  [print](Handlers-and-Actions#println)           |
-| [damageItemUsed](Handlers-and-Actions#damageItemUsed)     | [teleportPlayer](Handlers-and-Actions#teleportPlayer)             | [teleportTarget](Handlers-and-Actions#teleportTarget)             |                 |
-| [repairItemUsed](Handlers-and-Actions#repairItemUsed)      |  [playerAddEffect](Handlers-and-Actions#playerAddEffect)            | [targetAddEffect](Handlers-and-Actions#targetAddEffect)            |                 |
-| [setItemDisplayName](Handlers-and-Actions#setItemDisplayName)  | [playerRemoveEffects](Handlers-and-Actions#playerRemoveEffects)        | [targetRemoveEffect](Handlers-and-Actions#targetRemoveEffect)         |                 |
-| [setItemLore](Handlers-and-Actions#setItemLore)         | [playerClearEffects](Handlers-and-Actions#playerClearEffects)         | [targetClearEffects](Handlers-and-Actions#targetClearEffects)          |                 |
-| [placeBlock](Handlers-and-Actions#placeBlock)          | [addHealth](Handlers-and-Actions#addHealth)                  | [targetAddHealth](Handlers-and-Actions#targetAddHealth)            |                 |
-| [setBlockType](Handlers-and-Actions#setBlockType)        | [setHealth](Handlers-and-Actions#setHealth)                  | [targetSetHealth](Handlers-and-Actions#targetSetHealth)            |                 |
-| [setThroughBlockType](Handlers-and-Actions#setThroughBlockType) | [addFireTicks](Handlers-and-Actions#addFireTicks)              | [targetAddFireTicks](Handlers-and-Actions#targetAddFireTicks)         |                 |
-| [setDrops](Handlers-and-Actions#setDrops)           |                            | [despawnTarget](Handlers-and-Actions#despawnTarget)              |                 |
-| [cancel](Handlers-and-Actions#cancel)              |                            | [killTarget](Handlers-and-Actions#killTarget)                 |                 |
-| [uncancel](Handlers-and-Actions#uncancel)            |                            |                            |                 |
-| [addFood](Handlers-and-Actions#addFood)             | **Player Exp & Level Actions** | **Target Exp & Level Actions** |                 |
-| [setFood](Handlers-and-Actions#setFood)             | [playerSetLevel](Handlers-and-Actions#playerSetLevel)             | [targetSetLevel](Handlers-and-Actions#targetSetLevel)             |                 |
-| [addSaturation](Handlers-and-Actions#addSaturation)       | [playerAddLevels](Handlers-and-Actions#playerAddLevels)            | [targetAddLevels](Handlers-and-Actions#targetAddLevels)            |                 |
-| [setSaturation](Handlers-and-Actions#setSaturation)       | [playerRemoveLevels](Handlers-and-Actions#playerRemoveLevels)         | [targetRemoveLevels](Handlers-and-Actions#targetRemoveLevels)         |                 |
-| [playerPlaySound](Handlers-and-Actions#playerPlaySound)           | [playerSetEXP](Handlers-and-Actions#playerSetEXP)               | [targetSetEXP](Handlers-and-Actions#targetSetEXP)               |                 |
-| [playerSpawnParticle](Handlers-and-Actions#playerSpawnParticle)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
-|                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            | [none](Handlers-and-Actions#none) |
-|                     |                            |                            |                 |
-
-
-### Special Action Parameters
-|                 |                  |                     |                    |              |                |
-|-----------------|------------------|---------------------|--------------------|--------------|----------------|
-| [elseActions](Handlers-and-Actions#elseActions)      | [relativeProbability](Handlers-and-Actions#relativeProbability)    | [probability](Handlers-and-Actions#probability)     | [notProbabilityActions](Handlers-and-Actions#notProbabilityActions)          | [delay](Handlers-and-Actions#delay) | [runInterval](Handlers-and-Actions#runInterval) |
-| [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | [targetMaxDistance](Handlers-and-Actions#targetMaxDistance) | |
-
-
 ### Variables and Globals
 
 
@@ -285,6 +225,27 @@ handlers:
         action: # ...
         # ... the rest action 2 ...
 ```
+### List of conditions
+
+
+|                            |                    |                              |                    |                               |
+|----------------------------|--------------------|------------------------------|--------------------|-------------------------------|
+|   [ifGamemode](Handlers-and-Actions#ifGamemode)  |    ifItemDamage (Needs Section)  |  | [ifItemEnchants](Handlers-and-Actions#ifItemEnchants)     | [ifPlayerHasItem](Handlers-and-Actions#ifPlayerHasItem)   |
+| [ifTargetType](Handlers-and-Actions#ifTargetType)               | [ifNotTargetType](Handlers-and-Actions#ifNotTargetType)    |                              | [ifTargetDistance](Handlers-and-Actions#ifTargetDistance)   | [ifTargetHasItem](Handlers-and-Actions#ifTargetHasItem)   |
+| [ifItemInHand](Handlers-and-Actions#ifItemInHand)   | [ifItemInOffHand](Handlers-and-Actions#ifItemInOffHand)  |                              | | |
+| [ifInRegion](Handlers-and-Actions#ifInRegion)         | [ifNotInRegion](Handlers-and-Actions#ifNotInRegion)  | [ifMemberOfRegion](Handlers-and-Actions#ifMemberOfRegion) | [ifOwnerOfRegion](Handlers-and-Actions#ifOwnerOfRegion) | | |
+| ifCrawling (Needs Section) | [ifFlying](Handlers-and-Actions#ifFlying) | [ifGliding](Handlers-and-Actions#ifGliding)  | [ifSneaking](Handlers-and-Actions#ifSneaking)   | [ifSwimming](Handlers-and-Actions#ifSwimming)   |
+| [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
+| [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
+| [ifHasPermission](Handlers-and-Actions#ifHasPermission)            | [ifHasPermissionRaw](Handlers-and-Actions#ifHasPermissionRaw) |                              | [ifNotHasPermission](Handlers-and-Actions#ifNotHasPermission) | [ifNotHasPermissionRaw](Handlers-and-Actions#ifNotHasPermissionRaw)         |
+| [ifWeather](Handlers-and-Actions#ifWeather)  | [ifWorldTime](Handlers-and-Actions#ifWorldTime) | [ifWorld](Handlers-and-Actions#ifWorld)  |                    |  |
+| [ifPlayerEXP](Handlers-and-Actions#ifPlayerEXP) |   [ifPlayerLevel](Handlers-and-Actions#ifPlayerLevel)     |      | [ifTargetEXP](Handlers-and-Actions#ifTargetEXP) | [ifTargetLevel](Handlers-and-Actions#ifTargetLevel)                 |
+| [ifPlayerHealth](Handlers-and-Actions#ifPlayerHealth)             | [ifPlayerFoodLevel](Handlers-and-Actions#ifPlayerFoodLevel)  |                              | [ifTargetHealth](Handlers-and-Actions#ifTargetHealth)     | [ifTargetFoodLevel](Handlers-and-Actions#ifTargetFoodLevel)             |
+| [ifPlayerX](Handlers-and-Actions#ifPlayerX)   | [ifPlayerY](Handlers-and-Actions#ifPlayerY)         | [ifPlayerZ](Handlers-and-Actions#ifPlayerZ)                   | [ifPlayerYaw](Handlers-and-Actions#ifPlayerYaw)         | [ifPlayerPitch](Handlers-and-Actions#ifPlayerPitch)                |
+| [ifTargetX](Handlers-and-Actions#ifTargetX)                  | [ifTargetY](Handlers-and-Actions#ifTargetY)           | [ifTargetZ](Handlers-and-Actions#ifTargetZ)  | [ifTargetYaw](Handlers-and-Actions#ifTargetYaw)  | [ifTargetPitch](Handlers-and-Actions#ifTargetPitch)    |
+| [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
+|     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |   [ifCropGrowth](Handlers-and-Actions#ifCropGrowth)   |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
+
 
 
 ### ifBlockType
@@ -619,7 +580,35 @@ handlers:
         action: # you can put a third action here, and so on...
 ```
 
-Here is a list of all actions. Remember, __bolded__ parameters are __required__
+### List of actions
+
+| Actions             | Player Actions             | Target Actions             | Special Actions |
+|---------------------|----------------------------|----------------------------|-----------------|
+| [sendMessage](Handlers-and-Actions#sendMessage)         | [givePlayerItem](Handlers-and-Actions#givePlayerItem)             | [giveTargetItem](Handlers-and-Actions#giveTargetItem)             | [runActions](Handlers-and-Actions#runActions)      |
+| [playerRunCommand](Handlers-and-Actions#playerRunCommand)    | [playerRemoveItem](Handlers-and-Actions#playerRemoveItem)           | [targetRemoveItem](Handlers-and-Actions#targetRemoveItem)           | [runDrupi](Handlers-and-Actions#runDrupi)        |
+| [consoleRunCommand](Handlers-and-Actions#consoleRunCommand)   | [damagePlayer](Handlers-and-Actions#damagePlayer)               |  [damageTarget](Handlers-and-Actions#damageTarget)               | [runSkript](Handlers-and-Actions#runSkript)       |
+| [destroyItemUsed](Handlers-and-Actions#destroyItemUsed)     | [extinguishPlayer](Handlers-and-Actions#extinguishPlayer)           | [extinguishTarget](Handlers-and-Actions#extinguishTarget)           |  [print](Handlers-and-Actions#println)           |
+| [damageItemUsed](Handlers-and-Actions#damageItemUsed)     | [teleportPlayer](Handlers-and-Actions#teleportPlayer)             | [teleportTarget](Handlers-and-Actions#teleportTarget)             |                 |
+| [repairItemUsed](Handlers-and-Actions#repairItemUsed)      |  [playerAddEffect](Handlers-and-Actions#playerAddEffect)            | [targetAddEffect](Handlers-and-Actions#targetAddEffect)            |                 |
+| [setItemDisplayName](Handlers-and-Actions#setItemDisplayName)  | [playerRemoveEffects](Handlers-and-Actions#playerRemoveEffects)        | [targetRemoveEffect](Handlers-and-Actions#targetRemoveEffect)         |                 |
+| [setItemLore](Handlers-and-Actions#setItemLore)         | [playerClearEffects](Handlers-and-Actions#playerClearEffects)         | [targetClearEffects](Handlers-and-Actions#targetClearEffects)          |                 |
+| [placeBlock](Handlers-and-Actions#placeBlock)          | [addHealth](Handlers-and-Actions#addHealth)                  | [targetAddHealth](Handlers-and-Actions#targetAddHealth)            |                 |
+| [setBlockType](Handlers-and-Actions#setBlockType)        | [setHealth](Handlers-and-Actions#setHealth)                  | [targetSetHealth](Handlers-and-Actions#targetSetHealth)            |                 |
+| [setThroughBlockType](Handlers-and-Actions#setThroughBlockType) | [addFireTicks](Handlers-and-Actions#addFireTicks)              | [targetAddFireTicks](Handlers-and-Actions#targetAddFireTicks)         |                 |
+| [setDrops](Handlers-and-Actions#setDrops)           |                            | [despawnTarget](Handlers-and-Actions#despawnTarget)              |                 |
+| [cancel](Handlers-and-Actions#cancel)              |                            | [killTarget](Handlers-and-Actions#killTarget)                 |                 |
+| [uncancel](Handlers-and-Actions#uncancel)            |                            |                            |                 |
+| [addFood](Handlers-and-Actions#addFood)             | **Player Exp & Level Actions** | **Target Exp & Level Actions** |                 |
+| [setFood](Handlers-and-Actions#setFood)             | [playerSetLevel](Handlers-and-Actions#playerSetLevel)             | [targetSetLevel](Handlers-and-Actions#targetSetLevel)             |                 |
+| [addSaturation](Handlers-and-Actions#addSaturation)       | [playerAddLevels](Handlers-and-Actions#playerAddLevels)            | [targetAddLevels](Handlers-and-Actions#targetAddLevels)            |                 |
+| [setSaturation](Handlers-and-Actions#setSaturation)       | [playerRemoveLevels](Handlers-and-Actions#playerRemoveLevels)         | [targetRemoveLevels](Handlers-and-Actions#targetRemoveLevels)         |                 |
+| [playerPlaySound](Handlers-and-Actions#playerPlaySound)           | [playerSetEXP](Handlers-and-Actions#playerSetEXP)               | [targetSetEXP](Handlers-and-Actions#targetSetEXP)               |                 |
+| [playerSpawnParticle](Handlers-and-Actions#playerSpawnParticle)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
+|                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            | [none](Handlers-and-Actions#none) |
+|                     |                            |                            |                 |
+
+
+Here is an explinatio of all actions. Remember, __bolded__ parameters are __required__
 
 ### sendMessage
 **Alias: sendMessages**<br>
@@ -1106,6 +1095,14 @@ __actionID__ — string or string list — the id(s) of the actions to run in th
 
 ## Special Action Parameters
 **Valid for every action**
+
+
+### Special Action Parameters
+|                 |                  |                     |                    |              |                |
+|-----------------|------------------|---------------------|--------------------|--------------|----------------|
+| [elseActions](Handlers-and-Actions#elseActions)      | [relativeProbability](Handlers-and-Actions#relativeProbability)    | [probability](Handlers-and-Actions#probability)     | [notProbabilityActions](Handlers-and-Actions#notProbabilityActions)          | [delay](Handlers-and-Actions#delay) | [runInterval](Handlers-and-Actions#runInterval) |
+| [notRunIntervalActions](Handlers-and-Actions#notRunIntervalActions)      | [cooldown](Handlers-and-Actions#cooldown)        | [notCooldownActions](Handlers-and-Actions#notCooldownActions)   | [targetMaxDistance](Handlers-and-Actions#targetMaxDistance) | |
+
 
 ### targetMaxDistance
 The maximum distance (in blocks) that CustomItems will search for a target for any "target" actions. This can be set as high as 60. If you set this too high and use it too often, it may be hard on your server. If you don't need to use this, you shouldn't.
