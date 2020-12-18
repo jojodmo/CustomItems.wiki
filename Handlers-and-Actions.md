@@ -238,6 +238,7 @@ handlers:
 | [ifPlayerHeadIs](Handlers-and-Actions#ifPlayerHeadIs)             | [ifPlayerChestIs](Handlers-and-Actions#ifPlayerChestIs)    | [ifPlayerLegsAre](Handlers-and-Actions#ifPlayerLegsAre) | [ifPlayerFeetAre](Handlers-and-Actions#ifPlayerFeetAre)    |                               |
 | [ifTargetHeadIs](Handlers-and-Actions#ifTargetHeadIs)  | [ifTargetChestIs](Handlers-and-Actions#ifTargetChestIs)    | [ifTargetLegsAre](Handlers-and-Actions#ifTargetLegsAre)  | [ifTargetFeetAre](Handlers-and-Actions#ifTargetFeetAre)    |                               |
 | [ifHasPermission](Handlers-and-Actions#ifHasPermission)            | [ifHasPermissionRaw](Handlers-and-Actions#ifHasPermissionRaw) |                              | [ifNotHasPermission](Handlers-and-Actions#ifNotHasPermission) | [ifNotHasPermissionRaw](Handlers-and-Actions#ifNotHasPermissionRaw)         |
+| [ifTargetHasPermission](Handlers-and-Actions#ifTargetHasPermission)            | [ifTargetHasPermissionRaw](Handlers-and-Actions#ifTargetHasPermissionRaw) |                              | [ifTargetNotHasPermission](Handlers-and-Actions#ifTargetNotHasPermission) | [ifTargetNotHasPermissionRaw](Handlers-and-Actions#ifTargetNotHasPermissionRaw)         |
 | [ifWeather](Handlers-and-Actions#ifWeather)  | [ifWorldTime](Handlers-and-Actions#ifWorldTime) | [ifWorld](Handlers-and-Actions#ifWorld)  |                    |  |
 | [ifPlayerEXP](Handlers-and-Actions#ifPlayerEXP) |   [ifPlayerLevel](Handlers-and-Actions#ifPlayerLevel)     |      | [ifTargetEXP](Handlers-and-Actions#ifTargetEXP) | [ifTargetLevel](Handlers-and-Actions#ifTargetLevel)                 |
 | [ifPlayerHealth](Handlers-and-Actions#ifPlayerHealth)             | [ifPlayerFoodLevel](Handlers-and-Actions#ifPlayerFoodLevel)  |                              | [ifTargetHealth](Handlers-and-Actions#ifTargetHealth)     | [ifTargetFoodLevel](Handlers-and-Actions#ifTargetFoodLevel)             |
@@ -273,16 +274,32 @@ ifCropGrowth: "1" % if the crop is fully grown
 **string** — if the player doesn't have the permission. Automatically prefixed like *ifHasPermission*
 
 
-
 ### ifHasPermissionRaw
 **string** — if the player has the permission, not prefixed
 
 
-
 ### ifNotHasPermissionRaw
-**string** — if the player doesn't have the permission, not prefixed
+**string* — if the player doesn't have the permission, not prefixed
 
+### ifTargetHasPermission
+**string or string list** — if the target entity has all of these permissions. Automatically prefixed with "customitems.action." For example, "useMyItem" will require the permission "customitems.action.useMyItem". 
 
+This will be ignored if there is no target, and will always fail if the target can't have permissions (for example, a zombie with no permissions)
+
+### ifTargetNotHasPermission
+**string or string list*** — if the target entity doesn't have any of these permissions. Automatically prefixed like *ifTargetHasPermission*
+
+This will be ignored if there is no target, and will always succeed if the target can't have permissions (for example, a zombie with no permissions)
+
+### ifTargetHasPermissionRaw
+**string or string list*** — if the target entity has all of these permission, not prefixed
+
+This will be ignored if there is no target, and will always fail if the target can't have permissions (for example, a zombie with no permissions)
+
+### ifTargetNotHasPermissionRaw
+**string or string list*** — if the target entity doesn't have any of these permission, not prefixed
+
+This will be ignored if there is no target, and will always succeed if the target can't have permissions (for example, a zombie with no permissions)
 
 ### ifItemInHand
 **Alias: ifItemsInHand**<br>
