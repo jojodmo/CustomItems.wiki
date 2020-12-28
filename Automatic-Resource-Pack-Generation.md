@@ -58,4 +58,4 @@ texture:
 You can find the generated resource pack in the `CustomItems/resourcePack` folder. Give this zipped file to players, and they'll be able to see your custom textures!
 
 
-After you have generated your pack, use the video to get it on your server > [https://www.youtube.com/watch?v=rjBJD1caRlA](https://www.youtube.com/watch?v=rjBJD1caRlA)
+## After you have generated your pack, use the video to get it on your server > [https://www.youtube.com/watch?v=rjBJD1caRlA](https://www.youtube.com/watch?v=rjBJD1caRlA)
