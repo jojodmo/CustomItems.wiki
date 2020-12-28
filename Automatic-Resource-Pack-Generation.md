@@ -56,3 +56,6 @@ texture:
 3. That's it! After you've set up your item yml files, make sure to restart your server, and then type `/cui resourcepack generate` to generate the resource pack. 
 
 You can find the generated resource pack in the `CustomItems/resourcePack` folder. Give this zipped file to players, and they'll be able to see your custom textures!
+
+
+After you have generated your pack, use the video to get it on your server > [https://www.youtube.com/watch?v=rjBJD1caRlA](https://www.youtube.com/watch?v=rjBJD1caRlA)
