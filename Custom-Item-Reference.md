@@ -94,7 +94,7 @@ canBeUsedGenerically: (true/false | default: false) (See Below For Explanation a
 canBePlaced: (true/false | default: canBeUsedGenerically if the item is a block, or true if canBeUsedGenerically isn't set and the item is a block)
 
 consumable: (true/false | default: canBeUsedGenerically)
-shootable: (true/false | default: canBeUsedGenerically)
+shootable: (true/false | default: canBeUsedGenerically) #DO NOT USE ON A BOW
 enchantable: (true/false | default: true, or canBeUsedGenerically if set)
 repairable: (true/false | default: true, or canBeUsedGenerically if set)
 anvilRepairItems: (repair items — see below)
@@ -678,7 +678,7 @@ canBeUsedGenerically: false
 canBePlaced: false 
 
 consumable: false
-shootable: false
+shootable: false #DO NOT USE ON A BOW
 enchantable: true
 
 handlers: (see "Handlers and Actions" page)
