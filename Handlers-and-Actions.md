@@ -1,6 +1,7 @@
 
 
 
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -659,17 +660,17 @@ Note: If you want to get something to not act like a placeholder, you need to es
 ### destroyItemUsed
 Destroy the item in the player's hand
 
-amount — integer (default 1, use -1 to remove all items of the same type)
+**amount** — integer (default 1, use -1 to remove all items of the same type)
 
 ### damageItemUsed
-Damage the item in the player's hand
+Damage the item in the player's hand **(one point of damage is applied to an item when breaking a block by default so this action will add additional points)**
 
-amount — integer (default 1)
+**amount** — integer (default 1)
 
 ### repairItemUsed
 Repair the item in the player's hand
 
-amount - integer (default 1)
+**amount** - integer (default 1)
 
 ### setItemDisplayName
 Set the name of the item that the player used. You can use {placeholders} and &color codes.
