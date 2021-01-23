@@ -226,6 +226,28 @@ handlers:
         action: # ...
         # ... the rest action 2 ...
 ```
+
+As of version 3.8 there is a new format for doing conditions, and also makes conditions way more powerful
+
+```yaml
+handlers:
+  rightClickAir: # when a player right-clicks air with this item
+    actions: # run these actions 
+     -
+       if:
+         playerHasPermission: "myPermission"
+         targetHasPermission: "myPermission"
+         if:
+           playerHasPermission: "anotherPermission"
+           targetHasPermission: "anotherPermission"
+           combine: AND
+         combine: OR
+       action: sendMessage
+       message: "Either the you or the target has the permission 'cui.action.myPermission', or, you both have the permission 'cui.action.anotherPermission'"
+```
+Of course, you can still use the old version of conditions, if you'd like.
+
+
 ### List of conditions
 
 
