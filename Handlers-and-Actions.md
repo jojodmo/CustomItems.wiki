@@ -2,6 +2,7 @@
 
 
 
+
 # What are Handlers and Actions?
 
 Handlers and actions are a way of telling your item to do something (_run an **action**_) when something happens with the item (_the **handler**_). For example, you could use handlers and actions to run a console command every time a player right-clicks your custom block with one of your custom items.
@@ -645,10 +646,21 @@ handlers:
 | [playerPlaySound](Handlers-and-Actions#playerPlaySound)           | [playerSetEXP](Handlers-and-Actions#playerSetEXP)               | [targetSetEXP](Handlers-and-Actions#targetSetEXP)               |                 |
 | [playerSpawnParticle](Handlers-and-Actions#playerSpawnParticle)                | [playerAddEXP](Handlers-and-Actions#playerAddEXP)               | [targetAddEXP](Handlers-and-Actions#targetAddEXP)               |                 |
 |                     | [playerRemoveEXP](Handlers-and-Actions#playerRemoveEXP)            | [targetRemoveEXP](Handlers-and-Actions#targetRemoveEXP)            | [none](Handlers-and-Actions#none) |
-|                     |                            |                            |                 |
+| [setTextureID](Handlers-and-Actions#setTextureID)                     |                            |                            |                 |
 
 
 Here is an explinatio of all actions. Remember, __bolded__ parameters are __required__
+
+### setTextureID
+Useful for changing the texture of an item when something happens.
+
+__id__ - integer or string. You can use [placeholders](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#message-and-command-placeholders)
+```yml
+#example
+action: setTextureID
+id: 7
+```
+
 
 ### sendMessage
 **Alias: sendMessages**<br>
