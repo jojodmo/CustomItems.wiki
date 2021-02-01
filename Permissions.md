@@ -84,7 +84,10 @@ Does not allow the player to run `/customitems give @a`
 Allows the usage of `/customitems give @a <item>`, which gives all players `<item>`
 
 ### customitems.take<br>
-Allows the usage of `/customitems take
+Allows the usage of `/customitems take`
+
+### customitems.repair<br>
+Allows the usage of `/customitems repair`
 
 ### customitems.create<br>
 Allows usage of /customitems create and /customitems edit
