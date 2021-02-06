@@ -1,7 +1,7 @@
 
 ### [Home](https://github.com/jojodmo/CustomItems/wiki)
 **[Join Discord Server](https://customitems.page.link/discord)**<br>**Download on:**<br>
-**[Polymart](https://polymart.org/resource/1) • [SpigotMC](https://www.spigotmc.org/resources/63848/)**
+**[Polymart](https://polymart.org/resource/1)** • [SpigotMC](https://www.spigotmc.org/resources/63848/)
 
 ### Getting Started<br>
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
