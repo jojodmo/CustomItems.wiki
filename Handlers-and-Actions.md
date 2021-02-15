@@ -268,6 +268,7 @@ Of course, you can still use the old version of conditions, if you'd like.
 | [ifPlayerHealth](Handlers-and-Actions#ifPlayerHealth)             | [ifPlayerFoodLevel](Handlers-and-Actions#ifPlayerFoodLevel)  |                              | [ifTargetHealth](Handlers-and-Actions#ifTargetHealth)     | [ifTargetFoodLevel](Handlers-and-Actions#ifTargetFoodLevel)             |
 | [ifPlayerX](Handlers-and-Actions#ifPlayerX)   | [ifPlayerY](Handlers-and-Actions#ifPlayerY)         | [ifPlayerZ](Handlers-and-Actions#ifPlayerZ)                   | [ifPlayerYaw](Handlers-and-Actions#ifPlayerYaw)         | [ifPlayerPitch](Handlers-and-Actions#ifPlayerPitch)                |
 | [ifTargetX](Handlers-and-Actions#ifTargetX)                  | [ifTargetY](Handlers-and-Actions#ifTargetY)           | [ifTargetZ](Handlers-and-Actions#ifTargetZ)  | [ifTargetYaw](Handlers-and-Actions#ifTargetYaw)  | [ifTargetPitch](Handlers-and-Actions#ifTargetPitch)    |
+| [ifBlockX](Handlers-and-Actions#ifBlockX)                  | [ifBlockY](Handlers-and-Actions#ifBlockX)           | [ifBlockZ](Handlers-and-Actions#ifBlockZ)  |  |    |
 | [ifStatementCombine](Handlers-and-Actions#ifStatementCombine)         |    |   [invertIfResult](Handlers-and-Actions#invertIfResult)              |      |           |
 |     [ifSlot](Handlers-and-Actions#ifSlot)  | [ifWearingFullSet](Handlers-and-Actions#ifWearingFullSet)   |   [ifCropGrowth](Handlers-and-Actions#ifCropGrowth)   |  [ifBlockType](Handlers-and-Actions#ifBlockType)   | [ifThroughBlockType](Handlers-and-Actions#ifThroughBlockType) |
 
@@ -540,6 +541,15 @@ ifPlayerZ: "< {variable.MY_VARIABLE}" # if the player's current Z position is le
 
 ### ifTargetYaw
 **number or placeholder** — if the target's current yaw is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifBlockX
+**number or placeholder** — if the block's X position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifBlockY
+**number or placeholder** — if the block's Y position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
+
+### ifBlockZ
+**number or placeholder** — if the block's Z position is this. You can use operators and placeholders like in [ifPlayerX](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifPlayerX)
 
 ### ifInRegion
 **Alias: ifInRegions**<br>
