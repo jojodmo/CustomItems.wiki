@@ -2,11 +2,11 @@
 ### [Home](https://github.com/jojodmo/CustomItems/wiki)
 **[Join Discord Server](https://customitems.page.link/discord)**<br>**Download on:**<br>
 **[Polymart](https://polymart.org/resource/1)** • [SpigotMC](https://www.spigotmc.org/resources/63848/)<br>
-[Item Marketplace](https://cui.polymart.org)
 
 ### Getting Started<br>
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
 **[Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)**<br>
+[Item Marketplace](https://cui.polymart.org)
 
 ### Setting up your Custom Items / Blocks
 [Creating a Crafting/Smelting Recipe](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list)<br>
