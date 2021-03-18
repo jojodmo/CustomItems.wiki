@@ -210,7 +210,7 @@ item:
 ```yml
 #in myCustomItem.yml
 item:
-  material: SKULL
+  material: SKULL_ITEM
   dataValue: 3
   headOwner: 'I_mundercover'
 ```
