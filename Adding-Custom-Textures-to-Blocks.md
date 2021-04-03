@@ -2,7 +2,7 @@
 
 There are two ways to create custom textures for blocks — one that is simple and easy to use, and another that is a little more involved, but allows you to pack all of your textures into a very small file.
 
-The easy-to-use method supports up to 160 textures, and the advanced method supports unlimited textures.
+The easy-to-use method supports up to 159 textures, and the advanced method supports unlimited textures.
 
 # Easy-to-use method (recommended)
 
