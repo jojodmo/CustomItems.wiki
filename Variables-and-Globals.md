@@ -92,7 +92,7 @@ value: "{global.myGlobalValue + 2}"
 
 You can add as many placeholders as you want in global variable names! So, for example, if you wanted to store something on each player for the number of times they did something with a certain target mod type in a certain world, you should use `{player.uuid}`, `{target.type}`, and `{player.location.world}` in the name of the variable.
 
-For example, to store the number of times a certain player
+For example, to store the number of times a certain player slays a certain type of mob in a certain world
 
 ```yaml
 handlers:
