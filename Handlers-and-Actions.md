@@ -79,6 +79,7 @@ handlers:
 | rightClickPlayer                                |                                          |                          | When a player right-clicks another player with this item                                                                                                    |
 | slayMob                                         | killMob , killEntity , slayEntity        |                          | When a player slays a mob using this item                                                                                                                   |
 | slayPlayer                                      | killPlayer                               |                          | When a player slays a player using this item                                                                                                                |
+| shearEntity                                     | shearMob                                 |                          | When a player shears a mob (like a sheep or mooshroom) with this item in their hand                                                                                                                   |
 | [wearing](Handlers-and-Actions#wearing)         | playerWearing                            | Check below for Interval | While a player is wearing this item                                                                                                                         |
 
 
