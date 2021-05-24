@@ -1,4 +1,10 @@
+### Firstly you dont need optifine for shield textures in 1.14+ > Below is a link to a shield example resource pack, enjoy
+[1.14+ Shield resource pack example](https://www.mediafire.com/file/3t54y9s0h05bgaq/ShieldExamplePack.zip/file)
 
+---------------------------------------------------------------------------------------------------------------------------
+### Secondly, if you would like a youtube tutorial on optifine or a specific version explaining let Nathan on discord know.
+
+---------------------------------------------------------------------------------------------------------------------------
 ### Please note on 1.15+ Currently Armor textures only work in OptiFine 1.15.2 HD U G1 pre20 and up.
 ### Please note due to the way the optifine code is written the examples only work in 1.14+
 Start by heading into you your resource pack file then resourcePackName\assets\minecraft
