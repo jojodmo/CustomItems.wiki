@@ -21,7 +21,7 @@ This plugin has a GUI for creating and editing items and their actions.
 
 ## Editing the wiki
 
-You can edit the wiki! To do so, first sign up for a GitHub account if you don't already have one. Then, just click the "edit" button on the top right of any wiki page! **Please don't change information unless you know what you writing is right.**
+You can edit the wiki! To do so, first sign up for a GitHub account if you don't already have one. Then, just click the "edit" button on the top right of any wiki page! **Please don't change information unless you know what ever your writing is correct.**
 
 # Getting Started
 
