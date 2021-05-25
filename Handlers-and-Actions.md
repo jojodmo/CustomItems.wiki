@@ -1111,6 +1111,19 @@ Add potion effects to the target
 
 __effect__ — potion(s) see [Referencing Potions](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#referencing-potions)
 
+Example:
+```yaml
+action: targetAddEffects
+effects:
+  -
+    type: "NIGHT_VISION"
+    time: 20 # 20 seconds
+    strength: 1
+    particles: false
+  -
+    type: # another potion effect, if you want...
+```
+
 ### targetRemoveEffect
 **Alias: targetRemoveEffects**<br>
 Remove the potion effects from the target
