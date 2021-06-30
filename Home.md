@@ -77,6 +77,6 @@ Support Custom Items by using our referral links when you sign up for things onl
 **fiverr.com** — marketplace where you can order things like custom plugins, server videos, and more — sign up using the link https://track.fiverr.com/visit/?bta=66686&brand=fiverrcpa
 
 ### Wiki Contributors
-[MSWS](https://www.spigotmc.org/members/267270/) for being the first one to add a lot of the information to this wiki.
+[MSWS] for being the first one to add a lot of the information to this wiki.
 
-[Nathan] for adding a lot of information and making the wiki a bit neater.
+[Nathan](https://www.spigotmc.org/members/natz.181093/) for adding a lot of information and making the wiki a bit neater.
