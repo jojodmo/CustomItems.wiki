@@ -6,7 +6,8 @@
 ### Getting Started<br>
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
 **[Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)**<br>
-[Item Marketplace](https://cui.polymart.org)
+[Item Marketplace](https://cui.polymart.org)<br>
+**[Creating Categories](https://github.com/jojodmo/CustomItems/wiki/Categories)**
 
 ### Setting up your Custom Items / Blocks
 [Creating a Crafting/Smelting Recipe](https://github.com/jojodmo/CustomItems/wiki/Custom-Item-Reference#recipe-list)<br>
