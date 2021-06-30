@@ -4,6 +4,12 @@
 
 **IMPORTANT FOR YOUR RESOURCE PACK TO WORK** If you're setting the material for your item (setting `material: "minecraft:APPLE"`, or something like that in your item yml file) **[Make sure to read here](https://github.com/jojodmo/CustomItems/wiki/Adding-Custom-Textures-to-Items#if-you-set-the-material-for-your-item)**, otherwise, your resource pack will not work.
 
+----------------------------
+**Does CustomItems replace items?**
+The short answer is no, however minecraft does have some limitations (you can't really add blocks and armor textures require optifine), so we made a choice:
+- new blocks will use vanilla unused mushroom stem block variations: this can create issues in constructions made using those unusual variations and look buggy if you place two mushroom blocks side-by-side, at this moment in time we cant fix this, So using custom blocks means any mushroom blocks place in survival will take on the wrong texture. If you want to learn about mushroom block states here is a video about them. https://www.youtube.com/watch?v=al5L9e9eDHU&ab_channel=LapisDemon
+----------------------------
+
 ***
 
 **IMPORTANT: READ ABOVE**
