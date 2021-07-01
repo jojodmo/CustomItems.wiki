@@ -11,6 +11,13 @@ If you're interested in the way CustomItems stores blocks, see [CustomItems regi
 
 # API Documentation
 
+There's a lot of methods available in the API! You can view the source code of the API here to see a full list of available methods, and documentation on each: 
+
+https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI.java
+
+
+# Using the API
+
 One way you can check if the server has Custom Items installed by using
 
 ```java
@@ -20,9 +27,9 @@ boolean hasCUI = Bukkit.getPluginManager().getPlugin("CustomItems") != null;
 The API can be accessed using the class
 `com.jojodmo.customitems.api.CustomItemsAPI`
 
-Each method has JavaDocs attached, so you can read the documentation by looking at those. Here are two important methods:
+Each method has JavaDocs attached, so you can read the documentation by looking at those. There's a bunch of other methods you can find by [reading the JavaDocs](https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI.java), but here are four important ones:
 
-# Parsing `String`s to `ItemStack`s
+### Parsing `String`s to `ItemStack`s
 
 ```java
 ItemStack getCustomItem(String id)
@@ -45,7 +52,7 @@ public ItemStack matchItemStack(String input){
 }
 ```
 
-# Finding an `ItemStack`'s Custom Item ID
+### Finding an `ItemStack`'s Custom Item ID
 
 ```java
 String getCustomItemID(ItemStack stack)
@@ -66,7 +73,7 @@ public String getItemStackType(ItemStack stack){
 }
 ```
 
-# Getting the CustomItem ID of a block
+### Getting the CustomItem ID of a block
 
 ```java
 String getCustomItemIDAtBlock(Block block)
@@ -74,16 +81,10 @@ String getCustomItemIDAtBlock(Block block)
 
 This will get the ID of the CustomItem at the given block, and will return `null` if the block is not from CustomItems
 
-# Setting a CustomItems block at a location
+### Setting a CustomItems block at a location
 
 ```java
 Block setCustomItemIDAtBlock(Block block, String id, boolean doBlockUpdate)
 ```
 
 Returns the Block that has been updated, or `null` if the CustomItem id you provided doesn't exist. If you provide `null` for id, this will remove whatever block is at that location (whether or not it's a CustomItems block), and will always return the block
-
-# API Documentation
-
-There's lots of more methods available in the API! You can view the source code of the API here to see a full list of available methods, and documentation on each: 
-
-https://github.com/jojodmo/CustomItems/blob/master/API/CustomItemsAPI.java
