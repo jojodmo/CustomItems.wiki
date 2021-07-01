@@ -66,6 +66,22 @@ public String getItemStackType(ItemStack stack){
 }
 ```
 
+# Getting the CustomItem ID of a block
+
+```java
+String getCustomItemIDAtBlock(Block block)
+```
+
+This will get the ID of the CustomItem at the given block, and will return `null` if the block is not from CustomItems
+
+# Setting a CustomItems block at a location
+
+```java
+Block setCustomItemIDAtBlock(Block block, String id, boolean doBlockUpdate)
+```
+
+Returns the Block that has been updated, or `null` if the CustomItem id you provided doesn't exist. If you provide `null` for id, this will remove whatever block is at that location (whether or not it's a CustomItems block), and will always return the block
+
 # API Documentation
 
 There's lots of more methods available in the API! You can view the source code of the API here to see a full list of available methods, and documentation on each: 
