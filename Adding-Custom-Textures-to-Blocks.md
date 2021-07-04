@@ -3,9 +3,10 @@
 There are two ways to create custom textures for blocks — one that is simple and easy to use, and another that is a little more involved, but allows you to pack all of your textures into a very small file.
 
 ----------------------------
-**Does CustomItems replace items?**
-The short answer is no, however minecraft does have some limitations (you can't really add blocks and armor textures require optifine), so we made a choice:
-- new blocks will use vanilla unused mushroom stem block variations: this can create issues in constructions made using those unusual variations and look buggy if you place two mushroom blocks side-by-side, at this moment in time we cant fix this, So using custom blocks means any mushroom blocks place in survival will take on the wrong texture. If you want to learn about mushroom block states here is a video about them. https://www.youtube.com/watch?v=al5L9e9eDHU&ab_channel=LapisDemon
+**How do block textures work?**
+
+- new blocks use the vanilla unused mushroom stem block variations: this can create issues in constructions made using those unusual variations and look buggy if you place two mushroom blocks side-by-side, So using custom blocks means any mushroom blocks place in survival will take on the wrong texture.
+- A way around this is to have the mushroom blocks not placable, or when the player breaks a mushroom block give them a custom block.
 ----------------------------
 
 
