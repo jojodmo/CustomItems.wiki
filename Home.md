@@ -6,8 +6,12 @@ Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 
 ----------------------------
 **Does CustomItems replace items?**
-The short answer is no, however minecraft does have some limitations (you can't really add blocks and armor textures require optifine), so we made a choice:
-- new blocks will use vanilla unused mushroom stem block variations: this can create issues in constructions made using those unusual variations and look buggy if you place two mushroom blocks side-by-side, at this moment in time we cant fix this, So using custom blocks means any mushroom blocks place in survival will take on the wrong texture. If you want to learn about mushroom block states here is a video about them. https://www.youtube.com/watch?v=al5L9e9eDHU&ab_channel=LapisDemon
+The short answer is no,
+Depending on your minecraft version a different way of texturing is used
+1.8 - 1.13 > Uses nbt damage values on items.
+1.14 + > Uses Custom Model Data
+- new blocks use the vanilla unused mushroom stem block variations: this can create issues in constructions made using those unusual variations and look buggy if you place two mushroom blocks side-by-side, So using custom blocks means any mushroom blocks place in survival will take on the wrong texture.
+- A way around this is to have the mushroom blocks not placable, or when the player breaks a mushroom block give them a custom block.
 ----------------------------
 
 ### Overview
