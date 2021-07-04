@@ -1,8 +1,11 @@
 **Does CustomItems replace items?**
 The short answer is no,
 Depending on your minecraft version a different way of texturing is used
-`1.8 - 1.13 > Uses nbt damage values on items.
-1.14 + > Uses Custom Model Data`
+
+`1.8 - 1.13 > Uses nbt damage values on items.`
+
+`1.14 + > Uses Custom Model Data`
+
 - new blocks use the vanilla unused mushroom stem block variations: this can create issues in constructions made using those unusual variations and look buggy if you place two mushroom blocks side-by-side, So using custom blocks means any mushroom blocks place in survival will take on the wrong texture.
 - A way around this is to have the mushroom blocks not placable, or when the player breaks a mushroom block give them a custom block.
 ----------------------------
