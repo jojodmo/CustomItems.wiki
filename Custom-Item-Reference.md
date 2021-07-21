@@ -1,3 +1,4 @@
+**This is for advanced users only**. Instead, you should use `/cui create` or `/cui edit` to create your item entirely from an in-game GUI
 
 # General Info
 
@@ -246,6 +247,8 @@ item:
 ```
 
 # (recipe list)
+
+**This is for advanced users only**. Instead, you should use `/cui create` or `/cui edit` to create the recipes from an in-game GUI
 
 ```yml
 #in myCustomItem.yml
