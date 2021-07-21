@@ -1,4 +1,4 @@
-**Create your first item**<br>use `/cui create`
+To **create your first item**, use `/cui create`
 
 ### [Home](https://github.com/jojodmo/CustomItems/wiki)
 **[Join Discord Server](https://customitems.page.link/discord)**<br>**Download on:**<br>
