@@ -1,3 +1,5 @@
+**This page is for advanced users**. If you're just getting started, we recommend that you use the in-game GUI to create your item! Just type `/cui create <item name>` to get started!
+
 # Your first item
 
 Let's get started making your first CustomItem!
