@@ -1359,6 +1359,8 @@ In messages and commands, the following things are placeholders that are automat
 
 [**{global.GLOBAL_NAME}**](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals#placeholders) is replaced with the value of whatever the [**GLOBAL_NAME** global](https://github.com/jojodmo/CustomItems/wiki/Variables-and-globals) is set to
 
+**{time}** - [Unix timestamp in seconds](https://www.unixtimestamp.com)
+
 **{cui.action.id}** — for advanced users only — is replaced by a unique number identifier for the action.
 
 **Note**: If you want to get something to not act like a placeholder, you need to escape it with backslashes. For example, `\{not a placeholder\}` will turn into `{not a placeholder}`. BE CAREFUL doing this in your item yml files! You may need to do `\\{not a placeholder\\}` if you're using double quotes like `"\\{this\\}"`
