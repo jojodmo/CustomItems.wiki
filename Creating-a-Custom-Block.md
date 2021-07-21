@@ -1,3 +1,7 @@
+**This page is for advanced users**. If you're just getting started, we recommend that you use the in-game GUI to create your item! Just type `/cui create <item name>` to get started!
+
+### Getting Started
+
 In your custom block's item yml file (NOT blocks.yml), add the block key, and set canBePlaced to `true`.
 
 Under `block` you can add the keys `drops`, `generation`, and `texture`. 
