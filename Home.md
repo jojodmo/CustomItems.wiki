@@ -1,11 +1,11 @@
 **Download Custom Items for 10% off on Polymart: [https://polymart.org/resource/custom-items.1](https://polymart.org/resource/1)** Use the coupon code **POLYMART** to get 10% off!<br><br>
 Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 
-[**CustomItems Item Marketplace: https://cui.polymart.org**](https://cui.polymart.org)
-
 **CustomItems adds completely new items to the game without replacing any normal items**
 
 ![](https://i.imgur.com/PDbWrdp.png)
+
+[**CustomItems Item Marketplace: https://cui.polymart.org**](https://cui.polymart.org)
 
 ### Overview
 CustomItems is an amazing plugin that is easy to use. This plugin allows you to add custom items and blocks with new textures to your Minecraft server also you can add custom recipes and trigger actions for your custom items and Minecraft items. 
