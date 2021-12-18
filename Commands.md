@@ -1,6 +1,6 @@
 # Commands
 
-A list of all permissions for commands can be found [on the Permissions page, here](https://github.com/jojodmo/CustomItems/wiki/Permissions)
+Alot of the permissions are listed below for each command the rest can be found [on the Permissions page, here](https://github.com/jojodmo/CustomItems/wiki/Permissions)
 
 ### All commands are prefixed by the main command "/customitems or /cui"
 Arguments in [] are mandatory
