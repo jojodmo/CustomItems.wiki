@@ -102,11 +102,13 @@ Allows the usage of /customitems setblock
 ### customitems.drop
 Allows the usage of /customitems drop
 
-> [silent] argument in 4.0.16
-> /cui drop <item> <world> <x> <y> <z> [amount] [naturally] [silent]
-> 
-> For your example, this will drop the item silently
-> /cui drop coal Main -31 75 -69 1 true true
+```yml
+[silent] argument in 4.0.16
+/cui drop <item> <world> <x> <y> <z> [amount] [naturally] [silent]
+ 
+For your example, this will drop the item silently
+/cui drop coal Main -31 75 -69 1 true true
+```
 
 
 ### customitems.reload
