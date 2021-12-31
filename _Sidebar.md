@@ -4,7 +4,7 @@ To **create your first item**, use `/cui create`
 **[Join Discord Server](https://customitems.page.link/discord)**<br>**Download on:**<br>
 **[Polymart](https://polymart.org/resource/1)** • [SpigotMC](https://www.spigotmc.org/resources/63848/)<br>
 
-### Getting Started<br>
+### Getting Started
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
 **[Creating a Custom Block](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Block)**<br>
 **[Creating Categories](https://github.com/jojodmo/CustomItems/wiki/Categories)**<br>
