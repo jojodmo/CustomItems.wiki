@@ -41,7 +41,7 @@ To **create your first item**, use `/cui create`
 ### Support Custom Items<br>
 **[Click here when you want to shop on Amazon](http://bit.ly/minecraft-amazon)**
 
-### Other Plugins<br>
+### [Other Plugins](other-plugins)<br>
 **[CustomEvents](https://polymart.org/resource/custom-events.765)**<br>
 [VisualFileEditor](https://polymart.org/resource/visual-file-editor.2)<br>
 [MCJava](https://polymart.org/resource/mcjava.296)
