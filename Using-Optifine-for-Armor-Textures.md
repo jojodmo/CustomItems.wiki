@@ -1,11 +1,6 @@
-### Firstly you dont need optifine for shield textures in 1.14+ > Below is a link to a shield example resource pack, enjoy
-[1.14+ Shield resource pack example](https://www.mediafire.com/file/3t54y9s0h05bgaq/ShieldExamplePack.zip/file)
-
----------------------------------------------------------------------------------------------------------------------------
-### Secondly, if you would like a youtube tutorial on optifine or a specific version explaining let Nathan on discord know.
-
----------------------------------------------------------------------------------------------------------------------------
-# Do Not use capital letters in any files or folders inside the optifine folder (If you do it will not work)
+# Welcome to the armor texture help page 
+## This does require Optifine in order to view the textures
+## Warning Do Not use capital letters in any files or folders inside the optifine folder (If you do it will not work)
 ### Please note on 1.15+ Currently Armor textures only work in OptiFine 1.15.2 HD U G1 pre20 and up.
 ### Please note due to the way the optifine code is written the examples only work in 1.14+
 Start by heading into you your resource pack file then resourcePackName\assets\minecraft
@@ -101,94 +96,43 @@ Next, you are going to grab the zip download below which has all the 8 textures 
 **inside ice_helmet.yml**
 ```yml
 name: ice_helmet
-
 item:
   material: CHAINMAIL_HELMET
-  textureID: 1
   displayName: '&7Ice Helmet'
-  attributes:
-    armor:
-     slots:
-       - head
-     amount: 3
-  durability: 234
-  damageable: true
-canBeUsedGenerically: false
-canBePlaced: false
-enchantable: false
-glows: false
-consumable: false
 ```
 **inside ice_chestplate.yml**
 ```yml
 name: ice_chestplate
-
 item:
   material: CHAINMAIL_CHESTPLATE
-  textureID: 1
   displayName: '&7Ice Chestplate'
-  attributes:
-    armor:
-     slots:
-       - chest
-     amount: 3
-  durability: 234
-  damageable: true
-canBeUsedGenerically: false
-canBePlaced: false
-enchantable: false
-glows: false
-consumable: false
 ```
 
 **inside ice_leggings.yml**
 ```yml
 name: ice_leggings
-
 item:
   material: CHAINMAIL_LEGGINGS
   textureID: 1
   displayName: '&7Ice Leggings'
-  attributes:
-    armor:
-     slots:
-       - legs
-     amount: 3
-  durability: 234
-  damageable: true
-canBeUsedGenerically: false
-canBePlaced: false
-enchantable: false
-glows: false
-consumable: false
 ```
 
 **inside ice_boots.yml**
 ```yml
 name: ice_boots
-
 item:
   material: CHAINMAIL_BOOTS
   textureID: 1
   displayName: '&7Ice Boots'
-  attributes:
-    armor:
-     slots:
-       - feet
-     amount: 3
-  durability: 234
-  damageable: true
-canBeUsedGenerically: false
-canBePlaced: false
-enchantable: false
-glows: false
-consumable: false
 ```
 
 
 # bit out of date links below
 There is this example and a shield example (called wooden shield) in the texture pack below 
 1.14 + : [Download 1.14+ pack](https://drive.google.com/file/d/1PoshzjZjc10-MuP4HJY4G2KcQL81Rmz8/view?usp=sharing)
+
+### You dont need optifine for shield textures in 1.14+ > Below is a link to a shield example resource pack, enjoy
+[1.14+ Shield resource pack example](https://www.mediafire.com/file/3t54y9s0h05bgaq/ShieldExamplePack.zip/file)
 
 # This subject on the wiki is still work on progress
 If you would like to view optifine's CIT document here is the link https://github.com/sp614x/optifine/blob/master/OptiFineDoc/doc/cit_single.properties
