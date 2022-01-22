@@ -5,6 +5,7 @@
 ### Secondly, if you would like a youtube tutorial on optifine or a specific version explaining let Nathan on discord know.
 
 ---------------------------------------------------------------------------------------------------------------------------
+# Do Not use capital letters in any files or folders inside the optifine folder (If you do it will not work)
 ### Please note on 1.15+ Currently Armor textures only work in OptiFine 1.15.2 HD U G1 pre20 and up.
 ### Please note due to the way the optifine code is written the examples only work in 1.14+
 Start by heading into you your resource pack file then resourcePackName\assets\minecraft
