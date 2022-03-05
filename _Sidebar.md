@@ -2,7 +2,7 @@ To **create your first item**, use `/cui create`
 
 ### [Home](https://github.com/jojodmo/CustomItems/wiki)
 **[Join Discord Server](https://customitems.page.link/discord)**<br>**Download on:**<br>
-**[Polymart](https://polymart.org/resource/1)** • [SpigotMC](https://www.spigotmc.org/resources/63848/)<br>
+**[Polymart](https://polymart.org/resource/custom-items.1?utm_source=github&utm_medium=referral&utm_campaign=customitems-wiki&utm_content=wiki-sidebar-top)** • [SpigotMC](https://www.spigotmc.org/resources/63848/)<br>
 
 ### Getting Started
 **[Creating a Custom Item](https://github.com/jojodmo/CustomItems/wiki/Creating-a-Custom-Item)**<br>
