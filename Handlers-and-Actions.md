@@ -99,6 +99,7 @@ handlers:
         action: sendMessage
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
+
 ------
 
 
@@ -119,6 +120,7 @@ handlers:
         action: sendMessage
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
+
 ------
 
 
@@ -141,6 +143,7 @@ handlers:
            strength: 1
            particles: false
 ```
+
 ------
 
 ### wearing
