@@ -1,3 +1,4 @@
+
 **This page is for advanced users**. If you're just getting started, we recommend that you use the in-game GUI to create your item! Just type `/cui create <item name>` to get started!
 
 # What are Handlers and Actions?
@@ -82,12 +83,8 @@ handlers:
 
 
 ### inMainHand
-<details>
-  <summary><b>Click for explanation And Example</summary>
 Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
-
-<details>
-  <summary><u><b>Click for example formatting</summary>
+<u><b>Example
 
 ```yaml
 handlers:
@@ -102,20 +99,12 @@ handlers:
         action: sendMessage
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
-</details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
 ------
 
 
 ### inOffHand
-<details>
-  <summary><b>Click for explanation And Example</summary>
 Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
-
-<details>
-  <summary><u><b>Click for example formatting</summary>
+<u><b>Example
 
 ```yaml
 handlers:
@@ -130,20 +119,13 @@ handlers:
         action: sendMessage
         message:  "&cYou'll get this message every 2.5 seconds!"
 ```
-</details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
 ------
 
 
 ### inInventory
-<details>
-  <summary><b>Click for explanation And Example</summary>
-Actions under this trigger will happen every tick while this item in the player's inventory (in their hotbar or in their storage contents). If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
-
-<details>
-  <summary><u><b>Click for example formatting</summary>
+Actions under this trigger will happen every tick while this item in the player's inventory (in their hotbar or in their storage contents). If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. 
+<p>
+<u><b>Example
 
 ```yaml
 handlers:
@@ -159,21 +141,12 @@ handlers:
            strength: 1
            particles: false
 ```
-
-</details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
-
 ------
 
-
 ### wearing
-<details>
-  <summary><b>Click for explanation And Example</summary>
-Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
-
-<details>
-  <summary><u><b>Click for example formatting</summary>
+Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. 
+<p>
+<u><b>Example
 
 ```yaml
 handlers:
@@ -191,10 +164,8 @@ handlers:
 ```
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
-</details>
-<p>>>>>>>>>>>>><u>[[Back To Handlers List|Handlers-and-Actions#list-of-handlers]]</u><<<<<<<<<<<<
-</details>
 
+------
 
 ### Variables and Globals
 
