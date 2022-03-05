@@ -84,7 +84,7 @@ handlers:
 
 ### inMainHand
 Actions under this trigger will happen every tick while the player has the item in their main hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
-<u><b>Example
+<b>Example</b>
 
 ```yaml
 handlers:
@@ -105,7 +105,7 @@ handlers:
 
 ### inOffHand
 Actions under this trigger will happen every tick while the player has the item in their OFF hand. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. <p>
-<u><b>Example
+<b>Example</b>
 
 ```yaml
 handlers:
@@ -127,7 +127,7 @@ handlers:
 ### inInventory
 Actions under this trigger will happen every tick while this item in the player's inventory (in their hotbar or in their storage contents). If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. 
 <p>
-<u><b>Example
+<b>Example</b>
 
 ```yaml
 handlers:
@@ -149,7 +149,7 @@ handlers:
 ### wearing
 Actions under this trigger will happen every tick while the player is wearing the item. If you want to change how often it happens, you could set `interval` either above your actions or inside one of your actions. 
 <p>
-<u><b>Example
+<b>Example</b>
 
 ```yaml
 handlers:
@@ -165,6 +165,7 @@ handlers:
            strength: 1
            particles: false
 ```
+
 
 If you want, you can check the slot the item is in using the [ifSlot](https://github.com/jojodmo/CustomItems/wiki/Handlers-and-Actions#ifSlot) condition
 
