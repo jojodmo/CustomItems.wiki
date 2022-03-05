@@ -1,8 +1,8 @@
-Download Custom Items for **10% off** on Polymart: [https://polymart.org/resource/custom-items.1](https://polymart.org/resource/1). Use the coupon code **POLYMART** to get 10% off!<br>Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
+Download Custom Items for **10% off** on Polymart: [https://polymart.org/resource/custom-items.1](https://polymart.org/resource/custom-items.1?utm_source=github&utm_medium=referral&utm_campaign=customitems-wiki&utm_content=wiki-readme-top). Use the coupon code **POLYMART** to get 10% off!<br>Download Custom Items on SpigotMC: https://www.spigotmc.org/resources/63848/<br>
 
 **CustomItems adds completely new items to the game without replacing any normal items**
 
-![](https://i.imgur.com/PDbWrdp.png)
+[![](https://i.imgur.com/PDbWrdp.png)](https://polymart.org/resource/custom-items.1?utm_source=github&utm_medium=referral&utm_campaign=customitems-wiki&utm_content=wiki-readme-image)
 
 [**CustomItems Item Marketplace: https://cui.polymart.org**](https://cui.polymart.org)
 
