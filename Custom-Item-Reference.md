@@ -33,6 +33,9 @@ If you're using *Minecraft 1.13 and below*, you can sometimes use data values in
 ### Referencing Colors
 On any "color" attribute, you can provide a six-character hexadecimal color code like "00AAFF" or "E41517". Google "hex color code picker".
 
+### Hex support for 1.16+
+Hex colour codes can be used for mc version 1.16+ like `&#00aaff` for everywhere in CustomItems
+
 ### Referencing Enchantments
 To reference enchantments, set create a key in the YAML file with the enchantment's name, and set it to the level of the enchantment. This also works with custom enchantments from other plugins:
 
