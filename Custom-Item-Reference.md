@@ -133,7 +133,9 @@ item:
 
 ### forceUpdate and version
 
-If `forceUpdate` is `true`, all Custom Items of previous versions will automatically be updated to ones of the newest version when a player clicks on them. Be careful! Only enchantments are carried over to the new item — anything else the player added, like custom names, will be removed! Set `version` to `-1` and `forceUpdate` to `true` to force the item to update every time the server starts
+If `forceUpdate` is `true`, all Custom Items of previous versions will automatically be updated to ones of the newest version when a player clicks on them. Be careful! Only enchantments are carried over to the new item — anything else the player added, like custom names, will be removed! 
+
+If you want to use `forceUpdate`, we recommend you increment the version of the item every time you want your players' items to update. If you want to force items to update every time the server starts (even if there were no changes), you can set `version` to `-1` and `forceUpdate` to `true`, but keep in mind that setting `version` to `-1` will cause the item to become unstackable. So, we recommend that you just increment the version number for every update, instead.
 
 ### canBeUsedGenerically
 The canBeUsedGenerically attribute simply tells the game if your custom item should act like your material by default, or not. This also allows your CustomItem to be used in crafting recipes in place of the vanilla item. It's recommended that it's only used for if you're making a tool very similar to a vanilla one.
