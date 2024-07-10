@@ -1,3 +1,5 @@
+### If you previously purchased CustomItems on Spigot, you can download the latest versions for free at https://polymart.org/resource/custom-items.1?intent=transfer-license. If you recently purchased the plugin, your license might not be in Polymart yet. If it isn't, please contact @jojodmo on Discord
+
 Download Custom Items for **10% off** on Polymart: [https://polymart.org/resource/custom-items.1](https://polymart.org/resource/custom-items.1?utm_source=github&utm_medium=referral&utm_campaign=customitems-wiki&utm_content=wiki-readme-top). Use the coupon code **POLYMART** to get 10% off!<br>
 
 **CustomItems adds completely new items to the game without replacing any normal items**
